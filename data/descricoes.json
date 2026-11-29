@@ -4777,5 +4777,101 @@
         ]
       }
     ]
+  },
+  "12956229": {
+    "fonte": "html",
+    "secoes": [
+      {
+        "titulo": "Responsabilidades",
+        "blocos": [
+          {
+            "tipo": "texto",
+            "texto": "Estamos em busca de um(a) profissional para atuar com suporte técnico de TI no Hospital Santa Catarina, em São Paulo. O profissional será responsável por prestar atendimento aos usuários, realizar diagnósticos e solucionar problemas relacionados a equipamentos, sistemas e recursos de informática, garantindo o funcionamento adequado da infraestrutura tecnológica e contribuindo para a continuidade das operações hospitalares."
+          }
+        ]
+      },
+      {
+        "titulo": "Requisitos",
+        "blocos": [
+          {
+            "tipo": "subtitulo",
+            "texto": "Principais atividades:"
+          },
+          {
+            "tipo": "item",
+            "texto": "Prestar suporte técnico presencial e remoto aos usuários;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Diagnosticar e solucionar problemas de hardware, software e sistemas;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Realizar instalação, configuração e manutenção de equipamentos;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Acompanhar chamados técnicos e garantir a resolução das solicitações;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Orientar os usuários sobre a utilização de sistemas e ferramentas;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Apoiar a manutenção preventiva dos equipamentos e melhorias na infraestrutura de TI."
+          },
+          {
+            "tipo": "texto",
+            "texto": "Buscamos profissionais com conhecimentos básicos em hardware, software, sistemas operacionais e atendimento ao usuário."
+          }
+        ]
+      },
+      {
+        "titulo": "Informações adicionais",
+        "blocos": [
+          {
+            "tipo": "texto",
+            "texto": "🍛 Vale-alimentação ou vale-refeição;"
+          },
+          {
+            "tipo": "texto",
+            "texto": "👨🏼‍🎓 Desconto em cursos, universidades e instituições de idiomas;"
+          },
+          {
+            "tipo": "texto",
+            "texto": "📚 Academia Stefanini — plataforma com cursos on-line, gratuitos, atualizados e com certificado;"
+          },
+          {
+            "tipo": "texto",
+            "texto": "🗣 Mentoring;"
+          },
+          {
+            "tipo": "texto",
+            "texto": "💉 Clube de vantagens para consultas e exames;"
+          },
+          {
+            "tipo": "texto",
+            "texto": "🏥 Assistência médica;"
+          },
+          {
+            "tipo": "texto",
+            "texto": "🦷 Assistência odontológica;"
+          },
+          {
+            "tipo": "texto",
+            "texto": "💰 Clube de vantagens e descontos nos melhores estabelecimentos;"
+          },
+          {
+            "tipo": "texto",
+            "texto": "🛫 Clube de viagens;"
+          },
+          {
+            "tipo": "texto",
+            "texto": "🐶 Convênio para pets."
+          }
+        ]
+      }
+    ]
   }
 }
