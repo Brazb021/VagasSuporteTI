@@ -1,5 +1,39 @@
 [
   {
+    "id": "12947608",
+    "name": "Analista de Infraestrutura",
+    "workplaceType": "on-site",
+    "jobUrl": "https://bib.gupy.io/job/eyJqb2JJZCI6MTI5NDc2MDgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publishedDate": "2026-12-02T12:29:24.548Z",
+    "topic": "Infraestrutura",
+    "data_formatada_br": "02/12/2026 às 09:29",
+    "careerPageName": "BANCO INDUSTRIAL DO BRASIL",
+    "careerPageUrl": "",
+    "careerPageLogo": "https://attachments.gupy.io/production/companies/84122/career/213322/images/2026-11-23_18-09_companyLogoUrl.webp",
+    "isRemoteWork": false,
+    "city": "São Paulo",
+    "state": "São Paulo",
+    "country": "",
+    "fonte": "Gupy"
+  },
+  {
+    "id": "12964125",
+    "name": "Auxiliar Administrativo - Governança Financeira de TI JR",
+    "workplaceType": "hybrid",
+    "jobUrl": "https://gruposysmap.gupy.io/job/eyJqb2JJZCI6MTI5NjQxMjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publishedDate": "2026-12-01T13:29:20.029Z",
+    "topic": "Assistente de TI",
+    "data_formatada_br": "01/12/2026 às 10:29",
+    "careerPageName": "Grupo SysMap",
+    "careerPageUrl": "",
+    "careerPageLogo": "https://attachments.gupy.io/production/companies/89830/career/233056/images/2026-11-04_20-29_companyLogoUrl.webp",
+    "isRemoteWork": false,
+    "city": "São Paulo",
+    "state": "São Paulo",
+    "country": "",
+    "fonte": "Gupy"
+  },
+  {
     "id": "12963614",
     "name": "Analista de Infraestrutura- São Bernardo do Campo ",
     "workplaceType": "on-site",
@@ -81,23 +115,6 @@
     "isRemoteWork": false,
     "city": "",
     "state": "",
-    "country": "",
-    "fonte": "Gupy"
-  },
-  {
-    "id": "12938381",
-    "name": "Analista de Negócios de TI Jr",
-    "workplaceType": "hybrid",
-    "jobUrl": "https://vwgs-sam.gupy.io/job/eyJqb2JJZCI6MTI5MzgzODEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publishedDate": "2026-11-24T18:26:37.770Z",
-    "topic": "Analista de TI",
-    "data_formatada_br": "24/11/2026 às 15:26",
-    "careerPageName": "Volkswagen Group Services South America",
-    "careerPageUrl": "",
-    "careerPageLogo": "https://attachments.gupy.io/production/companies/68534/career/165484/images/2024-02-08_19-26_companyLogoUrl.jpg",
-    "isRemoteWork": false,
-    "city": "São Paulo",
-    "state": "São Paulo",
     "country": "",
     "fonte": "Gupy"
   }
