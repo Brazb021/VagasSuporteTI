@@ -1,132 +1,4 @@
 {
-  "12872425": {
-    "fonte": "html",
-    "secoes": [
-      {
-        "titulo": "Responsabilidades",
-        "blocos": [
-          {
-            "tipo": "texto",
-            "texto": "Atendimento às solicitações de suporte técnico, remoto ou em campo, instalando, configurando ou corrigindo recursos computacionais de baixa complexidade;"
-          },
-          {
-            "tipo": "texto",
-            "texto": "Efetuar os registros de atendimentos e orientar usuários;"
-          },
-          {
-            "tipo": "texto",
-            "texto": "Atender as demandas de suporte técnico;"
-          },
-          {
-            "tipo": "texto",
-            "texto": "Instalar softwares ou dispositivos periféricos;"
-          },
-          {
-            "tipo": "texto",
-            "texto": "Aplicar atualizações ou correções de hardware e software;"
-          },
-          {
-            "tipo": "texto",
-            "texto": "Instalar computadores, notebooks e impressoras, PDAs e telefones."
-          }
-        ]
-      },
-      {
-        "titulo": "Requisitos",
-        "blocos": [
-          {
-            "tipo": "texto",
-            "texto": "Técnico em áreas de T.I. - Concluído ou cursando;"
-          },
-          {
-            "tipo": "texto",
-            "texto": "Demonstrar conhecimentos básicos de informática, pacote office, manutenção de computadores, rede, cabeamento, impressoras e periféricos. Formatação e Instalação de sistema operacional e aplicativos. Configuração de e-mail, navegadores, atalhos e mapeamento de redes."
-          }
-        ]
-      },
-      {
-        "titulo": "Informações adicionais",
-        "blocos": [
-          {
-            "tipo": "texto",
-            "texto": "O que oferecemos?"
-          },
-          {
-            "tipo": "item",
-            "texto": "Vale Transporte"
-          },
-          {
-            "tipo": "item",
-            "texto": "Cesta Básica"
-          },
-          {
-            "tipo": "item",
-            "texto": "Seguro de Vida"
-          },
-          {
-            "tipo": "item",
-            "texto": "Assistência Médica"
-          },
-          {
-            "tipo": "item",
-            "texto": "Convênio Farmácia"
-          },
-          {
-            "tipo": "item",
-            "texto": "Refeitório**"
-          },
-          {
-            "tipo": "item",
-            "texto": "Auxílio Creche***"
-          },
-          {
-            "tipo": "item",
-            "texto": "Café da Manhã"
-          },
-          {
-            "tipo": "item",
-            "texto": "Ambulatório Médico"
-          },
-          {
-            "tipo": "item",
-            "texto": "Wellhub"
-          },
-          {
-            "tipo": "item",
-            "texto": "Brindes de Natal"
-          },
-          {
-            "tipo": "item",
-            "texto": "Ações de Qualidade de Vida"
-          },
-          {
-            "tipo": "item",
-            "texto": "Programa de Saúde Mental"
-          },
-          {
-            "tipo": "item",
-            "texto": "Programas de reconhecimento"
-          },
-          {
-            "tipo": "item",
-            "texto": "Incentivo educacional"
-          },
-          {
-            "tipo": "item",
-            "texto": "Kit de material escolar – fornecido no início do ano letivo para colaboradores ativos no ano anterior com filhos entre 04 e 12 anos de idade."
-          },
-          {
-            "tipo": "texto",
-            "texto": "** apenas para profissionais com carga horária acima de 06 horas diárias."
-          },
-          {
-            "tipo": "texto",
-            "texto": "***para mulheres que tenham filhos de até 5 anos e 11 meses de idade."
-          }
-        ]
-      }
-    ]
-  },
   "12900252": {
     "fonte": "html",
     "secoes": [
@@ -4991,6 +4863,318 @@
           {
             "tipo": "item",
             "texto": "Importante: A única forma de participar de processos seletivos da Vivo é por meio das páginas da empresa na plataforma Gupy https://vivo.gupy.io e não há pagamento de taxa de participação ou contratação."
+          }
+        ]
+      }
+    ]
+  },
+  "12984227": {
+    "fonte": "html",
+    "secoes": [
+      {
+        "titulo": "Responsabilidades",
+        "blocos": [
+          {
+            "tipo": "texto",
+            "texto": "•"
+          },
+          {
+            "tipo": "texto",
+            "texto": "Configuração, testes e manutenção de equipamentos Wi-Fi;"
+          },
+          {
+            "tipo": "texto",
+            "texto": "• Instalação em ônibus, terminais e pontos de acesso;"
+          },
+          {
+            "tipo": "texto",
+            "texto": "• Montagem de racks, antenas e controladoras;"
+          },
+          {
+            "tipo": "texto",
+            "texto": "• Relatórios fotográficos e técnicos (As Built);"
+          },
+          {
+            "tipo": "texto",
+            "texto": "• Cabeamento e infraestrutura de rede;"
+          },
+          {
+            "tipo": "texto",
+            "texto": "• Monitoramento de Hotspots e usabilidade de sistemas;"
+          },
+          {
+            "tipo": "texto",
+            "texto": "• Visitas técnicas para implantação e manutenção de projetos."
+          }
+        ]
+      },
+      {
+        "titulo": "Requisitos",
+        "blocos": [
+          {
+            "tipo": "texto",
+            "texto": "•"
+          },
+          {
+            "tipo": "texto",
+            "texto": "Formação: Técnico em Suporte ou Redes (desejável);"
+          },
+          {
+            "tipo": "texto",
+            "texto": "• Conhecimento em suporte de microinformática e redes;"
+          },
+          {
+            "tipo": "texto",
+            "texto": "• Pacote Office (Outlook, Word, Excel e PowerPoint);"
+          },
+          {
+            "tipo": "texto",
+            "texto": "• CNH B – indispensável;"
+          },
+          {
+            "tipo": "texto",
+            "texto": "• Desejável residir próximo ao local de trabalho"
+          },
+          {
+            "tipo": "texto",
+            "texto": "Disponibilidade para trabalhar aos sábados"
+          }
+        ]
+      },
+      {
+        "titulo": "Informações adicionais",
+        "blocos": [
+          {
+            "tipo": "texto",
+            "texto": "Salário: R$ 2.500,00"
+          },
+          {
+            "tipo": "texto",
+            "texto": "Benefícios:"
+          },
+          {
+            "tipo": "texto",
+            "texto": "VT;"
+          },
+          {
+            "tipo": "texto",
+            "texto": "Vale Refeição: R$ 32,00/dia;"
+          },
+          {
+            "tipo": "texto",
+            "texto": "Adicional Noturno."
+          },
+          {
+            "tipo": "texto",
+            "texto": "Horário de trabalho:"
+          },
+          {
+            "tipo": "texto",
+            "texto": "Segunda a sexta-feira (21h às 06h)"
+          }
+        ]
+      }
+    ]
+  },
+  "12948252": {
+    "fonte": "texto",
+    "secoes": [
+      {
+        "titulo": "Responsabilidades",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Irá executar análise e execução de tarefas dentro do ambiente de data center, envolvendo infraestrutura de servidores, firewall, switch e cabeamento estruturado"
+          },
+          {
+            "tipo": "item",
+            "texto": "Irá apoiar as equipes de pré-vendas, arquitetura e delivery nos levantamentos de insumos de projetos e análises de recursos (hardware e cabeamento estruturado)"
+          },
+          {
+            "tipo": "item",
+            "texto": "Fará atendimento (registro, triagem, monitoramento de filas e encaminhamento) de chamados de TI (incidentes e solicitações) bem como direcionamento e escalonamento das equipes responsáveis pelo atendimento."
+          }
+        ]
+      },
+      {
+        "titulo": "Requisitos",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Requisitos necessários:Ensino técnico ou superior em tecnologia da informação e afins"
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimento de hardware de equipamentos (servidores e blades, switchs, roteadores, firewall)"
+          },
+          {
+            "tipo": "item",
+            "texto": "Configuração inicial de switch CISCO"
+          },
+          {
+            "tipo": "item",
+            "texto": "Configuração e suporte de servidores USC (Cisco), C7000/Synergy (HPE) e Poweredge (Dell)"
+          },
+          {
+            "tipo": "item",
+            "texto": "Configuração de Idrac/ILO/CIMC, service profile, Virtual Connect"
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimentos em telecomunicações e básicos de redes de computadores e cabeamento estruturado de dados e em sistemas operacionais (Windows/Linux)."
+          },
+          {
+            "tipo": "item",
+            "texto": "Requisitos desejáveisConhecimento em virtualização"
+          },
+          {
+            "tipo": "item",
+            "texto": "Certificações ITIL Foundation"
+          },
+          {
+            "tipo": "item",
+            "texto": "Experiência como operador de data center"
+          },
+          {
+            "tipo": "item",
+            "texto": "Inglês técnico."
+          }
+        ]
+      },
+      {
+        "titulo": "Informações adicionais",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Quer conhecer todas as nossas vagas?"
+          },
+          {
+            "tipo": "item",
+            "texto": "Acesse a nossa página:Hitss - Trabalhe Conoscohttps://globalhitss.gupy.io/https://www.hitss.com/br/https://www.hitss.com/politicas/Importante: Todas as nossas vagas são elegíveis para profissionais com deficiência, equidade de gênero e raça/ etnia."
+          }
+        ]
+      }
+    ]
+  },
+  "12972064": {
+    "fonte": "html",
+    "secoes": [
+      {
+        "titulo": "Responsabilidades",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Inserir e atualizar informações de clientes e operações em sistemas internos (Apex e outras ferramentas);"
+          },
+          {
+            "tipo": "item",
+            "texto": "Elaborar, conferir e consolidar relatórios de medição e desempenho de clientes;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Apoiar na criação de apresentações/relatórios e resumos executivos;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Montagem dos HL/LL (highlights e lowlights) dos clientes;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Prestar suporte administrativo à equipe de TI, participando de reuniões e acompanhando demandas operacionais;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Contribuir para a organização e envio de informações para faturamento e controle interno dos clientes;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Análise das pesquisas de usuários;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Apoio administrativo à gestão;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Mentalidade digital, curiosidade por novas tecnologias e interesse em entender como a Inteligência Artificial pode transformar processos, experiências e resultados."
+          }
+        ]
+      },
+      {
+        "titulo": "Requisitos",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Ensino técnico ou superior em andamento em Tecnologia da Informação, Administração, Sistemas de Informação ou áreas correlatas;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Experiência anterior em atividades administrativas, de suporte ou atendimento ao cliente;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Facilidade no uso e aprendizado de sistemas internos e ferramentas digitais (planilhas, portais e plataformas de gestão);"
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimento ou interesse em tecnologias de Inteligência Artificial: ferramentas, aplicações e conceitos."
+          }
+        ]
+      },
+      {
+        "titulo": "Informações adicionais",
+        "blocos": [
+          {
+            "tipo": "subtitulo",
+            "texto": "Modelo de trabalho:"
+          },
+          {
+            "tipo": "texto",
+            "texto": "Anywhere Office - 100% remoto"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Benefícios:"
+          },
+          {
+            "tipo": "item",
+            "texto": "Vale-alimentação/Vale-refeição;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Plano de saúde e odontológico;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Auxílio Home Office;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Participação nos Lucros e Resultados;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Voucher para Kit Setup;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Seguro de vida;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Day Off aniversário;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Programa de promoção à saúde e bem-estar;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Parcerias e descontos."
+          },
+          {
+            "tipo": "texto",
+            "texto": "Um dos nossos pilares é a valorização das pessoas e temos orgulho de dizer que somos uma empresa que apoia a diversidade e inclusão. Sendo assim, consideramos todos os candidatos para as nossas vagas, sem distinção de raça, cor, religião, gênero e identidade de gênero, nacionalidade, deficiência, orientação sexual, ascendência, idade, etc."
           }
         ]
       }
