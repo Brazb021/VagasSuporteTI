@@ -4767,5 +4767,817 @@
         ]
       }
     ]
+  },
+  "12986268": {
+    "fonte": "texto",
+    "secoes": [
+      {
+        "titulo": "Responsabilidades",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Realizar atendimento presencial aos colaboradores, prestando suporte técnico diretamente na estação de trabalho ou na mesa de atendimento de TI."
+          },
+          {
+            "tipo": "item",
+            "texto": "Identificar, diagnosticar e solucionar problemas relacionados a computadores, notebooks, periféricos, hardware e software."
+          },
+          {
+            "tipo": "item",
+            "texto": "Realizar instalação, configuração e manutenção de equipamentos, incluindo computadores, notebooks, impressoras e demais periféricos."
+          },
+          {
+            "tipo": "item",
+            "texto": "Prestar suporte em situações como lentidão, travamentos, falhas de inicialização, problemas de conexão e indisponibilidade de equipamentos."
+          },
+          {
+            "tipo": "item",
+            "texto": "Realizar instalação, configuração, atualização e suporte a softwares e aplicativos corporativos."
+          },
+          {
+            "tipo": "item",
+            "texto": "Apoiar a administração e o controle de licenças de softwares, acompanhando instalações, atualizações e utilização."
+          },
+          {
+            "tipo": "item",
+            "texto": "Configurar e prestar suporte a impressoras, incluindo instalação de drivers e resolução de problemas de impressão."
+          },
+          {
+            "tipo": "item",
+            "texto": "Apoiar os processos de configuração de máquinas, preparação de equipamentos e disponibilização de recursos tecnológicos para os colaboradores."
+          },
+          {
+            "tipo": "item",
+            "texto": "Realizar o controle e acompanhamento dos chamados técnicos, registrando atendimentos, ocorrências e soluções aplicadas."
+          },
+          {
+            "tipo": "item",
+            "texto": "Apoiar o controle de inventário e a gestão dos ativos de TI."
+          },
+          {
+            "tipo": "item",
+            "texto": "Orientar os usuários sobre a utilização adequada dos recursos tecnológicos e boas práticas de segurança da informação."
+          },
+          {
+            "tipo": "item",
+            "texto": "Escalar incidentes de maior complexidade para os níveis superiores de suporte, acompanhando sua resoluçã"
+          }
+        ]
+      },
+      {
+        "titulo": "Requisitos",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Formação acadêmica:Ensino superior cursando ou completo em Tecnologia da Informação, Análise e Desenvolvimento de Sistemas, Redes de Computadores, Ciência da Computação ou áreas correlatas."
+          },
+          {
+            "tipo": "item",
+            "texto": "Também serão considerados cursos técnicos na área de Tecnologia da Informação."
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimentos técnicos:Conhecimentos em manutenção e configuração de computadores e notebooks."
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimento em hardware e software."
+          },
+          {
+            "tipo": "item",
+            "texto": "Experiência com instalação e configuração de impressoras e periféricos."
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimento em sistemas operacionais Windows."
+          },
+          {
+            "tipo": "item",
+            "texto": "Noções de redes, conectividade e configuração de dispositivos."
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimento em instalação, atualização e configuração de softwares."
+          },
+          {
+            "tipo": "item",
+            "texto": "Noções de controle e gerenciamento de licenças de softwares."
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimento em suporte técnico presencial e atendimento ao usuário."
+          }
+        ]
+      },
+      {
+        "titulo": "Informações adicionais",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Modelo de Contratação: CLT Atuação: 100% Presencial - Jaguaré SP 8:00 às 17h30."
+          },
+          {
+            "tipo": "item",
+            "texto": "Vale-alimentação: R$ 289,52 por mês, disponibilizados no cartão PicPay Benefícios."
+          },
+          {
+            "tipo": "item",
+            "texto": "com desconto simbólico de aproximadamente R$ 1,00 por mês."
+          },
+          {
+            "tipo": "item",
+            "texto": "Restaurante interno: refeição subsidiada, com desconto simbólico de aproximadamente R$ 1,00 por mês."
+          },
+          {
+            "tipo": "item",
+            "texto": "Assistência médica: opções de convênio Unimed CNU ou Bradesco Saúde, com custo 100% custeado pelo colaboradorAssistência odontológica: Odontoprev, com custo de R$ 12,00 por vida e possibilidade de inclusão de dependentes."
+          },
+          {
+            "tipo": "item",
+            "texto": "Seguro de vida: ICATU, com 50% do custo pago pela empresa e 50% pelo colaborador."
+          },
+          {
+            "tipo": "item",
+            "texto": "Wellhub: acesso a academias e serviços de bem-estar."
+          },
+          {
+            "tipo": "item",
+            "texto": "Transporte fretado: transfer gratuito entre a Estação a empresa, sem desconto em folha."
+          },
+          {
+            "tipo": "item",
+            "texto": "Estacionamento: gratuito para os colaboradores."
+          },
+          {
+            "tipo": "item",
+            "texto": "Participação nos Lucros e Resultados (PLR): conforme a política da empresa e o atingimento de metas coletivas e individuais."
+          },
+          {
+            "tipo": "item",
+            "texto": "No primeiro ano, o pagamento é proporcional ao mês de admissão."
+          }
+        ]
+      }
+    ]
+  },
+  "12987506": {
+    "fonte": "html",
+    "secoes": [
+      {
+        "titulo": "Responsabilidades",
+        "blocos": [
+          {
+            "tipo": "texto",
+            "texto": "Atuar na célula de SRE (Site Reliability Engineering) e Monitoramento do cliente, realizando o acompanhamento contínuo da saúde e disponibilidade dos ambientes tecnológicos por meio da ferramenta Dynatrace. Garantir a identificação proativa de incidentes, coordenação das ações de mitigação, acionamento das equipes de infraestrutura e aplicações, além do acompanhamento até a resolução definitiva, contribuindo para a estabilidade e continuidade dos serviços de negócio."
+          },
+          {
+            "tipo": "item",
+            "texto": "Monitorar ambientes, aplicações e serviços críticos através da plataforma Dynatrace;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Analisar alertas, eventos e indicadores de observabilidade para identificação de potenciais falhas e degradações;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Realizar abertura, categorização e acompanhamento de incidentes em ferramentas de ITSM;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Atuar na coordenação e condução de salas de crise (War Room) durante incidentes de alta severidade;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Acionar e acompanhar equipes técnicas de Infraestrutura, Aplicações, Banco de Dados, Redes e demais áreas envolvidas na resolução de incidentes;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Garantir o correto registro e documentação de ocorrências, evidências e ações executadas;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Elaborar relatórios operacionais, indicadores de desempenho e dashboards em Power BI;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Realizar acompanhamento da disponibilidade dos sistemas e cumprimento dos SLAs estabelecidos;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Apoiar processos de melhoria contínua relacionados a monitoramento, observabilidade e gestão de incidentes;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Executar análises iniciais para direcionamento adequado das tratativas e escalonamentos necessários."
+          }
+        ]
+      },
+      {
+        "titulo": "Requisitos",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Conhecimento em monitoramento e operação de ambientes de TI;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Experiência em gestão e acompanhamento de incidentes;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimento em processos ITIL (Gestão de Eventos, Incidentes e Problemas);"
+          },
+          {
+            "tipo": "item",
+            "texto": "Capacidade de análise de logs, alertas e indicadores de desempenho;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimento em sistemas operacionais Windows e Linux;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Familiaridade com conceitos de infraestrutura, redes, servidores, aplicações e serviços corporativos;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimento na utilização de ferramentas de chamados (ITSM);"
+          },
+          {
+            "tipo": "item",
+            "texto": "Vivência com Dynatrace ou outras ferramentas de observabilidade e Application Performance Monitoring (APM);"
+          },
+          {
+            "tipo": "item",
+            "texto": "Noções de automação e scripting (PowerShell, Bash ou Python);"
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimento em ferramentas de monitoramento como Zabbix, AppDynamics, Datadog, Grafana ou Splunk;"
+          }
+        ]
+      },
+      {
+        "titulo": "Informações adicionais",
+        "blocos": [
+          {
+            "tipo": "subtitulo",
+            "texto": "Benefícios de um Vitalent:"
+          },
+          {
+            "tipo": "item",
+            "texto": "Vale refeição (Pluxee Benefícios);"
+          },
+          {
+            "tipo": "item",
+            "texto": "Assistência Médica e Assistência Odontológica (extensível aos dependentes);"
+          },
+          {
+            "tipo": "item",
+            "texto": "Auxílio creche;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Seguro de vida;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Previdência Privada;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Dayoff ( 1 dia de folga dentro do mês de aniversário);"
+          },
+          {
+            "tipo": "item",
+            "texto": "Participação de Lucros;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Oferta colaborador exclusiva da Vivo (50% desconto fatura em seu nome), com desconto especial em linha fixa, banda larga e TV;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Descontos em universidades, cursos e extensão;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Parcerias com Sesc e Senai;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Programas de Bem-estar."
+          }
+        ]
+      }
+    ]
+  },
+  "12991634": {
+    "fonte": "html",
+    "secoes": [
+      {
+        "titulo": "Responsabilidades",
+        "blocos": [
+          {
+            "tipo": "texto",
+            "texto": "Geração de"
+          },
+          {
+            "tipo": "texto",
+            "texto": "boletos para demandas escaladas pelo Contact Center;"
+          },
+          {
+            "tipo": "texto",
+            "texto": "Envio de"
+          },
+          {
+            "tipo": "texto",
+            "texto": "documentos e correspondências aos segurados;"
+          },
+          {
+            "tipo": "texto",
+            "texto": "Encaminhamento"
+          },
+          {
+            "tipo": "texto",
+            "texto": "de casos para cobrança quando necessário;"
+          },
+          {
+            "tipo": "texto",
+            "texto": "Suporte no"
+          },
+          {
+            "tipo": "texto",
+            "texto": "envio de apólices via correio;"
+          },
+          {
+            "tipo": "texto",
+            "texto": "Atendimento às"
+          },
+          {
+            "tipo": "texto",
+            "texto": "demandas dos parceiros de afinidades;"
+          },
+          {
+            "tipo": "texto",
+            "texto": "Emissão e"
+          },
+          {
+            "tipo": "texto",
+            "texto": "envio de certificados;"
+          },
+          {
+            "tipo": "texto",
+            "texto": "Tratativa de"
+          },
+          {
+            "tipo": "texto",
+            "texto": "reclamações oriundas dos parceiros de afinidades;"
+          },
+          {
+            "tipo": "texto",
+            "texto": "Apoio às"
+          },
+          {
+            "tipo": "texto",
+            "texto": "atividades administrativas do Backoffice Vida."
+          },
+          {
+            "tipo": "texto",
+            "texto": "Atuação em processos de cancelamento de seguros de vida."
+          }
+        ]
+      },
+      {
+        "titulo": "Requisitos",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Graduação completa ou em andamento;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Vivência no setor de seguros será um diferencial;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Experiência em atendimento digital (WhatsApp, chat e e-mail);"
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimento em Pacote Office;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Disponibilidade em trabalhar no modelo híbrido (3x no escritório e 2x Home office)."
+          }
+        ]
+      },
+      {
+        "titulo": "Informações adicionais",
+        "blocos": [
+          {
+            "tipo": "texto",
+            "texto": "O nosso Jeito Tokio de Ser reforça uma Cultura que valoriza quem você realmente é! Aqui os nossos Resolvedores são Protagonistas de suas carreiras, e para dar aquela \"mãozinha\" no dia a dia, compartilhamos os nossos benefícios:"
+          },
+          {
+            "tipo": "texto",
+            "texto": "🩺 Cuidado com a saúde e bem-estar a gente vê por aqui:"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Assistência Médica"
+          },
+          {
+            "tipo": "texto",
+            "texto": ","
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Assistência Odontológica, Auxílio Farmácia"
+          },
+          {
+            "tipo": "texto",
+            "texto": "e o nosso queridinho"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Espaço Saúde"
+          },
+          {
+            "tipo": "texto",
+            "texto": "que conta com uma equipe multidisciplinar de Médicos, Fisioterapeutas, Fonoaudiólogo e Enfermeiros à sua inteira disposição;"
+          },
+          {
+            "tipo": "texto",
+            "texto": "🏋️‍♂️E para o autocuidado ficar em dia, nada melhor do que contar com"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Gympass, Ginástica Laboral"
+          },
+          {
+            "tipo": "texto",
+            "texto": "e"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Quick Massage"
+          },
+          {
+            "tipo": "texto",
+            "texto": "!"
+          },
+          {
+            "tipo": "texto",
+            "texto": "🛒🍕Ah! Tem"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Vale Refeição"
+          },
+          {
+            "tipo": "texto",
+            "texto": "e"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Vale Alimentação"
+          },
+          {
+            "tipo": "texto",
+            "texto": ", e o melhor:"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "13º Cesta Alimentação"
+          },
+          {
+            "tipo": "texto",
+            "texto": "todo ano!"
+          },
+          {
+            "tipo": "texto",
+            "texto": "👨‍👩‍👧‍👧 Aqui, sua família também é muito importante pra gente, por isso, oferecemos um"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Programa de Gestante"
+          },
+          {
+            "tipo": "texto",
+            "texto": "para as mamães e esposas dos nossos Resolvedores, entrega de"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Kit Bebê"
+          },
+          {
+            "tipo": "texto",
+            "texto": ","
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Licença Maternidade"
+          },
+          {
+            "tipo": "texto",
+            "texto": "e"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Paternidade estendida,"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Auxílio Creche/Babá, Assistente Social, Seguro de Vida"
+          },
+          {
+            "tipo": "texto",
+            "texto": "e"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Assistência Funeral"
+          },
+          {
+            "tipo": "texto",
+            "texto": ";"
+          },
+          {
+            "tipo": "texto",
+            "texto": "🚌 Sua ida e vinda está garantida com o nosso"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Vale Transporte"
+          },
+          {
+            "tipo": "texto",
+            "texto": "com desconto diferenciado;"
+          },
+          {
+            "tipo": "texto",
+            "texto": "💰 E o seu futuro ficará mais tranquilo com a nossa"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Previdência Privada"
+          },
+          {
+            "tipo": "texto",
+            "texto": "!"
+          },
+          {
+            "tipo": "texto",
+            "texto": "🚙 Já para aproveitar o momento presente, que tal usufruir"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "dos nossos seguros"
+          },
+          {
+            "tipo": "texto",
+            "texto": ", com preço especial para os Resolvedores, e da nossa plataforma de descontos, o"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Tokio Indica"
+          },
+          {
+            "tipo": "texto",
+            "texto": "."
+          },
+          {
+            "tipo": "texto",
+            "texto": "🎁 E para curtir e comemorar, temos o"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Day off de Aniversário"
+          },
+          {
+            "tipo": "texto",
+            "texto": "e folgas por"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Tempo de Casa"
+          },
+          {
+            "tipo": "texto",
+            "texto": ", a partir de 5 anos!"
+          },
+          {
+            "tipo": "texto",
+            "texto": "📚 Agora se você quer dar um \"up\" no seu desenvolvimento profissional e pessoal, aproveite o"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Incentivo Educacional"
+          },
+          {
+            "tipo": "texto",
+            "texto": "e todo o conteúdo oferecido pela nossa"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Universidade Corporativa"
+          },
+          {
+            "tipo": "texto",
+            "texto": "."
+          },
+          {
+            "tipo": "texto",
+            "texto": "🥇A valorização dos nossos Resolvedores também é incentivada por nossos"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Programas de Reconhecimento"
+          },
+          {
+            "tipo": "texto",
+            "texto": ","
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Recrutamento Interno"
+          },
+          {
+            "tipo": "texto",
+            "texto": "e uma"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "PLR mega atrativa!🤑"
+          },
+          {
+            "tipo": "texto",
+            "texto": "Acreditamos na diversidade como motor da"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "#Inovação"
+          },
+          {
+            "tipo": "texto",
+            "texto": "! Por isso, não fazemos distinção de cor, nacionalidade, idade, identidade de gênero, se há algum tipo de deficiência ou não. O que realmente importa é ter gente apaixonada pelo que faz e que \"joga junto\". O nosso Jeito Tokio de Ser é plural e a contribuição de cada um fortalece o nosso Clima de trabalho e nos faz ser uma das Melhores Empresas para Trabalhar no Brasil!"
+          },
+          {
+            "tipo": "texto",
+            "texto": "Venha fazer parte do nosso time!"
+          }
+        ]
+      }
+    ]
+  },
+  "12974068": {
+    "fonte": "html",
+    "secoes": [
+      {
+        "titulo": "Responsabilidades",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Realizar o atendimento de primeiro nível por telefone, chat, e-mail e ferramenta de chamados (Service Desk), registrando e classificando corretamente as solicitações e os incidentes."
+          },
+          {
+            "tipo": "item",
+            "texto": "Prestar suporte aos usuários do Portal eSAJ e seus módulos, como Peticionamento Eletrônico, Consulta Processual, Certidões, Push, Conferência de Documentos Digitais e sistemas de 1º e 2º grau (SAJ/PG e SAJ/SG)."
+          },
+          {
+            "tipo": "item",
+            "texto": "Orientar usuários sobre cadastro, acesso, recuperação de senha e uso de certificado digital (tokens, leitoras, assinadores e instalação de plugins)."
+          },
+          {
+            "tipo": "item",
+            "texto": "Diagnosticar e solucionar problemas básicos de navegador, compatibilidade, configurações de ambiente e envio de documentos (formato, tamanho e assinatura de PDF)."
+          },
+          {
+            "tipo": "item",
+            "texto": "Seguir scripts, procedimentos e a base de conhecimento, e contribuir com a atualização dos artigos existentes."
+          },
+          {
+            "tipo": "item",
+            "texto": "Escalar para o Nível 2 ou 3 os chamados que não forem resolvidos no primeiro atendimento, com uma descrição técnica clara e as evidências necessárias."
+          },
+          {
+            "tipo": "item",
+            "texto": "Acompanhar os chamados até o encerramento, respeitando os SLAs e os indicadores de qualidade definidos em contrato."
+          },
+          {
+            "tipo": "item",
+            "texto": "Identificar incidentes recorrentes ou de grande impacto e comunicá-los rapidamente à liderança."
+          },
+          {
+            "tipo": "item",
+            "texto": "Mentalidade digital, curiosidade por novas tecnologias e interesse em entender como a Inteligência Artificial pode transformar processos, experiências e resultados."
+          }
+        ]
+      },
+      {
+        "titulo": "Requisitos",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Ensino superior completo ou em andamento em Tecnologia da Informação, Sistemas de Informação, Ciência da Computação ou áreas correlatas;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Experiência com atendimento ao usuário ou suporte técnico (Help Desk / Service Desk);"
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimentos em sistemas operacionais Windows, navegadores web e pacote Office;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimento em tecnologias de Inteligência Artificial: ferramentas, aplicações e conceitos."
+          },
+          {
+            "tipo": "texto",
+            "texto": "Diferenciais"
+          },
+          {
+            "tipo": "item",
+            "texto": "Experiência prévia com o eSAJ ou com outros sistemas de processo judicial eletrônico (PJe, Projudi, eproc);"
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimento sobre certificação digital (ICP-Brasil, tokens A3, certificados A1) e assinatura digital de documentos;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Vivência com ferramentas de ITSM (Jira Service Management, ServiceNow, GLPI, Otrs ou similares);"
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimento das boas práticas de ITIL (certificação ITIL Foundation é um diferencial);"
+          },
+          {
+            "tipo": "item",
+            "texto": "Familiaridade com a rotina e a terminologia do Poder Judiciário."
+          }
+        ]
+      },
+      {
+        "titulo": "Informações adicionais",
+        "blocos": [
+          {
+            "tipo": "subtitulo",
+            "texto": "Modelo de trabalho:"
+          },
+          {
+            "tipo": "texto",
+            "texto": "Anywhere Office - 100% remoto"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Benefícios:"
+          },
+          {
+            "tipo": "item",
+            "texto": "Vale-alimentação/Vale-refeição;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Plano de saúde e odontológico;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Auxílio Home Office;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Participação nos Lucros e Resultados;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Voucher para Kit Setup;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Seguro de vida;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Day Off aniversário;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Programa de promoção à saúde e bem-estar;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Parcerias e descontos."
+          },
+          {
+            "tipo": "texto",
+            "texto": "Um dos nossos pilares é a valorização das pessoas e temos orgulho de dizer que somos uma empresa que apoia a diversidade e inclusão. Sendo assim, consideramos todos os candidatos para as nossas vagas, sem distinção de raça, cor, religião, gênero e identidade de gênero, nacionalidade, deficiência, orientação sexual, ascendência, idade, etc."
+          }
+        ]
+      }
+    ]
   }
 }
