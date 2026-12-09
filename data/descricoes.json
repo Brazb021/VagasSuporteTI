@@ -1,732 +1,4 @@
 {
-  "12935399": {
-    "fonte": "html",
-    "secoes": [
-      {
-        "titulo": "Responsabilidades",
-        "blocos": [
-          {
-            "tipo": "texto",
-            "texto": "Atuar no gerenciamento e controle da operação de atendimento de suporte técnico de TI, garantindo a administração eficiente da fila de chamados, o cumprimento dos níveis de serviço (SLAs), a distribuição adequada das demandas e o monitoramento contínuo dos indicadores operacionais. O profissional contribuirá para a produtividade da equipe, a melhoria dos processos e a qualidade da experiência dos usuários."
-          }
-        ]
-      },
-      {
-        "titulo": "Requisitos",
-        "blocos": [
-          {
-            "tipo": "subtitulo",
-            "texto": "Principais responsabilidades:"
-          },
-          {
-            "tipo": "item",
-            "texto": "Monitorar e administrar a fila de chamados (tickets), garantindo o tratamento das demandas dentro dos prazos estabelecidos;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Realizar a triagem, categorização, priorização e direcionamento dos chamados para as equipes responsáveis;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Acompanhar indicadores operacionais, como SLA, backlog, tempo médio de atendimento (TMA), tempo médio de resolução (TMR) e taxa de reabertura;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Identificar proativamente gargalos, chamados críticos e desvios nos processos de atendimento;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Garantir a aderência da operação às políticas, processos e procedimentos de TI;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Monitorar e promover o balanceamento da carga de trabalho entre os analistas de suporte;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Acompanhar incidentes críticos e realizar os devidos escalonamentos junto às áreas responsáveis pela resolução;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Elaborar relatórios gerenciais e dashboards para acompanhamento da performance operacional;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Conduzir reuniões de acompanhamento e apresentar indicadores, resultados e status da operação;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Apoiar iniciativas de melhoria contínua dos processos de atendimento e gestão de serviços de TI."
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "Requisitos e qualificações"
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "Obrigatórios"
-          },
-          {
-            "tipo": "item",
-            "texto": "Experiência em operações de Service Desk, Help Desk ou Suporte Técnico de TI;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Conhecimento em ferramentas de gestão de chamados, especialmente ServiceNow;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Conhecimento em gerenciamento de incidentes, requisições e problemas;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Experiência no controle e monitoramento de SLAs;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Conhecimento em análise e acompanhamento de indicadores (KPIs);"
-          },
-          {
-            "tipo": "item",
-            "texto": "Domínio do pacote Microsoft Office, especialmente Excel e Power BI;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Conhecimento básico dos processos e práticas ITIL."
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "Desejáveis"
-          },
-          {
-            "tipo": "item",
-            "texto": "Experiência em operações de suporte em ambientes corporativos de médio ou grande porte."
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "Competências comportamentais"
-          },
-          {
-            "tipo": "item",
-            "texto": "Forte capacidade analítica e visão sistêmica da operação;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Organização e habilidade para gerenciar prioridades;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Comunicação clara e objetiva;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Senso de urgência e foco em resultados;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Capacidade de análise e tomada de decisão;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Habilidade de negociação e gerenciamento de conflitos;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Proatividade na identificação de oportunidades de melhoria;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Facilidade de relacionamento e colaboração com diferentes áreas."
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "Horário de trabalho"
-          },
-          {
-            "tipo": "item",
-            "texto": "Jornada 5x2;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Das 08h às 17h ou das 09h às 18h;"
-          },
-          {
-            "tipo": "item",
-            "texto": "O horário será definido após a contratação."
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "Disponibilidade:"
-          },
-          {
-            "tipo": "texto",
-            "texto": "necessário ter disponibilidade para eventuais atuações fora do horário comercial e aos finais de semana."
-          }
-        ]
-      },
-      {
-        "titulo": "Informações adicionais",
-        "blocos": [
-          {
-            "tipo": "texto",
-            "texto": "🍛 Vale-alimentação ou vale-refeição;"
-          },
-          {
-            "tipo": "texto",
-            "texto": "👨🏼‍🎓 Desconto em cursos, universidades e instituições de idiomas;"
-          },
-          {
-            "tipo": "texto",
-            "texto": "📚 Academia Stefanini — plataforma com cursos on-line, gratuitos, atualizados e com certificado;"
-          },
-          {
-            "tipo": "texto",
-            "texto": "🗣 Mentoring;"
-          },
-          {
-            "tipo": "texto",
-            "texto": "💉 Clube de vantagens para consultas e exames;"
-          },
-          {
-            "tipo": "texto",
-            "texto": "🏥 Assistência médica;"
-          },
-          {
-            "tipo": "texto",
-            "texto": "🦷 Assistência odontológica;"
-          },
-          {
-            "tipo": "texto",
-            "texto": "💰 Clube de vantagens e descontos nos melhores estabelecimentos;"
-          },
-          {
-            "tipo": "texto",
-            "texto": "🛫 Clube de viagens;"
-          },
-          {
-            "tipo": "texto",
-            "texto": "🐶 Convênio para pets."
-          }
-        ]
-      }
-    ]
-  },
-  "12936507": {
-    "fonte": "html",
-    "secoes": [
-      {
-        "titulo": "Responsabilidades",
-        "blocos": [
-          {
-            "tipo": "texto",
-            "texto": "O seu dia a dia será:"
-          },
-          {
-            "tipo": "item",
-            "texto": "Oferecer suporte para os módulos de Escrita Fiscal/Contabilidade ou Folha de Pagamento no Sistema Domínio, por meio de atendimento telefônico;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Assegurar que as informações fornecidas ao cliente sejam claras e objetivas;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Garantir que o suporte prestado seja eficiente, buscando sempre a resolução dos problemas;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Compreender a jornada do cliente e os processos necessários para atender a cada demanda apresentada;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Atuar como intermediário nas solicitações de ajustes e correções nos produtos oferecidos;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Praticar e incentivar os valores e comportamentos esperados pela organização;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Manter-se atualizado sobre as inovações das soluções fornecidas aos clientes e as mudanças na legislação pertinente à área de atuação."
-          }
-        ]
-      },
-      {
-        "titulo": "Requisitos",
-        "blocos": [
-          {
-            "tipo": "subtitulo",
-            "texto": "📌O que você precisa ter:"
-          },
-          {
-            "tipo": "item",
-            "texto": "Vivência prévia nas áreas Fiscal/Contábil ou de Folha de Pagamento;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Graduação ou curso em andamento em Ciências Contábeis, Recursos Humanos ou áreas afins;"
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "Ter atuado na área de suporte ao cliente;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Habilidade para trabalhar com metas e alcançar resultados;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Facilidade para adaptar-se a processos de trabalho estabelecidos;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Facilidade para lidar com pessoas e colaborar em equipe."
-          }
-        ]
-      },
-      {
-        "titulo": "Informações adicionais",
-        "blocos": [
-          {
-            "tipo": "subtitulo",
-            "texto": "📌O que oferecemos:"
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "🟧"
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "Remuneração fixa"
-          },
-          {
-            "tipo": "texto",
-            "texto": ": R$ 3.431,41;"
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "🟧"
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "Horário de trabalho"
-          },
-          {
-            "tipo": "texto",
-            "texto": ": De segunda a sexta, das 08h às 17h30m (Intervalo de 1h30) - fuso horário de"
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "Mato Grosso"
-          },
-          {
-            "tipo": "texto",
-            "texto": ";"
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "🟧"
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "Modalidade"
-          },
-          {
-            "tipo": "texto",
-            "texto": ": Efetivo/CLT;"
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "🟧"
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "Local de trabalho:"
-          },
-          {
-            "tipo": "texto",
-            "texto": "Home office."
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "📌Além de crescimento e muito aprendizado, oferecemos os seguintes benefícios:"
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "🟧"
-          },
-          {
-            "tipo": "texto",
-            "texto": "Oferecemos um pacote abrangente de"
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "benefícios"
-          },
-          {
-            "tipo": "texto",
-            "texto": "no valor de R$"
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "1.610,00"
-          },
-          {
-            "tipo": "texto",
-            "texto": ", projetado para atender às diversas necessidades individuais:"
-          },
-          {
-            "tipo": "texto",
-            "texto": "🥘"
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "Vale Refeição"
-          },
-          {
-            "tipo": "texto",
-            "texto": ": Parte do nosso pacote de benefícios inclui um subsídio para sua"
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "alimentação"
-          },
-          {
-            "tipo": "texto",
-            "texto": ", garantindo que você tenha a energia necessária para realizar suas tarefas diárias com toda a dedicação;"
-          },
-          {
-            "tipo": "texto",
-            "texto": "🤸"
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "Flexibilidade"
-          },
-          {
-            "tipo": "texto",
-            "texto": ": Oferecemos a flexibilidade de personalizar uma parte dos seus benefícios. Você pode escolher entre:"
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "vale-alimentação"
-          },
-          {
-            "tipo": "texto",
-            "texto": ","
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "vale-transporte"
-          },
-          {
-            "tipo": "texto",
-            "texto": ","
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "vale combustível"
-          },
-          {
-            "tipo": "texto",
-            "texto": ","
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "vale-cultura"
-          },
-          {
-            "tipo": "texto",
-            "texto": ","
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "gympass"
-          },
-          {
-            "tipo": "texto",
-            "texto": ","
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "plano odontológico"
-          },
-          {
-            "tipo": "texto",
-            "texto": "e"
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "plano de saúde"
-          },
-          {
-            "tipo": "texto",
-            "texto": ";"
-          },
-          {
-            "tipo": "texto",
-            "texto": "🧠 Além dos benefícios mencionados acima, oferecemos uma série de"
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "ações destinadas a apoiar sua saúde física, mental e emocional"
-          },
-          {
-            "tipo": "texto",
-            "texto": "."
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "🟧 Seguro de vida;"
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "🟧 Convênio com SESC;"
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "🟧 Possibilidade real de crescimento dentro da empresa, tanto financeira quanto pessoalmente. Temos uma forte política de crescimento individual baseada na autorresponsabilidade;"
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "📌Sobre o nosso processo seletivo:"
-          },
-          {
-            "tipo": "texto",
-            "texto": "Nosso processo é"
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "simples"
-          },
-          {
-            "tipo": "texto",
-            "texto": "e"
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "direto"
-          },
-          {
-            "tipo": "texto",
-            "texto": "! 🎯 Cada currículo é analisado e entraremos em contato com as pessoas candidatas que estiverem mais alinhadas com a vaga. Após o"
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "cadastro, mapeamento"
-          },
-          {
-            "tipo": "texto",
-            "texto": "e a"
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "triagem"
-          },
-          {
-            "tipo": "texto",
-            "texto": ", você passará por uma entrevista com o nosso time de"
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "gestão de pessoas"
-          },
-          {
-            "tipo": "texto",
-            "texto": "e, após, uma entrevista com o"
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "gestor da área"
-          },
-          {
-            "tipo": "texto",
-            "texto": "."
-          },
-          {
-            "tipo": "texto",
-            "texto": "Deu match com a vaga?"
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "Vem fazer parte do nosso time"
-          },
-          {
-            "tipo": "texto",
-            "texto": "! 🧡"
-          }
-        ]
-      }
-    ]
-  },
-  "12939355": {
-    "fonte": "texto",
-    "secoes": [
-      {
-        "titulo": "Responsabilidades",
-        "blocos": [
-          {
-            "tipo": "item",
-            "texto": "Atender incidentes e problemas de aplicações nos níveis N2 e N3"
-          },
-          {
-            "tipo": "item",
-            "texto": "Realizar análise de causa raiz (RCA) e solucionar falhas sistêmicas"
-          },
-          {
-            "tipo": "item",
-            "texto": "Investigar problemas por meio de código-fonte, banco de dados, logs e integrações"
-          },
-          {
-            "tipo": "item",
-            "texto": "Corrigir bugs e implementar ajustes de baixa e média complexidade"
-          },
-          {
-            "tipo": "item",
-            "texto": "Executar validações técnicas e apoiar processos de homologação"
-          },
-          {
-            "tipo": "item",
-            "texto": "Elaborar estimativas PERT e análises de impacto para correções e evoluções"
-          },
-          {
-            "tipo": "item",
-            "texto": "Participar do entendimento e refinamento de requisitos junto às áreas de negócio"
-          },
-          {
-            "tipo": "item",
-            "texto": "Elaborar documentação técnica e registrar evidências de análises, correções e testes"
-          },
-          {
-            "tipo": "item",
-            "texto": "Apoiar implantações, validações pós-produção e acompanhamento de RFCs"
-          },
-          {
-            "tipo": "item",
-            "texto": "Implementar melhorias de estabilidade, observabilidade e desempenho das aplicações"
-          },
-          {
-            "tipo": "item",
-            "texto": "Identificar preventivamente riscos operacionais e oportunidades de melhoria contínua"
-          },
-          {
-            "tipo": "item",
-            "texto": "Atuar em conjunto com equipes de desenvolvimento, arquitetura, dados e infraestrutura na resolução de problemas críticos"
-          },
-          {
-            "tipo": "item",
-            "texto": "Garantir a estabilidade das aplicações, a continuidade dos processos de negócio e a disponibilidade dos serviços."
-          }
-        ]
-      },
-      {
-        "titulo": "Requisitos",
-        "blocos": [
-          {
-            "tipo": "item",
-            "texto": "Experiência em sustentação de aplicações com atendimento de demandas N2 e N3"
-          },
-          {
-            "tipo": "item",
-            "texto": "Conhecimento em análise e investigação de incidentes em produção"
-          },
-          {
-            "tipo": "item",
-            "texto": "Experiência com análise de logs, banco de dados e código-fonte"
-          },
-          {
-            "tipo": "item",
-            "texto": "Vivência com correção de bugs e implementação de melhorias em aplicações Java"
-          },
-          {
-            "tipo": "item",
-            "texto": "Conhecimento em SQL"
-          },
-          {
-            "tipo": "item",
-            "texto": "Git e AWS"
-          },
-          {
-            "tipo": "item",
-            "texto": "Experiência com consumo e análise de APIs"
-          },
-          {
-            "tipo": "item",
-            "texto": "Capacidade de analisar impactos técnicos e funcionais em correções e evoluções"
-          },
-          {
-            "tipo": "item",
-            "texto": "Experiência na elaboração de documentação técnica"
-          },
-          {
-            "tipo": "item",
-            "texto": "Visão sistêmica para atuação em ambientes com múltiplas integrações e aplicações corporativas."
-          }
-        ]
-      },
-      {
-        "titulo": "Informações adicionais",
-        "blocos": [
-          {
-            "tipo": "item",
-            "texto": "BenefíciosVale-alimentação e/ou vale-refeição"
-          },
-          {
-            "tipo": "item",
-            "texto": "Plano de saúde e plano odontológico"
-          },
-          {
-            "tipo": "item",
-            "texto": "Plano de saúde para o seu pet"
-          },
-          {
-            "tipo": "item",
-            "texto": "Auxílio home office (para vagas remotas)"
-          },
-          {
-            "tipo": "item",
-            "texto": "Kit de boas-vindas no onboarding"
-          },
-          {
-            "tipo": "item",
-            "texto": "Seguro de vida"
-          },
-          {
-            "tipo": "item",
-            "texto": "Zenklub, com acompanhamento psicológico e nutricional"
-          },
-          {
-            "tipo": "item",
-            "texto": "TotalPass"
-          },
-          {
-            "tipo": "item",
-            "texto": "Programa de Certificações e Capacitação Contínua com parceiros (Adobe, Anthropic, AWS, Google, Microsoft, Salesforce)"
-          },
-          {
-            "tipo": "item",
-            "texto": "Parcerias e descontos para o seu desenvolvimento"
-          },
-          {
-            "tipo": "item",
-            "texto": "Acesso ao conteúdo UOL"
-          },
-          {
-            "tipo": "item",
-            "texto": "Kit maternidade"
-          },
-          {
-            "tipo": "item",
-            "texto": "Licença maternidade e paternidade estendidas"
-          },
-          {
-            "tipo": "item",
-            "texto": "Programa de indicações."
-          }
-        ]
-      }
-    ]
-  },
   "12944979": {
     "fonte": "texto",
     "secoes": [
@@ -2852,118 +2124,6 @@
           {
             "tipo": "texto",
             "texto": "Refeitório no local, proporcionando mais conforto e comodidade no dia a dia."
-          }
-        ]
-      }
-    ]
-  },
-  "12964125": {
-    "fonte": "texto",
-    "secoes": [
-      {
-        "titulo": "Responsabilidades",
-        "blocos": [
-          {
-            "tipo": "item",
-            "texto": "Buscamos uma pessoa organizada, analítica e interessada em desenvolver carreira em Governança Financeira de TI."
-          },
-          {
-            "tipo": "item",
-            "texto": "A atuação inicial será em Contas a Pagar, com foco na precisão dos registros, no cumprimento de prazos e na rastreabilidade das operações."
-          },
-          {
-            "tipo": "item",
-            "texto": "Com o domínio dos processos, a pessoa poderá assumir atividades de controle financeiro e orçamentário, gestão de contratos e fornecedores, acompanhamento de indicadores e melhoria de processos com automação e inteligência artificial."
-          },
-          {
-            "tipo": "item",
-            "texto": "Responsabilidades:Receber, conferir, classificar e registrar notas fiscais, faturas, boletos e demais documentos de cobrança, observando a alocação contábil, fiscal e por centro de custo"
-          },
-          {
-            "tipo": "item",
-            "texto": "Validar dados bancários, vencimentos e condições de pagamento com o Financeiro Corporativo e acompanhar as aprovações internas"
-          },
-          {
-            "tipo": "item",
-            "texto": "Organizar o fluxo de pagamentos a fornecedores e prestadores de serviços, acompanhar pendências e vencimentos e atuar para evitar atrasos, multas e juros"
-          },
-          {
-            "tipo": "item",
-            "texto": "Manter os arquivos digitais padronizados e atualizados para consultas, rastreabilidade e auditorias"
-          },
-          {
-            "tipo": "item",
-            "texto": "Esclarecer dúvidas de fornecedores e áreas internas sobre documentos, pendências e status de pagamentos"
-          },
-          {
-            "tipo": "item",
-            "texto": "Consolidar dados de despesas, centros de custo, fornecedores e pagamentos para relatórios e controles gerenciais"
-          },
-          {
-            "tipo": "item",
-            "texto": "Identificar inconsistências, solicitar correções, registrar evidências e seguir os procedimentos, prazos e níveis de aprovação da área"
-          },
-          {
-            "tipo": "item",
-            "texto": "Apoiar as demais rotinas administrativas da equipe."
-          }
-        ]
-      },
-      {
-        "titulo": "Requisitos",
-        "blocos": [
-          {
-            "tipo": "item",
-            "texto": "Ensino médio completo"
-          },
-          {
-            "tipo": "item",
-            "texto": "Excel intermediário, incluindo fórmulas, filtros, classificação, tabelas dinâmicas, gráficos e organização de bases de dados"
-          },
-          {
-            "tipo": "item",
-            "texto": "Conhecimento do Microsoft 365, incluindo Outlook, Teams, Word, PowerPoint e ferramentas de colaboração e armazenamento de documentos"
-          },
-          {
-            "tipo": "item",
-            "texto": "Agilidade e precisão no registro de dados e capacidade de realizar conferências, conciliações simples e identificar divergências"
-          },
-          {
-            "tipo": "item",
-            "texto": "Noções de segurança da informação e cuidado no tratamento de dados financeiros e cadastrais"
-          },
-          {
-            "tipo": "item",
-            "texto": "Organização, atenção aos detalhes, iniciativa para aprender, raciocínio analítico, comunicação clara, colaboração, ética, gestão de prazos e flexibilidade."
-          }
-        ]
-      },
-      {
-        "titulo": "Informações adicionais",
-        "blocos": [
-          {
-            "tipo": "item",
-            "texto": "Vamos gostar muito se, além disso tudo, você tiver:Curso técnico ou superior em andamento em Administração, Ciências Contábeis, Economia, Gestão Financeira, Engenharia de Produção, Tecnologia ou áreas correlatas"
-          },
-          {
-            "tipo": "item",
-            "texto": "Inglês intermediário"
-          },
-          {
-            "tipo": "item",
-            "texto": "Conhecimento ou experiência em Contas a Pagar e noções de lançamentos contábeis, centros de custo, débito e crédito"
-          },
-          {
-            "tipo": "item",
-            "texto": "Vivência com contratos, pedidos de compra, fornecedores ou controles orçamentários"
-          },
-          {
-            "tipo": "item",
-            "texto": "Familiaridade ou interesse em Microsoft Copilot, ChatGPT ou ferramentas similares"
-          },
-          {
-            "tipo": "item",
-            "texto": "Experiência inicial com Power Query, Power BI, Power Automate, criação de agentes ou automações."
           }
         ]
       }
@@ -5560,6 +4720,1081 @@
           {
             "tipo": "item",
             "texto": "Pessoas com deficiência são bem-vindas em todas as nossas oportunidades."
+          }
+        ]
+      }
+    ]
+  },
+  "12951122": {
+    "fonte": "texto",
+    "secoes": [
+      {
+        "titulo": "Responsabilidades",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Prestar suporte técnico de primeiro nível (N1) aos usuários, realizando o atendimento de incidentes e solicitações de serviços."
+          },
+          {
+            "tipo": "item",
+            "texto": "Registrar, classificar e realizar a triagem de chamados em ferramentas de ITSM."
+          },
+          {
+            "tipo": "item",
+            "texto": "Executar diagnósticos iniciais e solucionar problemas técnicos relacionados a hardware, software e acessos."
+          },
+          {
+            "tipo": "item",
+            "texto": "Acompanhar os chamados até sua resolução, garantindo o cumprimento dos SLAs estabelecidos."
+          },
+          {
+            "tipo": "item",
+            "texto": "Atuar como ponto único de contato entre os usuários e as áreas de tecnologia."
+          },
+          {
+            "tipo": "item",
+            "texto": "Escalar incidentes e solicitações para os níveis de suporte responsáveis, quando necessário."
+          },
+          {
+            "tipo": "item",
+            "texto": "Atualizar e manter a base de conhecimento com procedimentos e soluções recorrentes."
+          },
+          {
+            "tipo": "item",
+            "texto": "Aplicar boas práticas de ITIL no gerenciamento de incidentes e solicitações."
+          }
+        ]
+      },
+      {
+        "titulo": "Requisitos",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Requisitos necessáriosEnsino médio completo."
+          },
+          {
+            "tipo": "item",
+            "texto": "Desejável ensino superior cursando ou completo em Tecnologia da Informação, Sistemas de Informação, Redes ou áreas correlatas."
+          },
+          {
+            "tipo": "item",
+            "texto": "Experiência em Service Desk, Help Desk ou suporte técnico a usuários."
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimento em sistemas operacionais Windows e ferramentas Microsoft 365."
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimentos básicos em Active Directory, incluindo criação de usuários, desbloqueio e redefinição de senhas."
+          },
+          {
+            "tipo": "item",
+            "texto": "Experiência com ferramentas de ITSM para registro, classificação e acompanhamento de chamados."
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimento em atendimento remoto e ferramentas de acesso remoto."
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimento em processos de Gestão de Incidentes, Requisições e Escalonamento."
+          },
+          {
+            "tipo": "item",
+            "texto": "Requisitos desejáveisCurso técnico ou graduação em Tecnologia da Informação, Redes, Segurança da Informação ou áreas correlatas."
+          },
+          {
+            "tipo": "item",
+            "texto": "Certificação ITIL Foundation."
+          },
+          {
+            "tipo": "item",
+            "texto": "Certificações Microsoft Fundamentals (MS-900, AZ-900 ou equivalentes)."
+          },
+          {
+            "tipo": "item",
+            "texto": "Experiência com suporte a dispositivos móveis (Android e iOS)."
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimentos básicos em redes TCP/IP, VPN, DNS e conectividade."
+          }
+        ]
+      },
+      {
+        "titulo": "Informações adicionais",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Quer conhecer todas as nossas vagas?"
+          },
+          {
+            "tipo": "item",
+            "texto": "Acesse a nossa página:Hitss - Trabalhe Conoscohttps://globalhitss.gupy.io/https://www.hitss.com/br/https://www.hitss.com/politicas/Importante: Todas as nossas vagas são elegíveis para profissionais com deficiência, equidade de gênero e raça/ etnia."
+          }
+        ]
+      }
+    ]
+  },
+  "13000380": {
+    "fonte": "texto",
+    "secoes": [
+      {
+        "titulo": "Responsabilidades",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Requerimento: Conhecimento em tecnologia e aplicativos da Samsung desenvolvidos para celulares, TV e notebooks."
+          },
+          {
+            "tipo": "item",
+            "texto": "Boa comunicação, saber trabalha em equipe, organização, escrita e postura."
+          },
+          {
+            "tipo": "item",
+            "texto": "Descrição - Nível 2 para tratativa de casos em que a operação esteja em dúvida, realizando interação entre as áreas através de escalonamento pela ferramenta de Apps e Paymobi e/ou por e-mail."
+          },
+          {
+            "tipo": "item",
+            "texto": "Achou interessante?"
+          },
+          {
+            "tipo": "item",
+            "texto": "Venha fazer parte do nosso Time!!"
+          },
+          {
+            "tipo": "item",
+            "texto": "🙌Esperamos por você. ❤️#OneAtento#VemPraAtento #LI-Responsabilidades e atribuições"
+          }
+        ]
+      },
+      {
+        "titulo": "Requisitos",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Ensino superior cursando ou completo nas áreas de Tecnologia da Informação, Sistemas de Informação, Redes, Ciência da Computação ou afins."
+          },
+          {
+            "tipo": "item",
+            "texto": "Experiência com atendimento ao cliente e suporte técnico."
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimento em dispositivos móveis (tablets e smartphones) e conceitos de segurança da informação."
+          },
+          {
+            "tipo": "item",
+            "texto": "DiferenciaisExperiência com suporte a ambientes corporativos."
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimento em soluções de segurança para dispositivos móveis."
+          },
+          {
+            "tipo": "item",
+            "texto": "Perfil desejadoBoa comunicação verbal e escrita."
+          },
+          {
+            "tipo": "item",
+            "texto": "Capacidade analítica e resolução de problemas."
+          },
+          {
+            "tipo": "item",
+            "texto": "Organização e foco no cliente."
+          },
+          {
+            "tipo": "item",
+            "texto": "Facilidade para atuar em ambiente dinâmico e multicultural."
+          },
+          {
+            "tipo": "item",
+            "texto": "Ensino superior completo ou cursando"
+          },
+          {
+            "tipo": "item",
+            "texto": "Tempo mínimo de movimentação de Cargo/"
+          }
+        ]
+      },
+      {
+        "titulo": "Salário",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "04 meses"
+          },
+          {
+            "tipo": "item",
+            "texto": "Proatividade e senso de urgência."
+          },
+          {
+            "tipo": "item",
+            "texto": "Organização e atenção aos detalhes."
+          },
+          {
+            "tipo": "item",
+            "texto": "Responsabilidade e comprometimento com a qualidade do atendimento."
+          },
+          {
+            "tipo": "item",
+            "texto": "Capacidade de análise e resolução de problemas."
+          },
+          {
+            "tipo": "item",
+            "texto": "Empatia e foco na experiência do cliente."
+          },
+          {
+            "tipo": "item",
+            "texto": "Resiliência para atuar em situações de pressão."
+          },
+          {
+            "tipo": "item",
+            "texto": "Capacidade de trabalhar em equipe e colaborar com diferentes áreas."
+          },
+          {
+            "tipo": "item",
+            "texto": "Adaptabilidade para lidar com diferentes perfis de clientes e cenários técnicos."
+          },
+          {
+            "tipo": "item",
+            "texto": "Boa comunicação e escrita"
+          },
+          {
+            "tipo": "item",
+            "texto": "Facilidade para análise e resolução de dúvidas operacionais e suporte"
+          },
+          {
+            "tipo": "item",
+            "texto": "Já ter atuado com atendimento (VOZ + CHAT E-MAIL)"
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimentos intermediário em Pacote Office"
+          },
+          {
+            "tipo": "item",
+            "texto": "Competência: Igual ou maior que 100 (Good Performer)"
+          },
+          {
+            "tipo": "item",
+            "texto": "Absenteísmo: <"
+          },
+          {
+            "tipo": "item",
+            "texto": "ABS media dos 3 últimos meses igual ou inferior <4%."
+          },
+          {
+            "tipo": "item",
+            "texto": "Nota de Qualidade: >85 (maior que 85)"
+          },
+          {
+            "tipo": "item",
+            "texto": "Sem ocorrência de Medida Disciplinar nos últimos 3 meses"
+          }
+        ]
+      },
+      {
+        "titulo": "Informações adicionais",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Inscrições até 13/12SalárioR$ 2.100,00Horários de Trabalho﻿09:00 às 18:00Jornada de Trabalho200h mês | Escala 5x2 com folgas aos sábados e domingos."
+          },
+          {
+            "tipo": "item",
+            "texto": "A operação não para de funcionar em feriados e períodos festivos."
+          },
+          {
+            "tipo": "item",
+            "texto": "Local de Trabalho (PRESENCIAL): R."
+          },
+          {
+            "tipo": "item",
+            "texto": "Av."
+          },
+          {
+            "tipo": "item",
+            "texto": "João Carlos da Silva Borges, 1240, lote 19 a 31, Vila Cruzeiro, São Paulo/SP, CEP. 04726-002"
+          }
+        ]
+      }
+    ]
+  },
+  "12896936": {
+    "fonte": "texto",
+    "secoes": [
+      {
+        "titulo": "Responsabilidades",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Suporte técnico via telefone e ferramentas de gestão de atendimento"
+          },
+          {
+            "tipo": "item",
+            "texto": "Analisar/classificar as demandas e dúvidas dos usuários e se necessário direcionando para equipe de suporte nível 2 ou desenvolvimento"
+          },
+          {
+            "tipo": "item",
+            "texto": "Fazer acesso remoto para realizar ajustes e configurações de equipamentos e software dos usuários"
+          },
+          {
+            "tipo": "item",
+            "texto": "Criar/Atualizar manuais de utilização dos softwares"
+          },
+          {
+            "tipo": "item",
+            "texto": "Encaminhamento de usuários quando apropriado, para as devidas áreas de suporte."
+          }
+        ]
+      },
+      {
+        "titulo": "Requisitos",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Ensino Superior completo/andamento no setor de tecnologia"
+          },
+          {
+            "tipo": "item",
+            "texto": "Espanhol fluente"
+          },
+          {
+            "tipo": "item",
+            "texto": "Boas práticas de T."
+          },
+          {
+            "tipo": "item",
+            "texto": "Experiência em Service Desk."
+          }
+        ]
+      },
+      {
+        "titulo": "Informações adicionais",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "O que oferecemos?"
+          },
+          {
+            "tipo": "item",
+            "texto": "Modelo híbrido 4x1 (4 dias no escritório e 1 dia de home)"
+          },
+          {
+            "tipo": "item",
+            "texto": "Horário flexível"
+          },
+          {
+            "tipo": "item",
+            "texto": "Vale transporte"
+          },
+          {
+            "tipo": "item",
+            "texto": "Vale refeição"
+          },
+          {
+            "tipo": "item",
+            "texto": "Vale alimentação"
+          },
+          {
+            "tipo": "item",
+            "texto": "Plano médico"
+          },
+          {
+            "tipo": "item",
+            "texto": "Plano odontológico"
+          },
+          {
+            "tipo": "item",
+            "texto": "Participação nos lucros"
+          },
+          {
+            "tipo": "item",
+            "texto": "Day off de aniversário"
+          },
+          {
+            "tipo": "item",
+            "texto": "Parceria com Wellhub"
+          },
+          {
+            "tipo": "item",
+            "texto": "Desconto em empresas parceiras"
+          },
+          {
+            "tipo": "item",
+            "texto": "Zenklub - plataforma de apoio emocional aos nossos colaboradores"
+          },
+          {
+            "tipo": "item",
+            "texto": "Seguro de vida."
+          }
+        ]
+      }
+    ]
+  },
+  "13004907": {
+    "fonte": "html",
+    "secoes": [
+      {
+        "titulo": "Responsabilidades",
+        "blocos": [
+          {
+            "tipo": "subtitulo",
+            "texto": "Principais responsabilidades"
+          },
+          {
+            "tipo": "item",
+            "texto": "Definir e evoluir arquiteturas corporativas de infraestrutura para ambientes híbridos e multicloud;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Apoiar a definição de estratégias de adoção, evolução e migração para ambientes de nuvem;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Definir padrões arquiteturais para ambientes Microsoft Azure e AWS;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Apoiar a definição e evolução de Landing Zones;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Estabelecer diretrizes para arquiteturas multicloud;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Apoiar iniciativas de Cloud Governance e FinOps;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Definir arquiteturas e padrões para plataformas baseadas em OpenShift, Kubernetes e Docker;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Apoiar a evolução de ambientes de virtualização corporativa, incluindo Nutanix e VMware;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Definir estratégias para Infraestrutura como Código (IaC);"
+          },
+          {
+            "tipo": "item",
+            "texto": "Estabelecer padrões para utilização de Terraform, Ansible, GitOps e ArgoCD;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Definir arquiteturas voltadas à alta disponibilidade e resiliência;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Apoiar estratégias de Disaster Recovery, Backup Corporativo, Capacity Planning e Business Continuity;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Definir diretrizes para observabilidade de infraestrutura;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Apoiar a utilização de ferramentas como Prometheus, Grafana, Dynatrace e Zabbix;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Promover a integração entre ambientes on-premises e cloud;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Apoiar iniciativas de automação e evolução das plataformas de infraestrutura;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Elaborar e revisar documentos, padrões, modelos e demais artefatos de arquitetura;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Avaliar soluções tecnológicas sob a perspectiva de arquitetura, escalabilidade, disponibilidade, segurança, resiliência e eficiência operacional;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Atuar de forma consultiva junto às equipes responsáveis por infraestrutura, cloud e plataformas."
+          }
+        ]
+      },
+      {
+        "titulo": "Requisitos",
+        "blocos": [
+          {
+            "tipo": "subtitulo",
+            "texto": "Conhecimentos obrigatórios"
+          },
+          {
+            "tipo": "item",
+            "texto": "Cloud Computing"
+          },
+          {
+            "tipo": "item",
+            "texto": "Microsoft Azure;"
+          },
+          {
+            "tipo": "item",
+            "texto": "AWS;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Landing Zones;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Arquiteturas Multicloud;"
+          },
+          {
+            "tipo": "item",
+            "texto": "FinOps;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Cloud Governance."
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Plataformas"
+          },
+          {
+            "tipo": "item",
+            "texto": "OpenShift;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Kubernetes;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Docker;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Nutanix;"
+          },
+          {
+            "tipo": "item",
+            "texto": "VMware;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Virtualização corporativa."
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Infraestrutura como Código"
+          },
+          {
+            "tipo": "item",
+            "texto": "Terraform;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Ansible;"
+          },
+          {
+            "tipo": "item",
+            "texto": "GitOps;"
+          },
+          {
+            "tipo": "item",
+            "texto": "ArgoCD."
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Resiliência"
+          },
+          {
+            "tipo": "item",
+            "texto": "Alta disponibilidade;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Disaster Recovery;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Backup corporativo;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Capacity Planning;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Business Continuity."
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Observabilidade de Infraestrutura"
+          },
+          {
+            "tipo": "item",
+            "texto": "Prometheus;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Grafana;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Dynatrace;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Zabbix."
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Experiência desejável"
+          },
+          {
+            "tipo": "item",
+            "texto": "Será considerado um diferencial possuir experiência em:"
+          },
+          {
+            "tipo": "item",
+            "texto": "Definição de arquiteturas para ambientes híbridos;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Projetos de migração para nuvem;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Arquitetura e operação de ambientes OpenShift corporativos;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Definição e implementação de governança de infraestrutura;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Integração entre ambientes on-premises e cloud;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Arquiteturas orientadas à observabilidade e automação;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Projetos envolvendo ambientes multicloud;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Estratégias de alta disponibilidade e continuidade de negócios;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Automação e gerenciamento de infraestrutura utilizando práticas de Infrastructure as Code."
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Diferenciais"
+          },
+          {
+            "tipo": "item",
+            "texto": "Experiência em ambientes corporativos de grande escala;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Vivência com arquiteturas híbridas e multicloud;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Experiência com Azure e AWS;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Experiência em ambientes corporativos OpenShift/Kubernetes;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimento de práticas de FinOps e Cloud Governance;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Experiência com Terraform, Ansible, GitOps e ArgoCD;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Vivência em projetos de Disaster Recovery e Business Continuity;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Experiência na integração entre infraestrutura tradicional e cloud;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Experiência na implementação de infraestrutura orientada à automação e observabilidade."
+          }
+        ]
+      },
+      {
+        "titulo": "Informações adicionais",
+        "blocos": [
+          {
+            "tipo": "subtitulo",
+            "texto": "Tipo de contratação"
+          },
+          {
+            "tipo": "texto",
+            "texto": ": CLT"
+          },
+          {
+            "tipo": "item",
+            "texto": "Vale-refeição ou Alimentação pago por dia trabalhado no cartão Alelo;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Vale-transporte desconto de 6% sob o benefício de acordo com a CCT;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Plano de Saúde Coparticipativo;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Plano Odontológico;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Seguro de Vida;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Wellhub;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Clube de Vantagens;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Auxílio Creche (quando previsto em convenção ou acordo coletivo)."
+          }
+        ]
+      }
+    ]
+  },
+  "12917158": {
+    "fonte": "html",
+    "secoes": [
+      {
+        "titulo": "Responsabilidades",
+        "blocos": [
+          {
+            "tipo": "texto",
+            "texto": "O Assistente de Infraestrutura irá apoiar o processo de Gestão de Mudanças de TI, contribuindo para o registro, acompanhamento, comunicação e documentação das alterações realizadas em infraestrutura, sistemas, aplicações, redes, segurança da informação e serviços de tecnologia. Atuará no suporte às etapas do processo, acompanhando prazos, organizando evidências e verificando o cumprimento dos procedimentos estabelecidos, sob orientação da equipe responsável, contribuindo para a redução de riscos e a estabilidade dos ambientes tecnológicos."
+          },
+          {
+            "tipo": "item",
+            "texto": "Atuar no apoio operacional à Gestão de Mudanças de TI, realizando o registro, acompanhamento e controle das solicitações de mudanças, garantindo o cumprimento dos fluxos de aprovação, documentação e governança estabelecidos."
+          },
+          {
+            "tipo": "item",
+            "texto": "Apoiar a organização das reuniões de avaliação de mudanças (CAB), acompanhar cronogramas, janelas de manutenção e planos de contingência, além de apoiar a comunicação entre as equipes de Tecnologia e demais áreas envolvidas."
+          },
+          {
+            "tipo": "item",
+            "texto": "Assegurar a atualização dos registros em ferramentas de ITSM."
+          },
+          {
+            "tipo": "item",
+            "texto": "Apoiar no alinhamento entre equipes de Infraestrutura, Redes, Nuvem, Segurança, Sistemas e fornecedores, além de elaborar comunicações executivas sobre mudanças de alto impacto."
+          },
+          {
+            "tipo": "item",
+            "texto": "Contribuir para a atualização de sistemas e controles, elaboração de relatórios e indicadores, organização de evidências para auditorias e identificação de oportunidades de melhoria nos processos, em alinhamento às boas práticas de Governança de TI e ITIL."
+          }
+        ]
+      },
+      {
+        "titulo": "Requisitos",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Ensino superior cursando ou completo em Tecnologia da Informação, Sistemas de Informação, Ciência da Computação, Engenharia da Computação ou áreas correlatas."
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimento básico em processos de TI e Governança de TI."
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimento em conceitos de Gestão de Mudanças e boas práticas ITIL será considerado um diferencial."
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimento em Excel e elaboração de relatórios e indicadores."
+          }
+        ]
+      },
+      {
+        "titulo": "Informações adicionais",
+        "blocos": [
+          {
+            "tipo": "texto",
+            "texto": "Modelo de trabalho remoto."
+          }
+        ]
+      }
+    ]
+  },
+  "13006628": {
+    "fonte": "texto",
+    "secoes": [
+      {
+        "titulo": "Responsabilidades",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "O que esperamos que você realize: Descreva atividades, importância da operação/projeto e jornada."
+          }
+        ]
+      },
+      {
+        "titulo": "Requisitos",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Estamos em busca de um(a) Analista de Riscos de TI Pleno para atuar na reestruturação da área de Riscos de TI."
+          },
+          {
+            "tipo": "item",
+            "texto": "Procuramos um profissional com perfil analítico e investigativo, experiência em Governança e Gestão de Riscos de TI e espanhol avançado, que tenha atuado em ambientes de tecnologia, infraestrutura, desenvolvimento ou sustentação de sistemas.🚀 Principais responsabilidadesRealizar assessments de riscos recorrentes nas operações de TI, abrangendo infraestrutura, desenvolvimento e sustentação de aplicações."
+          },
+          {
+            "tipo": "item",
+            "texto": "Identificar, avaliar e monitorar riscos relacionados a ambientes tecnológicos, acessos, segurança da informação, gestão de mudanças e continuidade."
+          },
+          {
+            "tipo": "item",
+            "texto": "Avaliar controles internos, coletar e validar evidências de conformidade."
+          },
+          {
+            "tipo": "item",
+            "texto": "Elaborar e atualizar cartas de risco e planos de ação."
+          },
+          {
+            "tipo": "item",
+            "texto": "Acompanhar gestores e equipes técnicas na execução dos planos de tratamento até sua conclusão."
+          },
+          {
+            "tipo": "item",
+            "texto": "Apoiar avaliações de riscos em novas operações."
+          },
+          {
+            "tipo": "item",
+            "texto": "Elaborar indicadores e relatórios gerenciais."
+          },
+          {
+            "tipo": "item",
+            "texto": "Apoiar análises de incidentes e identificação de causas e oportunidades de melhoria.🎯 Requisitos obrigatóriosExperiência em Gestão de Riscos de TI, Governança, Compliance ou Segurança da Informação."
+          },
+          {
+            "tipo": "item",
+            "texto": "Vivência em ambientes de infraestrutura, desenvolvimento ou sustentação de aplicações."
+          },
+          {
+            "tipo": "item",
+            "texto": "Experiência com assessments de riscos, levantamento de evidências e acompanhamento de planos de ação."
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimento em controles de TI, segurança da informação e boas práticas de governança."
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimento em ISO 27001, NIST, COBIT ou frameworks similares."
+          },
+          {
+            "tipo": "item",
+            "texto": "Espanhol avançado."
+          },
+          {
+            "tipo": "item",
+            "texto": "Inglês fluente."
+          },
+          {
+            "tipo": "item",
+            "texto": "Boa comunicação oral e escrita, organização e capacidade analítica.⭐ DiferenciaisConhecimento em infraestrutura, cloud, servidores, redes e backup."
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimento em SDLC, DevOps, gestão de mudanças e segregação de funções."
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimento em LGPD e OWASP."
+          },
+          {
+            "tipo": "item",
+            "texto": "Vivência com ferramentas como ServiceNow, Jira, Azure DevOps e Power BI."
+          },
+          {
+            "tipo": "item",
+            "texto": "Experiência em outsourcing de TI e operações multicliente."
+          },
+          {
+            "tipo": "item",
+            "texto": "Certificações ITIL e ISO 27001."
+          },
+          {
+            "tipo": "item",
+            "texto": "Informações adicionais🍛 Vale-alimentação ou vale-refeição"
+          },
+          {
+            "tipo": "item",
+            "texto": "👨🏼‍🎓 Desconto em cursos, universidades e instituições de idiomas"
+          },
+          {
+            "tipo": "item",
+            "texto": "📚 Academia Stefanini — plataforma com cursos on-line, gratuitos, atualizados e com certificado"
+          },
+          {
+            "tipo": "item",
+            "texto": "🗣 Mentoring"
+          },
+          {
+            "tipo": "item",
+            "texto": "💉 Clube de vantagens para consultas e exames"
+          },
+          {
+            "tipo": "item",
+            "texto": "🏥 Assistência médica"
+          },
+          {
+            "tipo": "item",
+            "texto": "🦷 Assistência odontológica"
+          },
+          {
+            "tipo": "item",
+            "texto": "💰 Clube de vantagens e descontos nos melhores estabelecimentos"
+          },
+          {
+            "tipo": "item",
+            "texto": "🛫 Clube de viagens"
+          },
+          {
+            "tipo": "item",
+            "texto": "🐶 Convênio para pets."
+          }
+        ]
+      }
+    ]
+  },
+  "13002634": {
+    "fonte": "texto",
+    "secoes": [
+      {
+        "titulo": "Responsabilidades",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Atuar na sustentação de sistemas corporativos, garantindo disponibilidade, estabilidade e continuidade das operações."
+          },
+          {
+            "tipo": "item",
+            "texto": "Realizar a interface entre as áreas de negócio, equipes técnicas e fornecedores de tecnologia, como a Kyndryl."
+          },
+          {
+            "tipo": "item",
+            "texto": "Acompanhar incidentes, problemas, chamados e solicitações de melhorias."
+          },
+          {
+            "tipo": "item",
+            "texto": "Direcionar demandas aos times técnicos, acompanhando prioridades, prazos e entregas."
+          },
+          {
+            "tipo": "item",
+            "texto": "Monitorar indicadores de desempenho e níveis de serviço (SLAs)."
+          },
+          {
+            "tipo": "item",
+            "texto": "Acompanhar ambientes e soluções envolvendo Oracle, Manhattan, Power BI e Teradata."
+          },
+          {
+            "tipo": "item",
+            "texto": "Apoiar a identificação de causas-raiz e a implementação de soluções definitivas."
+          },
+          {
+            "tipo": "item",
+            "texto": "Participar de reuniões de alinhamento técnico e operacional com stakeholders."
+          },
+          {
+            "tipo": "item",
+            "texto": "Identificar oportunidades de melhoria contínua nos processos de TI."
+          }
+        ]
+      },
+      {
+        "titulo": "Requisitos",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Nível superior completo Experiência comprovada na área de atuaçãoInformações adicionaisBenefíciosSaúde e Bem-estar para você e seus(suas) dependentes:Assistência Médica."
+          },
+          {
+            "tipo": "item",
+            "texto": "Assistência Odontológica."
+          },
+          {
+            "tipo": "item",
+            "texto": "Seguro de Vida."
+          },
+          {
+            "tipo": "item",
+            "texto": "Parceria com academias (GymPass e TotalPass)."
+          },
+          {
+            "tipo": "item",
+            "texto": "Como empresa cidadã, também oferecemos extensão da Licença Maternidade/Parentalidade e Paternidade."
+          },
+          {
+            "tipo": "item",
+            "texto": "SESC: Para você e sua família aproveitarem os benefícios nas áreas de educação, saúde, cultura e lazer."
+          },
+          {
+            "tipo": "item",
+            "texto": "Na empresa:Vale refeição ou refeição no local (CDs)."
+          },
+          {
+            "tipo": "item",
+            "texto": "PPR: Programa Anual de Participação nos Resultados."
+          },
+          {
+            "tipo": "item",
+            "texto": "Vale Transporte."
+          },
+          {
+            "tipo": "item",
+            "texto": "Benefícios que só o GPA tem:Universidade do Varejo GPA: Valorizamos o protagonismo e incentivamos o autodesenvolvimento dos nossos(as) colaboradores(as) e você poderá ter acesso a ferramentas, conteúdos e soluções educacionais atuais e de excelente qualidade para o seu desenvolvimento."
+          },
+          {
+            "tipo": "item",
+            "texto": "Prosin: Programa de recrutamento interno com oportunidades que contribuem para o desenvolvimento da sua carreira."
+          },
+          {
+            "tipo": "item",
+            "texto": "Programa VEM: Para você aproveitar os descontos em produtos das marcas próprias do GPA."
+          },
+          {
+            "tipo": "item",
+            "texto": "Serviço Social:Atendimento gratuito com psicólogos e assistentes sociais, para você e seus familiares, 7 dias por semana, 24 horas por dia."
+          },
+          {
+            "tipo": "item",
+            "texto": "Você também pode optar por:Cooperativa de Crédito (participantes da Cooperativa possuem descontos exclusivos com empresas parceiras)."
+          },
+          {
+            "tipo": "item",
+            "texto": "Previdência Privada."
           }
         ]
       }
