@@ -1,714 +1,4 @@
 {
-  "12944979": {
-    "fonte": "texto",
-    "secoes": [
-      {
-        "titulo": "Responsabilidades",
-        "blocos": [
-          {
-            "tipo": "item",
-            "texto": "Atendimento Multicanal e Triagem: Atender, registrar, categorizar e priorizar chamados recebidos via telefone, e-mail, chat e portal de tickets, assegurando uma comunicação clara e empática.🔹 Suporte Técnico N1: Prestar suporte remoto resolutivo para demandas de primeiro nível (reset de senhas, acesso a sistemas, falhas de impressão e configurações básicas de e-mail).🔹 Gestão de Fila e Escalonamento: Monitorar chamados em aberto para garantir retornos constantes e o cumprimento rigoroso dos SLAs, realizando o escalonamento estruturado de demandas complexas para o suporte N2 ou áreas especialistas.🔹 Ciclo de Vida de Usuários: Apoiar ativamente os processos de onboarding e offboarding corporativo (criação de contas de e-mail, liberação e revogação de acessos sistêmicos).🔹 Base de Conhecimento: Documentar soluções aplicadas e procedimentos operacionais diretamente no sistema de chamados e na base de conhecimento da equipe."
-          },
-          {
-            "tipo": "item",
-            "texto": "Requisitos e qualificações✅ Vivência prática com rotinas de Service Desk (N1), atendimento remoto e uso de ferramentas corporativas de acesso remoto.✅ Domínio no suporte a Sistemas Operacionais (com foco principal em ambiente Windows) e ao ecossistema Pacote Office / Microsoft 365.✅ Experiência no uso de sistemas de gestão de chamados (ITSM) e acompanhamento rigoroso de SLAs.✅ Conhecimento prático em Active Directory (AD) e administração básica de gestão de acessos.✅ Noções estruturadas de redes de computadores, conectividade básica e diagnóstico/manutenção de hardware e periféricos.✅ Familiaridade com boas práticas e diretrizes de Segurança da Informação aplicadas ao suporte ao usuário."
-          }
-        ]
-      },
-      {
-        "titulo": "Informações adicionais",
-        "blocos": [
-          {
-            "tipo": "item",
-            "texto": "ESCALA: Segunda à sexta, em regime 100% presencial.🕑 HORÁRIO: TER A SEX - 07:30-17H30 | SÁB 07:30-16:30."
-          },
-          {
-            "tipo": "item",
-            "texto": "BENEFÍCIOS:🍽️ VALE-REFEIÇÃO: R$ 32,00 por dia trabalhado, através do Cartão Flash Benefícios.🚌 VALE-TRANSPORTE:Opcional, com desconto em folha de pagamento de 6% sobre o salário-base do colaborador.🏨 CONVÊNIO MÉDICO: Plano Amil, 100% custeado para o colaborador."
-          },
-          {
-            "tipo": "item",
-            "texto": "Extensivo a cônjuge e filhos até 24 anos, com desconto mensal e de coparticipação em folha, conforme política interna.🦷 CONVÊNIO ODONTOLÓGICO: Opcional, Plano Amil, com desconto em folha conforme o plano selecionado."
-          },
-          {
-            "tipo": "item",
-            "texto": "Extensivo a cônjuge e filhos até 24 anos, com desconto em folha.🛡️ SEGURO DE VIDA Cobertura corporativa para garantir a sua tranquilidade e a segurança da sua família.💪 TOTALPASS: Acesso a uma ampla rede de academias e estúdios de bem-estar, com plano extensível aos seus dependentes.🎓 UNIVERSIDADE ENGEMON Plataforma de cursos com certificados digitais, focada no seu desenvolvimento técnico e profissional.🍼 KIT NATALIDADE Um mimo preparado com carinho para celebrar a chegada do mais novo membro da sua família.🧸 AUXÍLIO CRECHE:Reembolso para filhos até 60 meses de acordo com a convenção coletiva vigente."
-          },
-          {
-            "tipo": "item",
-            "texto": "Para solicitar o auxílio é necessário enviar documento comprovatório.🧩 AUXÍLIO CRIANÇA EXCEPCIONAL Auxílio financeiro para filhos ou dependentes portadores de necessidades especiais, de acordo com a convenção coletiva vigente."
-          },
-          {
-            "tipo": "item",
-            "texto": "Para solicitar o auxílio é necessário enviar o laudo comprobatório."
-          }
-        ]
-      }
-    ]
-  },
-  "12927330": {
-    "fonte": "texto",
-    "secoes": [
-      {
-        "titulo": "Responsabilidades",
-        "blocos": [
-          {
-            "tipo": "item",
-            "texto": "Realizar atendimento técnico presencial (On-site), identificando e solucionando problemas relacionados a hardware, softwares, sistemas e aplicativos corporativos."
-          },
-          {
-            "tipo": "item",
-            "texto": "Prestar suporte a microcomputadores, notebooks, smartphones, tablets, totens, impressoras e demais periféricos."
-          },
-          {
-            "tipo": "item",
-            "texto": "Diagnosticar falhas de conectividade, incluindo conexões físicas entre equipamentos e pontos de rede."
-          },
-          {
-            "tipo": "item",
-            "texto": "Aplicar soluções emergenciais e alternativas para restabelecer os serviços, acompanhando a implementação da solução definitiva."
-          },
-          {
-            "tipo": "item",
-            "texto": "Executar atividades de instalação, movimentação, adição e alteração de equipamentos (IMAC)."
-          },
-          {
-            "tipo": "item",
-            "texto": "Realizar instalação e configuração de computadores, periféricos, sistemas operacionais, aplicativos e softwares corporativos."
-          },
-          {
-            "tipo": "item",
-            "texto": "Executar atualizações de sistemas operacionais, aplicativos e aplicação de patches de correção, conforme orientações da equipe responsável pela Gestão de Ativos."
-          },
-          {
-            "tipo": "item",
-            "texto": "Registrar movimentações de equipamentos e atendimentos nas ferramentas de gerenciamento de serviços de TI (ITSM)."
-          },
-          {
-            "tipo": "item",
-            "texto": "Realizar atualização de inventário, identificação de necessidades de substituição ou atualização de equipamentos e execução de ações preventivas."
-          },
-          {
-            "tipo": "item",
-            "texto": "Apoiar a distribuição e instalação de novos softwares, releases, aplicativos e atualizações, realizando instalações manuais quando não for possível executar remotamente."
-          },
-          {
-            "tipo": "item",
-            "texto": "Prestar atendimento dedicado às áreas críticas, conforme programação e necessidade da operação."
-          },
-          {
-            "tipo": "item",
-            "texto": "Atuar em conjunto com as equipes de suporte remoto, garantindo a continuidade dos serviços e o cumprimento dos níveis de serviço (SLAs)."
-          }
-        ]
-      },
-      {
-        "titulo": "Requisitos",
-        "blocos": [
-          {
-            "tipo": "item",
-            "texto": "Ensino superior cursando na área de TI"
-          },
-          {
-            "tipo": "item",
-            "texto": "Experiência com suporte técnico em TI."
-          },
-          {
-            "tipo": "item",
-            "texto": "Conhecimentos em manutenção e configuração de equipamentos de informática, instalação de softwares e sistemas operacionais."
-          },
-          {
-            "tipo": "item",
-            "texto": "Vivência com atendimento presencial a usuários e resolução de incidentes técnicos."
-          },
-          {
-            "tipo": "item",
-            "texto": "Informações adicionais🍛 Vale-alimentação ou vale-refeição"
-          },
-          {
-            "tipo": "item",
-            "texto": "👨🏼‍🎓 Desconto em cursos, universidades e instituições de idiomas"
-          },
-          {
-            "tipo": "item",
-            "texto": "📚 Academia Stefanini — plataforma com cursos on-line, gratuitos, atualizados e com certificado"
-          },
-          {
-            "tipo": "item",
-            "texto": "🗣 Mentoring"
-          },
-          {
-            "tipo": "item",
-            "texto": "💉 Clube de vantagens para consultas e exames"
-          },
-          {
-            "tipo": "item",
-            "texto": "🏥 Assistência médica"
-          },
-          {
-            "tipo": "item",
-            "texto": "🦷 Assistência odontológica"
-          },
-          {
-            "tipo": "item",
-            "texto": "💰 Clube de vantagens e descontos nos melhores estabelecimentos"
-          },
-          {
-            "tipo": "item",
-            "texto": "🛫 Clube de viagens"
-          },
-          {
-            "tipo": "item",
-            "texto": "🐶 Convênio para pets."
-          }
-        ]
-      }
-    ]
-  },
-  "12940122": {
-    "fonte": "html",
-    "secoes": [
-      {
-        "titulo": "Responsabilidades",
-        "blocos": [
-          {
-            "tipo": "texto",
-            "texto": "Prestar suporte técnico aos usuários internos e externos da organização, garantindo o funcionamento adequado dos sistemas, softwares e equipamentos de informática. Atuar no diagnóstico e na resolução de problemas técnicos, contribuindo para a continuidade das operações e a qualidade dos serviços de TI."
-          }
-        ]
-      },
-      {
-        "titulo": "Requisitos",
-        "blocos": [
-          {
-            "tipo": "subtitulo",
-            "texto": "Principais responsabilidades"
-          },
-          {
-            "tipo": "item",
-            "texto": "Realizar diagnóstico e resolução de incidentes técnicos relacionados a hardware, software, sistemas e equipamentos de informática;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Prestar suporte técnico remoto e presencial aos usuários, auxiliando na configuração e utilização dos recursos tecnológicos;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Instalar, configurar, atualizar e realizar manutenção de softwares e hardwares;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Acompanhar e administrar chamados técnicos, garantindo o tratamento e a resolução das solicitações dentro dos prazos estabelecidos;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Identificar necessidades de atualização, melhoria e adequação dos sistemas e equipamentos;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Orientar e fornecer treinamentos básicos aos usuários sobre a utilização adequada dos sistemas e ferramentas de informática;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Elaborar e atualizar documentações, procedimentos e guias de utilização dos sistemas;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Apoiar projetos de implementação de novas tecnologias e atualização da infraestrutura de TI;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Realizar manutenções preventivas nos equipamentos, visando garantir seu funcionamento e disponibilidade;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Apoiar a equipe de TI na identificação de possíveis vulnerabilidades e na implementação de medidas de segurança da informação."
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "Requisitos e qualificações"
-          },
-          {
-            "tipo": "item",
-            "texto": "Ensino superior incompleto (desejável);"
-          },
-          {
-            "tipo": "item",
-            "texto": "Conhecimentos básicos em hardware, software e sistemas operacionais;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Noções de instalação, configuração e manutenção de equipamentos de informática;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Boa comunicação e habilidade para atendimento aos usuários;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Organização, proatividade e capacidade de análise e resolução de problemas."
-          }
-        ]
-      },
-      {
-        "titulo": "Informações adicionais",
-        "blocos": [
-          {
-            "tipo": "texto",
-            "texto": "🍛 Vale-alimentação ou vale-refeição;"
-          },
-          {
-            "tipo": "texto",
-            "texto": "👨🏼‍🎓 Desconto em cursos, universidades e instituições de idiomas;"
-          },
-          {
-            "tipo": "texto",
-            "texto": "📚 Academia Stefanini — plataforma com cursos on-line, gratuitos, atualizados e com certificado;"
-          },
-          {
-            "tipo": "texto",
-            "texto": "🗣 Mentoring;"
-          },
-          {
-            "tipo": "texto",
-            "texto": "💉 Clube de vantagens para consultas e exames;"
-          },
-          {
-            "tipo": "texto",
-            "texto": "🏥 Assistência médica;"
-          },
-          {
-            "tipo": "texto",
-            "texto": "🦷 Assistência odontológica;"
-          },
-          {
-            "tipo": "texto",
-            "texto": "💰 Clube de vantagens e descontos nos melhores estabelecimentos;"
-          },
-          {
-            "tipo": "texto",
-            "texto": "🛫 Clube de viagens;"
-          },
-          {
-            "tipo": "texto",
-            "texto": "🐶 Convênio para pets."
-          }
-        ]
-      }
-    ]
-  },
-  "12946406": {
-    "fonte": "texto",
-    "secoes": [
-      {
-        "titulo": "Responsabilidades",
-        "blocos": [
-          {
-            "tipo": "item",
-            "texto": "Atender chamados via Service Desk e e-mail (suporte nível 1), registrando e acompanhando as ocorrências até a solução"
-          },
-          {
-            "tipo": "item",
-            "texto": "Instalar, configurar, formatar e manter computadores, notebooks, impressoras e periféricos"
-          },
-          {
-            "tipo": "item",
-            "texto": "Executar e apoiar os planos de manutenção preventiva e corretiva de equipamentos"
-          },
-          {
-            "tipo": "item",
-            "texto": "Apoiar a administração da rede local (pontos de rede, conectividade, Wi-Fi) e regras básicas de firewall, sob orientação do time"
-          },
-          {
-            "tipo": "item",
-            "texto": "Apoiar a sustentação das ferramentas de atendimento ao usuário, incluindo chatbot"
-          },
-          {
-            "tipo": "item",
-            "texto": "Acompanhar entregas de fornecedores e de sistemas diversos"
-          },
-          {
-            "tipo": "item",
-            "texto": "Apoiar projetos: levantar requisitos, realizar testes e homologações (inclusive de pacotes front-end) e produzir relatórios e documentações."
-          }
-        ]
-      },
-      {
-        "titulo": "Requisitos",
-        "blocos": [
-          {
-            "tipo": "item",
-            "texto": "Ensino técnico ou superior em andamento ou concluído em TI (Redes, Sistemas de Informação, Ciência da Computação, Análise e Desenvolvimento de Sistemas ou áreas afins)"
-          },
-          {
-            "tipo": "item",
-            "texto": "Conhecimentos práticos em suporte a usuários, formatação e manutenção de microcomputadores (adquiridos em curso, estágio, projetos pessoais ou experiência profissional)."
-          },
-          {
-            "tipo": "item",
-            "texto": "Conhecimento em instalação e configuração de Windows e pacote Office/Microsoft 365"
-          },
-          {
-            "tipo": "item",
-            "texto": "Noções de redes: TCP/IP, DHCP, DNS, cabeamento e Wi-Fi"
-          },
-          {
-            "tipo": "item",
-            "texto": "Boa comunicação, organização e capacidade de documentar atividades realizadas"
-          },
-          {
-            "tipo": "item",
-            "texto": "Postura proativa, curiosidade e disposição para aprender."
-          },
-          {
-            "tipo": "item",
-            "texto": "Diferenciais:Experiência anterior com suporte técnico, inclusive estágio"
-          },
-          {
-            "tipo": "item",
-            "texto": "Noções de firewall (pfSense, Fortinet, Sophos ou similares)"
-          },
-          {
-            "tipo": "item",
-            "texto": "Noções de Active Directory e gerenciamento de usuários"
-          },
-          {
-            "tipo": "item",
-            "texto": "Experiência com ferramentas de chamados (GLPI, Jira Service Management, ServiceNow ou similares)"
-          },
-          {
-            "tipo": "item",
-            "texto": "Noções de Linux"
-          },
-          {
-            "tipo": "item",
-            "texto": "Contato com testes de sistemas ou homologação"
-          },
-          {
-            "tipo": "item",
-            "texto": "Certificações de entrada (CompTIA A+, Network+, CCNA, ITIL Foundation) ou cursos em andamento."
-          }
-        ]
-      },
-      {
-        "titulo": "Informações adicionais",
-        "blocos": [
-          {
-            "tipo": "item",
-            "texto": "Regime de contratação: CLTLocal de atuação: Rua da Consolação – Cerqueira César (região da Av."
-          },
-          {
-            "tipo": "item",
-            "texto": "Paulista), São Paulo/SPModelo de trabalho: 100% presencialPlano de Saúde"
-          },
-          {
-            "tipo": "item",
-            "texto": "Plano Odontológico"
-          },
-          {
-            "tipo": "item",
-            "texto": "Seguro de Vida"
-          },
-          {
-            "tipo": "item",
-            "texto": "Vale-transporte"
-          },
-          {
-            "tipo": "item",
-            "texto": "Vale-refeição ou alimentação"
-          },
-          {
-            "tipo": "item",
-            "texto": "Wellhub (Gympass)"
-          },
-          {
-            "tipo": "item",
-            "texto": "Clube de Vantagens."
-          }
-        ]
-      }
-    ]
-  },
-  "12855878": {
-    "fonte": "html",
-    "secoes": [
-      {
-        "titulo": "Responsabilidades",
-        "blocos": [
-          {
-            "tipo": "item",
-            "texto": "Atuar no"
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "suporte técnico de 1"
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "º"
-          },
-          {
-            "tipo": "texto",
-            "texto": "e 2º nível"
-          },
-          {
-            "tipo": "texto",
-            "texto": "aos sistemas e aplicações da empresa, realizando análises e investigações de incidentes."
-          },
-          {
-            "tipo": "item",
-            "texto": "Investigar problemas em aplicações, integrações e bancos de dados, identificando possíveis causas e propondo soluções."
-          },
-          {
-            "tipo": "item",
-            "texto": "Realizar análise de logs, consultas SQL e leitura de código-fonte para apoiar o diagnóstico de falhas."
-          },
-          {
-            "tipo": "item",
-            "texto": "Analisar e validar o funcionamento de APIs e integrações entre sistemas, utilizando ferramentas como Postman."
-          },
-          {
-            "tipo": "item",
-            "texto": "Executar testes funcionais e de validação após correções, atualizações ou implantações de sistemas."
-          },
-          {
-            "tipo": "item",
-            "texto": "Atuar em conjunto com os times de desenvolvimento, QA, infraestrutura e banco de dados na resolução de incidentes."
-          },
-          {
-            "tipo": "item",
-            "texto": "Registrar, documentar e acompanhar incidentes, garantindo informações claras para análise, escalonamento e resolução."
-          },
-          {
-            "tipo": "item",
-            "texto": "Monitorar os chamados sob sua responsabilidade, respeitando prioridades, criticidade e acordos de nível de serviço (SLAs)."
-          },
-          {
-            "tipo": "item",
-            "texto": "Criar e manter documentação técnica, procedimentos operacionais e base de conhecimento."
-          },
-          {
-            "tipo": "item",
-            "texto": "Identificar problemas recorrentes e propor ações preventivas e melhorias nos processos de sustentação."
-          },
-          {
-            "tipo": "item",
-            "texto": "Utilizar ferramentas de Inteligência Artificial para apoiar investigações técnicas, análise de código, logs, documentação e ganho de produtividade, respeitando as políticas de segurança da informação."
-          }
-        ]
-      },
-      {
-        "titulo": "Requisitos",
-        "blocos": [
-          {
-            "tipo": "texto",
-            "texto": "E para ver se de fato rolou"
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "aquele"
-          },
-          {
-            "tipo": "texto",
-            "texto": "match, confira os requisitos necessários:"
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "Formação:"
-          },
-          {
-            "tipo": "texto",
-            "texto": "Graduação completa nas seguintes áreas: Análise de Sistemas, Sistemas da Informação, Ciências da Computação, Engenharia de Software ou afins."
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "Técnicas (Hard Skills):"
-          },
-          {
-            "tipo": "item",
-            "texto": "Domínio em análise de código-fonte, com forte preferência pela linguagem C#."
-          },
-          {
-            "tipo": "item",
-            "texto": "Domínio em bancos de dados relacionais (SQL), com autonomia para análise, criação e manutenção de Procedures, Functions e rotinas complexas."
-          },
-          {
-            "tipo": "item",
-            "texto": "Conhecimento prático em testes, análise e consumo de APIs utilizando o Postman."
-          },
-          {
-            "tipo": "item",
-            "texto": "Vivência com ferramentas de versionamento de código, especificamente GitLab."
-          },
-          {
-            "tipo": "item",
-            "texto": "Familiaridade com bancos de dados não relacionais (MongoDB)."
-          },
-          {
-            "tipo": "item",
-            "texto": "Experiência na utilização de ferramentas de Inteligência Artificial generativa, como Gemini ou Claude, para apoiar atividades do dia a dia, incluindo análise de código, investigação de incidentes, interpretação de logs, consultas SQL, documentação técnica e resolução de problemas."
-          },
-          {
-            "tipo": "item",
-            "texto": "Familiaridade com boas práticas de utilização de IA, respeitando as diretrizes de segurança e confidencialidade das informações corporativas."
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "Comportamentais (Soft Skills):"
-          },
-          {
-            "tipo": "item",
-            "texto": "Perfil analítico, investigativo para o troubleshooting"
-          },
-          {
-            "tipo": "texto",
-            "texto": "e orientado à resolução de problemas."
-          },
-          {
-            "tipo": "item",
-            "texto": "Autonomia para conduzir investigações técnicas e buscar soluções."
-          },
-          {
-            "tipo": "item",
-            "texto": "Organização e capacidade de priorizar atividades conforme impacto e criticidade."
-          },
-          {
-            "tipo": "item",
-            "texto": "Boa comunicação para interação com usuários, equipes técnicas e áreas de negócio."
-          },
-          {
-            "tipo": "item",
-            "texto": "Proatividade para identificar melhorias e prevenir a recorrência de incidentes."
-          },
-          {
-            "tipo": "item",
-            "texto": "Colaboração, senso de responsabilidade, compromisso com a qualidade dos serviços"
-          },
-          {
-            "tipo": "texto",
-            "texto": "e atenção aos detalhes."
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "Diferenciais :"
-          },
-          {
-            "tipo": "item",
-            "texto": "Familiaridade com ferramentas de observabilidade, monitoramento e logs."
-          },
-          {
-            "tipo": "item",
-            "texto": "Experiência com Jira ou ferramentas similares de gestão de chamados."
-          },
-          {
-            "tipo": "item",
-            "texto": "Noções de Cloud Computing, preferencialmente com vivência em Google Cloud Platform (GCP)."
-          },
-          {
-            "tipo": "item",
-            "texto": "Experiência na análise de incidentes de sistemas transacionais e integrações com parceiros."
-          }
-        ]
-      },
-      {
-        "titulo": "Informações adicionais",
-        "blocos": [
-          {
-            "tipo": "texto",
-            "texto": "O que você vai encontrar:"
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "Plano de medicamentos"
-          },
-          {
-            "tipo": "texto",
-            "texto": "Cobertura de 50% para a compra de medicamentos gerais com receita médica e de 100% para medicamentos prescritos voltados à saúde da mulher."
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "Bem-estar 360º:"
-          },
-          {
-            "tipo": "item",
-            "texto": "Totalpass"
-          },
-          {
-            "tipo": "item",
-            "texto": "Conexa Saúde: terapia online"
-          },
-          {
-            "tipo": "item",
-            "texto": "Planos alimentares personalizados"
-          },
-          {
-            "tipo": "item",
-            "texto": "Check-up de bem-estar: Descubra como está a sua saúde física e mental"
-          },
-          {
-            "tipo": "item",
-            "texto": "Conteúdos de bem-estar físico e mental"
-          },
-          {
-            "tipo": "item",
-            "texto": "Plataforma com mais de 3.500 videoaulas de diversas modalidades para atividade física"
-          },
-          {
-            "tipo": "texto",
-            "texto": "E mais:"
-          },
-          {
-            "tipo": "item",
-            "texto": "Plano de Saúde Amil (coparticipativo);"
-          },
-          {
-            "tipo": "item",
-            "texto": "Plano Odontológico Amil;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Seguro de Vida Metflife;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Vale refeição ou vale alimentação;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Onhappy - Plataforma de desconto em viagens;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Valorização a diversidade;"
-          },
-          {
-            "tipo": "item",
-            "texto": "No dress - code (coloque sua bermuda sempre que quiser!!!);"
-          },
-          {
-            "tipo": "item",
-            "texto": "Emendas de todos os feriados;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Trabalho Híbrido (2 dias no escritório em São Caetano);"
-          },
-          {
-            "tipo": "item",
-            "texto": "Day-off de aniversário;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Muita animação (adoramos uma festa!!)"
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "E aí, deu match? Então venha fazer a diferença com a gente!"
-          }
-        ]
-      }
-    ]
-  },
   "12950341": {
     "fonte": "texto",
     "secoes": [
@@ -1899,236 +1189,6 @@
       }
     ]
   },
-  "12947608": {
-    "fonte": "html",
-    "secoes": [
-      {
-        "titulo": "Responsabilidades",
-        "blocos": [
-          {
-            "tipo": "item",
-            "texto": "Administrar de sistema operacional Windows Server e Linux."
-          },
-          {
-            "tipo": "item",
-            "texto": "Configurar, manter e atualizar ambientes de Middleware (IIS, Apache, MQ e Aplicações junto a fornecedores)."
-          },
-          {
-            "tipo": "item",
-            "texto": "Realizar troubleshooting avançado e atuar na resolução de incidentes críticos de conectividade."
-          },
-          {
-            "tipo": "item",
-            "texto": "Administrar ambiente em questões de vulnerabilidades."
-          },
-          {
-            "tipo": "item",
-            "texto": "Planejar a capacidade computacional do ambiente de virtualização."
-          },
-          {
-            "tipo": "item",
-            "texto": "Monitorar a infraestrutura, acompanhar indicadores de disponibilidade e desempenho e desenvolver dashboards operacionais."
-          },
-          {
-            "tipo": "item",
-            "texto": "Elaborar e manter atualizadas documentações técnicas, procedimentos e desenhos de arquitetura."
-          }
-        ]
-      },
-      {
-        "titulo": "Principais projetos",
-        "blocos": [
-          {
-            "tipo": "item",
-            "texto": "Modernização e expansão da infraestrutura e apoiar na modernização das estrutura de redes."
-          },
-          {
-            "tipo": "item",
-            "texto": "Apoio a projetos de cloud computing e transformação digital."
-          },
-          {
-            "tipo": "item",
-            "texto": "Implementação de melhorias em automação, monitoramento, disponibilidade e prevenção de incidentes."
-          }
-        ]
-      },
-      {
-        "titulo": "Requisitos",
-        "blocos": [
-          {
-            "tipo": "item",
-            "texto": "Ensino Superior completo em Ciência da Computação, Sistemas de Informação, Engenharia da Computação, Redes de Computadores, Tecnologia da Informação ou áreas correlatas."
-          },
-          {
-            "tipo": "item",
-            "texto": "Experiência sólida em infraestrutura de computadores ambientes corporativos de grande porte e/ou missão crítica."
-          },
-          {
-            "tipo": "item",
-            "texto": "Vivência na administração de patches e correções vulnerabilidades."
-          },
-          {
-            "tipo": "item",
-            "texto": "Vivência com redes em ambientes cloud ou híbridos, especialmente Microsoft Azure e/ou AWS."
-          }
-        ]
-      },
-      {
-        "titulo": "Diferenciais",
-        "blocos": [
-          {
-            "tipo": "item",
-            "texto": "Conhecimento em Azure, AWS e/ou Google Cloud Platform"
-          },
-          {
-            "tipo": "item",
-            "texto": "Experiência com ferramentas de automação e infraestrutura como código, como Python, PowerShell, Ansible ou Terraform."
-          },
-          {
-            "tipo": "item",
-            "texto": "Ferramentas de administração de patches como Tanium, manager Engine e afins"
-          },
-          {
-            "tipo": "item",
-            "texto": "Vivência com liderança técnica e gestão de fornecedores."
-          }
-        ]
-      },
-      {
-        "titulo": "Informações adicionais",
-        "blocos": [
-          {
-            "tipo": "texto",
-            "texto": "🏥 Assistência Médica"
-          },
-          {
-            "tipo": "texto",
-            "texto": "Plano médico com ampla rede de atendimento, totalmente custeado pelo Banco para o colaborador e seus dependentes elegíveis, sem mensalidade e sem coparticipação."
-          },
-          {
-            "tipo": "texto",
-            "texto": "💊 Farma Plus"
-          },
-          {
-            "tipo": "texto",
-            "texto": "Crédito de até R$ 150,00 para aquisição de medicamentos genéricos e tarjados, mediante prescrição médica e conforme as regras do programa."
-          },
-          {
-            "tipo": "texto",
-            "texto": "🦷 Assistência Odontológica"
-          },
-          {
-            "tipo": "texto",
-            "texto": "Planos odontológicos opcionais, com diferentes opções de cobertura e contribuição mensal."
-          },
-          {
-            "tipo": "texto",
-            "texto": "🩺 Check-up Anual"
-          },
-          {
-            "tipo": "texto",
-            "texto": "Check-up preventivo anual disponível para o colaborador e o cônjuge a partir dos 30 anos, conforme as condições do plano."
-          },
-          {
-            "tipo": "texto",
-            "texto": "📱 Telemedicina"
-          },
-          {
-            "tipo": "texto",
-            "texto": "Atendimento médico on-line, proporcionando mais agilidade, comodidade e acesso aos cuidados com a saúde."
-          },
-          {
-            "tipo": "texto",
-            "texto": "🏡 Beep Saúde"
-          },
-          {
-            "tipo": "texto",
-            "texto": "Possibilidade de realizar exames laboratoriais em domicílio, com mais conforto e praticidade."
-          },
-          {
-            "tipo": "texto",
-            "texto": "💚 Programa de Bem-Estar"
-          },
-          {
-            "tipo": "texto",
-            "texto": "Iniciativas voltadas à saúde integral, com acompanhamento psicológico, nutricional e esportivo, além de benefícios em farmácias."
-          },
-          {
-            "tipo": "texto",
-            "texto": "🏋️ Wellhub"
-          },
-          {
-            "tipo": "texto",
-            "texto": "Acesso a academias e a diversas opções de atividades físicas, saúde e bem-estar."
-          },
-          {
-            "tipo": "texto",
-            "texto": "💉 Vacinação contra a Gripe"
-          },
-          {
-            "tipo": "texto",
-            "texto": "Campanha anual de vacinação na matriz e possibilidade de reembolso para colaboradores das filiais."
-          },
-          {
-            "tipo": "texto",
-            "texto": "👶 Licença Parental Estendida"
-          },
-          {
-            "tipo": "texto",
-            "texto": "Períodos ampliados de licença-maternidade e licença-paternidade, promovendo maior suporte à família."
-          },
-          {
-            "tipo": "texto",
-            "texto": "🤰 Programa Boa Hora"
-          },
-          {
-            "tipo": "texto",
-            "texto": "Programa de acompanhamento e apoio às colaboradoras durante o período gestacional."
-          },
-          {
-            "tipo": "texto",
-            "texto": "🧸 Auxílio-Creche"
-          },
-          {
-            "tipo": "texto",
-            "texto": "Benefício destinado a colaboradores com filhos pequenos, conforme os critérios de elegibilidade."
-          },
-          {
-            "tipo": "texto",
-            "texto": "🍽️ Vale-Refeição e Vale-Alimentação"
-          },
-          {
-            "tipo": "texto",
-            "texto": "Benefícios que oferecem mais flexibilidade e praticidade para a rotina alimentar."
-          },
-          {
-            "tipo": "texto",
-            "texto": "💰 Participação nos Lucros e Resultados (PLR)"
-          },
-          {
-            "tipo": "texto",
-            "texto": "Pagamento conforme as regras estabelecidas pela Convenção Coletiva de Trabalho da categoria bancária."
-          },
-          {
-            "tipo": "texto",
-            "texto": "🛡️ Seguro de Vida"
-          },
-          {
-            "tipo": "texto",
-            "texto": "Cobertura integralmente custeada pelo Banco, sem custo para o colaborador."
-          },
-          {
-            "tipo": "texto",
-            "texto": "🏢 Estrutura na Matriz"
-          },
-          {
-            "tipo": "texto",
-            "texto": "Refeitório no local, proporcionando mais conforto e comodidade no dia a dia."
-          }
-        ]
-      }
-    ]
-  },
   "12980273": {
     "fonte": "html",
     "secoes": [
@@ -2789,262 +1849,6 @@
           {
             "tipo": "item",
             "texto": "R$ 20,00 por dia trabalhado 🚌 Vale-Transporte (VT)🏥 Assistência Médica🦷 Assistência Odontológica🏋️ Bem-estar e Saúde: Totalpass / Gympass e SESC"
-          }
-        ]
-      }
-    ]
-  },
-  "12970835": {
-    "fonte": "texto",
-    "secoes": [
-      {
-        "titulo": "Responsabilidades",
-        "blocos": [
-          {
-            "tipo": "item",
-            "texto": "Liderar estimativas de custo e prazo de projetos"
-          },
-          {
-            "tipo": "item",
-            "texto": "Assegurar a implementação de projetos, demandas, Produtos e serviços nos prazos e qualidade esperados"
-          },
-          {
-            "tipo": "item",
-            "texto": "Formalizar e dar visibilidade dos temas relacionados aos projetos e diagnosticar desvios do processo"
-          },
-          {
-            "tipo": "item",
-            "texto": "Corrigir os desvios ou solicitar correção às áreas responsáveis"
-          },
-          {
-            "tipo": "item",
-            "texto": "Liderar, executar de forma integrada a gestão dos projetos de alta complexidade"
-          },
-          {
-            "tipo": "item",
-            "texto": "Desenvolver atividades de"
-          },
-          {
-            "tipo": "item",
-            "texto": "Planejamento e Gestão dos Custos e Prazos dos projetos"
-          },
-          {
-            "tipo": "item",
-            "texto": "Realizar o acompanhamento financeiro (realizado x orçado)"
-          },
-          {
-            "tipo": "item",
-            "texto": "Manter sistemas de controle (JIRA,"
-          },
-          {
-            "tipo": "item",
-            "texto": "VivoNow e Wiki) atualizados e aderentes aos processos SOX"
-          },
-          {
-            "tipo": "item",
-            "texto": "Negociar entregáveis com clientes (focais da área de negócio) e fornecedores"
-          },
-          {
-            "tipo": "item",
-            "texto": "Atuar ativamente na resolução de problemas, pendências e impedimentos que coloquem o cronograma do projeto em risco"
-          },
-          {
-            "tipo": "item",
-            "texto": "Deverá emitir com frequência relatórios detalhados com o status físico das atividades de projeto e implantação identificando possíveis riscos e atrasos nos cronogramas"
-          },
-          {
-            "tipo": "item",
-            "texto": "Coordenar ou participar de testes, trials, certificações ou homologações de novas soluções"
-          },
-          {
-            "tipo": "item",
-            "texto": "Liderar equipes multidisciplinares locais e remotas, internas e de fornecedores"
-          },
-          {
-            "tipo": "item",
-            "texto": "Programar Janelas de Manutenção (GMUDs) junto as áreas de Operações, bem como acompanhar a execução destas atividades críticas em Janela"
-          },
-          {
-            "tipo": "item",
-            "texto": "Elaborar e apresentar materiais"
-          },
-          {
-            "tipo": "item",
-            "texto": "Executivos no âmbito de FUP, Comitês de Aprovações em Fóruns Financeiros e de"
-          },
-          {
-            "tipo": "item",
-            "texto": "Soluções."
-          }
-        ]
-      },
-      {
-        "titulo": "Requisitos",
-        "blocos": [
-          {
-            "tipo": "item",
-            "texto": "Obrigatórias"
-          },
-          {
-            "tipo": "item",
-            "texto": "Formação Superior Completa"
-          },
-          {
-            "tipo": "item",
-            "texto": "Conhecimento em Gestão de Projetos (PMI,"
-          },
-          {
-            "tipo": "item",
-            "texto": "PMBOK, Metodologias Ágeis etc.)"
-          },
-          {
-            "tipo": "item",
-            "texto": "Vivência comprovada em Gestão de Projetos de alta complexidade (Planejamento, Implantação, Escopo, Comunicação, Gestão de"
-          },
-          {
-            "tipo": "item",
-            "texto": "Riscos, Orçamento e Prazos)"
-          },
-          {
-            "tipo": "item",
-            "texto": "Liderança prévia de equipes multidisciplinares próprias e de terceiros com alocação presencial e remota"
-          },
-          {
-            "tipo": "item",
-            "texto": "Domínio em ferramentas de gestão e controle (Project, JIRA e Excel) e apresentação (Power Point)"
-          },
-          {
-            "tipo": "item",
-            "texto": "Possuir grande senso de liderança de equipe, espírito colaborativo e atuar fortemente no trabalho em equipe, direcionando o time e sendo um facilitador nos destraves dos impedimentos."
-          },
-          {
-            "tipo": "item",
-            "texto": "Desejáveis"
-          },
-          {
-            "tipo": "item",
-            "texto": "Desejável Pós-graduação ou MBA em gestão de projetos, administração"
-          },
-          {
-            "tipo": "item",
-            "texto": "Conhecimento e experiência no framework de TI (CRMs, Orquestradores, APIs e Billings)."
-          }
-        ]
-      },
-      {
-        "titulo": "Informações adicionais",
-        "blocos": [
-          {
-            "tipo": "item",
-            "texto": "Veja o que ofereceremos para você"
-          },
-          {
-            "tipo": "item",
-            "texto": "Na Vivo não medimos esforços em apoiar e valorizar nossos colaboradores."
-          },
-          {
-            "tipo": "item",
-            "texto": "Não são apenas excelentes benefícios, mas também flexíveis."
-          },
-          {
-            "tipo": "item",
-            "texto": "Escolher o benefício ideal para você e seus dependentes, numa plataforma digital com diversas categorias de Academia, VR, VA, Auxílio Farmácia, Assistência Médica, Odontológica e Seguro de Vida"
-          },
-          {
-            "tipo": "item",
-            "texto": "Celular corporativo."
-          },
-          {
-            "tipo": "item",
-            "texto": "Sim, um smartphone novinho para você!"
-          },
-          {
-            "tipo": "item",
-            "texto": "Plano de voz e Dados ilimitado!"
-          },
-          {
-            "tipo": "item",
-            "texto": "Sim ilimitado!"
-          },
-          {
-            "tipo": "item",
-            "texto": "Com a melhor rede móvel, ainda mais rápida com o 5G da Vivo!"
-          },
-          {
-            "tipo": "item",
-            "texto": "Uma oferta exclusiva da Vivo, com desconto especial em linha fixa, banda larga, TV e apps"
-          },
-          {
-            "tipo": "item",
-            "texto": "Terá direito a receber Bônus ou PPR anual"
-          },
-          {
-            "tipo": "item",
-            "texto": "Planejará seu futuro através do plano de Previdência Privada"
-          },
-          {
-            "tipo": "item",
-            "texto": "Tem filhos?"
-          },
-          {
-            "tipo": "item",
-            "texto": "Terá direito a um subsídio para ajudar nas despesas com escola, creche ou babá"
-          },
-          {
-            "tipo": "item",
-            "texto": "Viver em um ambiente que respeitará sua personalidade, seu estilo de se vestir, seu jeito de ser e poderá ser autêntico. #VemdeVocê"
-          },
-          {
-            "tipo": "item",
-            "texto": "Trabalhar remotamente até 2 vezes por semana. #Mobility"
-          },
-          {
-            "tipo": "item",
-            "texto": "Ter flexibilidade de horário"
-          },
-          {
-            "tipo": "item",
-            "texto": "Aproveitar um dia de folga (Day off) para comemorar seu aniversário"
-          },
-          {
-            "tipo": "item",
-            "texto": "Participar de um dos maiores programas de voluntariado corporativo para você transformar o mundo"
-          },
-          {
-            "tipo": "item",
-            "texto": "Usufruir do nosso Programa de Desenvolvimento Educacional que oferece parcerias em instituições de ensino com desconto"
-          },
-          {
-            "tipo": "item",
-            "texto": "certificações e cursos online."
-          },
-          {
-            "tipo": "item",
-            "texto": "Potencializar sua carreira por meio do nosso Programa de Recrutamento Interno, no Brasil ou fora, afinal estamos presentes em mais de 17 países! #VivoMinhaCarreira"
-          },
-          {
-            "tipo": "item",
-            "texto": "Contar com uma série de iniciativas para melhorar a sua saúde física, emocional e social!"
-          },
-          {
-            "tipo": "item",
-            "texto": "Por aqui, temos o #VivoBemEstar, que estimula o nosso time a ter hábitos saudáveis e mais qualidade de vida!"
-          },
-          {
-            "tipo": "item",
-            "texto": "Disponibilizados aos nossos colaboradores consultas com nutricionista, psicólogos, serviço social, telemedicina, e muito mais!"
-          },
-          {
-            "tipo": "item",
-            "texto": "Todas as nossas vagas são elegíveis a pessoas com deficiência e/ou reabilitados."
-          },
-          {
-            "tipo": "item",
-            "texto": "Temos uma cultura que valoriza a diversidade, as diferenças e o potencial das pessoas! #VivoDiversidade #VemPraVivo"
-          },
-          {
-            "tipo": "item",
-            "texto": "Importante: A única forma de participar de processos seletivos da Vivo é por meio das páginas da empresa na plataforma Gupy https://vivo.gupy.io e não há pagamento de taxa de participação ou contratação."
           }
         ]
       }
@@ -5795,6 +4599,520 @@
           {
             "tipo": "item",
             "texto": "Previdência Privada."
+          }
+        ]
+      }
+    ]
+  },
+  "13011267": {
+    "fonte": "html",
+    "secoes": [
+      {
+        "titulo": "Responsabilidades",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Registrar e acompanhar incidentes, requisições, melhorias e problemas que envolvam sistemas de informação e recursos tecnológicos, realizando o atendimento, conforme as métricas acordadas, escalonando para o próximo nível de suporte ou fornecedor."
+          },
+          {
+            "tipo": "item",
+            "texto": "Propor alterações nos sistemas do Portal trazendo sua experiência no atendimento às unidades para que melhorias no sistema sejam implementadas."
+          },
+          {
+            "tipo": "item",
+            "texto": "Realizar testes e homologação garantindo que alterações no sistema sejam disponibilizadas em produção com segurança, sem impactos negativos no Portal."
+          },
+          {
+            "tipo": "item",
+            "texto": "Realizar as atividades das áreas/setores, seguindo as determinações do Gestor imediato e padronizações da Instituição."
+          }
+        ]
+      },
+      {
+        "titulo": "Requisitos",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Formação técnica ou ensino superior cursando na área de Tecnologia da Informação;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Desejável Experiência em suporte telefônico na área de Tecnologia da Informação."
+          }
+        ]
+      },
+      {
+        "titulo": "Informações adicionais",
+        "blocos": [
+          {
+            "tipo": "texto",
+            "texto": "Escala: 5x2, das 12:00 às 21:48, com uma hora de refeição."
+          },
+          {
+            "tipo": "texto",
+            "texto": "Local de trabalho: Cerqueira César - São Paulo/SP"
+          }
+        ]
+      }
+    ]
+  },
+  "13010225": {
+    "fonte": "texto",
+    "secoes": [
+      {
+        "titulo": "Responsabilidades",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "🎯No dia a dia você irá"
+          },
+          {
+            "tipo": "item",
+            "texto": "Atuar de forma consultiva e estratégica junto às áreas de negócio e equipes de TI, identificando necessidades, oportunidades de melhoria e soluções de Infraestrutura de TI alinhadas aos objetivos corporativos."
+          },
+          {
+            "tipo": "item",
+            "texto": "Conduzir e acompanhar o ciclo de vida de projetos, produtos e soluções de infraestrutura, desde a concepção e planejamento até a implantação, sustentação, evolução tecnológica e descomissionamento."
+          },
+          {
+            "tipo": "item",
+            "texto": "Atuar em ambiente ágil, colaborando com squads e stakeholders na priorização de demandas, gestão do backlog, definição de roadmap e planejamento de entregas."
+          },
+          {
+            "tipo": "item",
+            "texto": "Avaliar e propor novas tecnologias, tendências e oportunidades de inovação, promovendo a modernização e a evolução contínua do ambiente tecnológico."
+          },
+          {
+            "tipo": "item",
+            "texto": "Facilitar a comunicação e integração entre equipes técnicas, fornecedores, áreas de negócio e liderança, assegurando alinhamento, transparência e eficiência nas entregas."
+          },
+          {
+            "tipo": "item",
+            "texto": "Participar da seleção, avaliação e gestão de fornecedores e parceiros tecnológicos, incluindo acompanhamento contratual, financeiro e orçamentário das soluções de infraestrutura."
+          },
+          {
+            "tipo": "item",
+            "texto": "Monitorar indicadores de desempenho, disponibilidade e qualidade dos serviços de infraestrutura, identificando riscos e oportunidades de melhoria para garantir estabilidade, segurança e eficiência operacional."
+          },
+          {
+            "tipo": "item",
+            "texto": "Apoiar a evolução das práticas ágeis, contribuindo para a melhoria contínua dos processos, previsibilidade das entregas e geração de valor para o negócio."
+          },
+          {
+            "tipo": "item",
+            "texto": "Requisitos e qualificações📝 Para participar do nosso processo:Experiência sólida em Infraestrutura de TI, com atuação em projetos, produtos ou sustentação de ambientes corporativos."
+          },
+          {
+            "tipo": "item",
+            "texto": "Vivência prática como Product Owner e/ou Scrum Master em times técnicos, preferencialmente em infraestrutura, redes ou Data Center."
+          },
+          {
+            "tipo": "item",
+            "texto": "Experiência em gestão e priorização de backlog, definição de roadmap, planejamento de entregas e facilitação de práticas ágeis."
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimentos em tecnologias e soluções de infraestrutura, incluindo:Redes corporativas, switching, routing e Wi-Fi Cisco."
+          },
+          {
+            "tipo": "item",
+            "texto": "Segurança de redes, firewalls e conectividade."
+          },
+          {
+            "tipo": "item",
+            "texto": "Virtualização e ambientes VMware."
+          },
+          {
+            "tipo": "item",
+            "texto": "Soluções de backup, alta disponibilidade, continuidade de negócios e Disaster Recovery."
+          },
+          {
+            "tipo": "item",
+            "texto": "Familiaridade com frameworks e metodologias ágeis, como Scrum, Kanban e SAFe."
+          },
+          {
+            "tipo": "item",
+            "texto": "Experiência com ferramentas de gestão e colaboração, como Jira, Azure DevOps, Trello ou similares."
+          },
+          {
+            "tipo": "item",
+            "texto": "Experiência com interpretação métricas ágeis e operacionais, como lead time, cycle time, throughput, velocity, burn-down, SLA e disponibilidade.⭐ Você se destacará se tiver:CertificaçõesProfessional Scrum Master (PSM I ou II) — Scrum.org."
+          },
+          {
+            "tipo": "item",
+            "texto": "Professional Scrum Product Owner (PSPO I ou II) — Scrum.org."
+          },
+          {
+            "tipo": "item",
+            "texto": "Certified Scrum Product Owner (CSPO) — Scrum Alliance."
+          },
+          {
+            "tipo": "item",
+            "texto": "Certified ScrumMaster (CSM) — Scrum Alliance."
+          },
+          {
+            "tipo": "item",
+            "texto": "SAFe Product Owner/Product Manager (POPM) — Scaled Agile."
+          },
+          {
+            "tipo": "item",
+            "texto": "CCNA — Cisco Certified Network Associate."
+          },
+          {
+            "tipo": "item",
+            "texto": "CCNP Enterprise — Cisco Certified Network Professional Enterprise."
+          },
+          {
+            "tipo": "item",
+            "texto": "VCP-VVF Administrator — VMware Certified Professional, VMware vSphere Foundation Administrator."
+          },
+          {
+            "tipo": "item",
+            "texto": "VCP-VCF Administrator — VMware Certified Professional, VMware Cloud Foundation Administrator."
+          },
+          {
+            "tipo": "item",
+            "texto": "Informações adicionais+ Informações📍"
+          }
+        ]
+      },
+      {
+        "titulo": "Local de trabalho",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Brasil - Com disponibilidade para encontros pontuais e organizados."
+          },
+          {
+            "tipo": "item",
+            "texto": "🕑 Horário: Segunda à Sexta – Horário Móvel (Entrada entre 7h – 9h e saída entre 16h – 18h)🔖 Para colaboradores LibbsAs inscrições serão até 15/12/2026"
+          },
+          {
+            "tipo": "item",
+            "texto": "Os requisitos diferenciais poderão ser priorizados para a seleção dos candidatos para a próxima etapa"
+          },
+          {
+            "tipo": "item",
+            "texto": "Não é permitida a participação em processos seletivos internos diferentes simultaneamente.📌 Benefícios pra você!"
+          },
+          {
+            "tipo": "item",
+            "texto": "Vale Refeição"
+          },
+          {
+            "tipo": "item",
+            "texto": "Vale Alimentação"
+          },
+          {
+            "tipo": "item",
+            "texto": "Medicamentos Libbs - 100%"
+          },
+          {
+            "tipo": "item",
+            "texto": "Convênio Farmácia – Vidalink"
+          },
+          {
+            "tipo": "item",
+            "texto": "PPR - Programa de Participação dos Lucros e Resultados da companhia"
+          },
+          {
+            "tipo": "item",
+            "texto": "Estacionamento, vale-transporte ou fretado."
+          },
+          {
+            "tipo": "item",
+            "texto": "Para atuação nas unidades Galênica ou Fármacos, o fretado está disponível conforme a área de cobertura, a disponibilidade das linhas e os pontos de embarque existentes."
+          },
+          {
+            "tipo": "item",
+            "texto": "Para conhecer as orientações de utilização, consulte a Cartilha do Fretado e acesse o CGF, onde você poderá verificar as linhas, os itinerários, os horários e os pontos de embarque disponíveis."
+          },
+          {
+            "tipo": "item",
+            "texto": "Recomendamos avaliar previamente se as opções são compatíveis com sua rotina de deslocamento e com o turno da vaga, considerando que o fretado opera com rotas e pontos fixos"
+          },
+          {
+            "tipo": "item",
+            "texto": "Programa USE: subsídio para compra do equipamento que será utilizado para o trabalho, podendo utilizá-lo para fins pessoais"
+          },
+          {
+            "tipo": "item",
+            "texto": "Benefícios flexíveis (TotalPass, seguro de vida, previdência privada, assistência médica, odontológica e auxílio alimentação)."
+          }
+        ]
+      }
+    ]
+  },
+  "13007127": {
+    "fonte": "texto",
+    "secoes": [
+      {
+        "titulo": "Responsabilidades",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "🎯No dia a dia você irá"
+          },
+          {
+            "tipo": "item",
+            "texto": "Atuar de forma consultiva e estratégica junto às áreas de negócio e equipes de TI, identificando necessidades, oportunidades de melhoria e soluções de Infraestrutura de TI alinhadas aos objetivos corporativos."
+          },
+          {
+            "tipo": "item",
+            "texto": "Conduzir e acompanhar o ciclo de vida de projetos, produtos e soluções de infraestrutura, desde a concepção e planejamento até a implantação, sustentação, evolução tecnológica e descomissionamento."
+          },
+          {
+            "tipo": "item",
+            "texto": "Atuar em ambiente ágil, colaborando com squads e stakeholders na priorização de demandas, gestão do backlog, definição de roadmap e planejamento de entregas."
+          },
+          {
+            "tipo": "item",
+            "texto": "Avaliar e propor novas tecnologias, tendências e oportunidades de inovação, promovendo a modernização e a evolução contínua do ambiente tecnológico."
+          },
+          {
+            "tipo": "item",
+            "texto": "Facilitar a comunicação e integração entre equipes técnicas, fornecedores, áreas de negócio e liderança, assegurando alinhamento, transparência e eficiência nas entregas."
+          },
+          {
+            "tipo": "item",
+            "texto": "Participar da seleção, avaliação e gestão de fornecedores e parceiros tecnológicos, incluindo acompanhamento contratual, financeiro e orçamentário das soluções de infraestrutura."
+          },
+          {
+            "tipo": "item",
+            "texto": "Monitorar indicadores de desempenho, disponibilidade e qualidade dos serviços de infraestrutura, identificando riscos e oportunidades de melhoria para garantir estabilidade, segurança e eficiência operacional."
+          },
+          {
+            "tipo": "item",
+            "texto": "Apoiar a evolução das práticas ágeis, contribuindo para a melhoria contínua dos processos, previsibilidade das entregas e geração de valor para o negócio."
+          },
+          {
+            "tipo": "item",
+            "texto": "Requisitos e qualificações📝 Para participar do nosso processo:Experiência sólida em Infraestrutura de TI, com atuação em projetos, produtos ou sustentação de ambientes corporativos."
+          },
+          {
+            "tipo": "item",
+            "texto": "Vivência prática como Product Owner e/ou Scrum Master em times técnicos, preferencialmente em infraestrutura, redes ou Data Center."
+          },
+          {
+            "tipo": "item",
+            "texto": "Experiência em gestão e priorização de backlog, definição de roadmap, planejamento de entregas e facilitação de práticas ágeis."
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimentos em tecnologias e soluções de infraestrutura, incluindo:Redes corporativas, switching, routing e Wi-Fi Cisco."
+          },
+          {
+            "tipo": "item",
+            "texto": "Segurança de redes, firewalls e conectividade."
+          },
+          {
+            "tipo": "item",
+            "texto": "Virtualização e ambientes VMware."
+          },
+          {
+            "tipo": "item",
+            "texto": "Soluções de backup, alta disponibilidade, continuidade de negócios e Disaster Recovery."
+          },
+          {
+            "tipo": "item",
+            "texto": "Familiaridade com frameworks e metodologias ágeis, como Scrum, Kanban e SAFe."
+          },
+          {
+            "tipo": "item",
+            "texto": "Experiência com ferramentas de gestão e colaboração, como Jira, Azure DevOps, Trello ou similares."
+          },
+          {
+            "tipo": "item",
+            "texto": "Experiência com interpretação métricas ágeis e operacionais, como lead time, cycle time, throughput, velocity, burn-down, SLA e disponibilidade.⭐ Você se destacará se tiver:CertificaçõesProfessional Scrum Master (PSM I ou II) — Scrum.org."
+          },
+          {
+            "tipo": "item",
+            "texto": "Professional Scrum Product Owner (PSPO I ou II) — Scrum.org."
+          },
+          {
+            "tipo": "item",
+            "texto": "Certified Scrum Product Owner (CSPO) — Scrum Alliance."
+          },
+          {
+            "tipo": "item",
+            "texto": "Certified ScrumMaster (CSM) — Scrum Alliance."
+          },
+          {
+            "tipo": "item",
+            "texto": "SAFe Product Owner/Product Manager (POPM) — Scaled Agile."
+          },
+          {
+            "tipo": "item",
+            "texto": "CCNA — Cisco Certified Network Associate."
+          },
+          {
+            "tipo": "item",
+            "texto": "CCNP Enterprise — Cisco Certified Network Professional Enterprise."
+          },
+          {
+            "tipo": "item",
+            "texto": "VCP-VVF Administrator — VMware Certified Professional, VMware vSphere Foundation Administrator."
+          },
+          {
+            "tipo": "item",
+            "texto": "VCP-VCF Administrator — VMware Certified Professional, VMware Cloud Foundation Administrator."
+          },
+          {
+            "tipo": "item",
+            "texto": "Informações adicionais+ Informações📍"
+          }
+        ]
+      },
+      {
+        "titulo": "Local de trabalho",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Brasil - Com disponibilidade para encontros pontuais e organizados."
+          },
+          {
+            "tipo": "item",
+            "texto": "🕑 Horário: Segunda à Sexta – Horário Móvel (Entrada entre 7h – 9h e saída entre 16h – 18h)🔖 Para colaboradores LibbsAs inscrições serão até 15/12/2026"
+          },
+          {
+            "tipo": "item",
+            "texto": "Os requisitos diferenciais poderão ser priorizados para a seleção dos candidatos para a próxima etapa"
+          },
+          {
+            "tipo": "item",
+            "texto": "Não é permitida a participação em processos seletivos internos diferentes simultaneamente.📌 Benefícios pra você!"
+          },
+          {
+            "tipo": "item",
+            "texto": "Vale Refeição"
+          },
+          {
+            "tipo": "item",
+            "texto": "Vale Alimentação"
+          },
+          {
+            "tipo": "item",
+            "texto": "Medicamentos Libbs - 100%"
+          },
+          {
+            "tipo": "item",
+            "texto": "Convênio Farmácia – Vidalink"
+          },
+          {
+            "tipo": "item",
+            "texto": "PPR - Programa de Participação dos Lucros e Resultados da companhia"
+          },
+          {
+            "tipo": "item",
+            "texto": "Estacionamento, vale-transporte ou fretado."
+          },
+          {
+            "tipo": "item",
+            "texto": "Para atuação nas unidades Galênica ou Fármacos, o fretado está disponível conforme a área de cobertura, a disponibilidade das linhas e os pontos de embarque existentes."
+          },
+          {
+            "tipo": "item",
+            "texto": "Para conhecer as orientações de utilização, consulte a Cartilha do Fretado e acesse o CGF, onde você poderá verificar as linhas, os itinerários, os horários e os pontos de embarque disponíveis."
+          },
+          {
+            "tipo": "item",
+            "texto": "Recomendamos avaliar previamente se as opções são compatíveis com sua rotina de deslocamento e com o turno da vaga, considerando que o fretado opera com rotas e pontos fixos"
+          },
+          {
+            "tipo": "item",
+            "texto": "Programa USE: subsídio para compra do equipamento que será utilizado para o trabalho, podendo utilizá-lo para fins pessoais"
+          },
+          {
+            "tipo": "item",
+            "texto": "Benefícios flexíveis (TotalPass, seguro de vida, previdência privada, assistência médica, odontológica e auxílio alimentação)."
+          }
+        ]
+      }
+    ]
+  },
+  "13012317": {
+    "fonte": "texto",
+    "secoes": [
+      {
+        "titulo": "Responsabilidades",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Administrar, configurar, atualizar e realizar troubleshooting avançado em soluções Palo Alto Networks (NGFW, Cortex e Prisma Access)."
+          },
+          {
+            "tipo": "item",
+            "texto": "Gerenciar políticas de acesso seguro, controle de navegação, DLP e proteção em nuvem utilizando Netskope."
+          },
+          {
+            "tipo": "item",
+            "texto": "Operar e otimizar camadas de proteção de borda, WAF, mitigação de DDoS e gestão de DNS na plataforma Cloudflare."
+          },
+          {
+            "tipo": "item",
+            "texto": "Apoiar a sustentação avançada, integração e definição de políticas de segurança no cofre de acessos privilegiados Segura (PAM)."
+          },
+          {
+            "tipo": "item",
+            "texto": "Atuar no atendimento de chamados de alta complexidade (N2/N3), mudanças planejadas (GMUD) e resposta a incidentes de segurança de rede e perímetro."
+          },
+          {
+            "tipo": "item",
+            "texto": "Elaborar documentações técnicas, procedimentos operacionais padrão (POPs) e relatórios executivos de performance e postura de segurança."
+          }
+        ]
+      },
+      {
+        "titulo": "Requisitos",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "OBRIGATÓRIOS:Você deve atender aos requisitos de formação abaixo:Experiência sólida atuando como Analista de Segurança da Informação (Pleno ou Sênior), preferencialmente em ambientes de MSSP, SOC ou infraestrutura corporativa de médio/grande porte."
+          },
+          {
+            "tipo": "item",
+            "texto": "Domínio prático na administração e troubleshooting de Firewall Palo Alto e conceitos de redes TCP/IP, roteamento, VPN e segmentação."
+          },
+          {
+            "tipo": "item",
+            "texto": "Vivência comprovada com soluções SASE/SSE (como Prisma Access e/ou Netskope) ou ferramentas equivalentes de segurança em nuvem (CASB, SWG, ZTNA)."
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimento prático em segurança de borda e aplicações web (WAF, DDoS, DNS — preferencialmente Cloudflare)."
+          },
+          {
+            "tipo": "item",
+            "texto": "Formação superior completa ou em andamento em Segurança da Informação, Redes de Computadores, Sistemas de Informação ou áreas correlatas."
+          },
+          {
+            "tipo": "item",
+            "texto": "Desejáveis:Experiência prática com Palo Alto Cortex (XDR/XSOAR) e Segura (antigo senhasegura) para gestão de acessos privilegiados (PAM)."
+          },
+          {
+            "tipo": "item",
+            "texto": "Certificações de fabricantes ou de mercado (não obrigatórias para a posição), como: Palo Alto (PCNSA, PCNSE, PCCET), Netskope (NSK), Cloudflare, CompTIA Security+ ou equivalentes."
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimento em automação de tarefas com scripts (Python, PowerShell ou APIs REST)."
+          },
+          {
+            "tipo": "item",
+            "texto": "Vivência com metodologias ITIL e atendimento baseado em SLAs."
+          }
+        ]
+      },
+      {
+        "titulo": "Informações adicionais",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "A Kryptus oferece:✔️PLR✔️Plano de Saúde✔️Plano Odontológico✔️Pacote atrativo de benefícios vale refeição, alimentação etc✔️Vale Transporte✔️TotalPass✔️Day off (seu dia do seu jeito)✔️Convênio Sesc✔️Licença Maternidade/ Paternidade Estendida✔️Plataforma de Saúde Mental (Terapia)."
+          },
+          {
+            "tipo": "item",
+            "texto": "Nosso ambienteTime técnico de alto nívelBaixa burocracia e alto impactoLiberdade com responsabilidadeDiversidade, respeito e criatividade valorizadosEspaço para crescer e contribuir com decisões técnicas estratégicasAlém disso…Fazemos happy hour constantesNão usamos roupa social sem necessidadeTemos espaço de descontraçãoOferecemos diversos tipos de comidas e bebidas, todos os dias, à vontadeFazemos feedback periódicoTemos um ambiente colaborativo, com respeito à diversidade, de baixa burocracia e com constante incentivo à criatividade e ao crescimento profissional"
           }
         ]
       }
