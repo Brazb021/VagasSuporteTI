@@ -1,178 +1,4 @@
 {
-  "12950341": {
-    "fonte": "texto",
-    "secoes": [
-      {
-        "titulo": "Responsabilidades",
-        "blocos": [
-          {
-            "tipo": "item",
-            "texto": "Atendimento e Triagem: Realizar o registro, classificação de prioridade e triagem de incidentes e solicitações, executando o diagnóstico inicial e aplicando procedimentos padrão conforme o SLA.🔹 Suporte Técnico (Remoto e Presencial): Solucionar falhas comuns de hardware, software, impressoras, periféricos, conectividade Wi-Fi e VPN, validando cada solução junto ao usuário final.🔹 Gestão de Acessos e Serviços: Atender requisições de instalação de softwares, configurações de e-mail e políticas, além de atuar na criação, desbloqueio, recuperação de senhas e gestão simples de permissões.🔹 Governança e Escalonamento: Manter o usuário atualizado sobre o status dos chamados, identificar demandas complexas que exigem níveis superiores e realizar o escalonamento com notas técnicas claras.🔹 Gestão de Ativos e Segurança: Registrar e atualizar o inventário de hardware e software (acompanhando entregas e devoluções), além de aplicar políticas de segurança (senhas, MFA e orientação preventiva contra phishing).🔹 Monitoramento e Base de Conhecimento: Acompanhar alertas básicos para detecção rápida de incidentes, registrar métricas de atendimento e criar artigos técnicos simples para alimentar a base de conhecimento."
-          },
-          {
-            "tipo": "item",
-            "texto": "Requisitos e qualificações✅ Vivência prática em rotinas de suporte técnico N1/N2 básico (presencial e remoto) e troubleshooting de incidentes.✅ Familiaridade consolidada com ferramentas corporativas de ITSM (como ServiceNow, Jira Service Management ou Zendesk) para gestão completa de tickets.✅ Conhecimento prático na configuração e suporte de Sistemas Operacionais Windows e macOS básicos (além de cenários simples em Linux), incluindo atualizações e drivers.✅ Domínio no suporte a suítes de produtividade e colaboração (Microsoft 365/Exchange, MS Office, Google Workspace e clientes de mensagens).✅ Experiência na administração básica de contas e diretórios (Active Directory e Azure AD) e uso de ferramentas de acesso remoto (TeamViewer, AnyDesk, Remote Desktop).✅ Noções estruturadas de redes e conectividade básica (Wi-Fi corporativo, VPN e configuração de impressoras em rede).✅ Vivência com controle de inventário/ativos de TI, leitura básica de alertas de monitoramento e boas práticas de segurança aplicadas ao usuário final."
-          }
-        ]
-      },
-      {
-        "titulo": "Informações adicionais",
-        "blocos": [
-          {
-            "tipo": "item",
-            "texto": "ESCALA: 12x36, em regime 100% presencial.🕑 HORÁRIO 07H00 ÀS 19H00 OU DAS 19H00 ÀS 07H00."
-          },
-          {
-            "tipo": "item",
-            "texto": "BENEFÍCIOS:🍽️ VALE-REFEIÇÃO: R$ 32,00 por dia trabalhado, através do Cartão Flash Benefícios.🚌 VALE-TRANSPORTE:Opcional, com desconto em folha de pagamento de 6% sobre o salário-base do colaborador.🏨 CONVÊNIO MÉDICO: Plano Amil, 100% custeado para o colaborador."
-          },
-          {
-            "tipo": "item",
-            "texto": "Extensivo a cônjuge e filhos até 24 anos, com desconto mensal e de coparticipação em folha, conforme política interna.🦷 CONVÊNIO ODONTOLÓGICO: Opcional, Plano Amil, com desconto em folha conforme o plano selecionado."
-          },
-          {
-            "tipo": "item",
-            "texto": "Extensivo a cônjuge e filhos até 24 anos, com desconto em folha.🛡️ SEGURO DE VIDA Cobertura corporativa para garantir a sua tranquilidade e a segurança da sua família.💪 TOTALPASS: Acesso a uma ampla rede de academias e estúdios de bem-estar, com plano extensível aos seus dependentes.🎓 UNIVERSIDADE ENGEMON Plataforma de cursos com certificados digitais, focada no seu desenvolvimento técnico e profissional.🍼 KIT NATALIDADE Um mimo preparado com carinho para celebrar a chegada do mais novo membro da sua família.🧸 AUXÍLIO CRECHE:Reembolso para filhos até 60 meses de acordo com a convenção coletiva vigente."
-          },
-          {
-            "tipo": "item",
-            "texto": "Para solicitar o auxílio é necessário enviar documento comprovatório.🧩 AUXÍLIO CRIANÇA EXCEPCIONAL Auxílio financeiro para filhos ou dependentes portadores de necessidades especiais, de acordo com a convenção coletiva vigente."
-          },
-          {
-            "tipo": "item",
-            "texto": "Para solicitar o auxílio é necessário enviar o laudo comprobatório."
-          }
-        ]
-      }
-    ]
-  },
-  "12947348": {
-    "fonte": "texto",
-    "secoes": [
-      {
-        "titulo": "Responsabilidades",
-        "blocos": [
-          {
-            "tipo": "item",
-            "texto": "Diagnosticar e solucionar problemas relacionados a software, sistemas operacionais, hardware, periféricos e configurações lógicas de computadores e estações de trabalho."
-          },
-          {
-            "tipo": "item",
-            "texto": "Prestar orientação aos usuários quanto à utilização de sistemas, aplicativos e equipamentos de tecnologia."
-          },
-          {
-            "tipo": "item",
-            "texto": "Realizar a instalação, configuração, manutenção, substituição, remanejamento e atualização de microcomputadores, monitores, tablets, scanners, impressoras locais e de rede, terminais de autoatendimento, equipamentos de controle de senhas e demais dispositivos de microinformática."
-          },
-          {
-            "tipo": "item",
-            "texto": "Atuar no suporte a equipamentos com sistemas operacionais Windows e macOS."
-          },
-          {
-            "tipo": "item",
-            "texto": "Instalar, configurar, atualizar e desinstalar softwares, incluindo aplicativos do pacote Microsoft Office."
-          },
-          {
-            "tipo": "item",
-            "texto": "Configurar certificados digitais e demais recursos necessários ao funcionamento dos equipamentos."
-          },
-          {
-            "tipo": "item",
-            "texto": "Prestar suporte básico a equipamentos de telefonia, redes e conectividade."
-          },
-          {
-            "tipo": "item",
-            "texto": "Atender e acompanhar demandas relacionadas a salas de reunião e sistemas de videoconferência, incluindo a execução de checklists e a verificação preventiva dos equipamentos."
-          },
-          {
-            "tipo": "item",
-            "texto": "Realizar movimentações internas de equipamentos e apoiar o controle de estoque de ativos de tecnologia."
-          },
-          {
-            "tipo": "item",
-            "texto": "Interagir com fornecedores para o acompanhamento e a resolução de chamados."
-          },
-          {
-            "tipo": "item",
-            "texto": "Trabalhar em conjunto com as equipes remotas de Infraestrutura, Redes e Segurança da Informação."
-          },
-          {
-            "tipo": "item",
-            "texto": "Atuar preventivamente na identificação de falhas de configuração, verificando clientes, versões, builds, políticas e demais parâmetros necessários para a estabilidade do ambiente."
-          }
-        ]
-      },
-      {
-        "titulo": "Requisitos",
-        "blocos": [
-          {
-            "tipo": "item",
-            "texto": "Conhecimento em ferramentas de ITSM e atendimento de chamados."
-          },
-          {
-            "tipo": "item",
-            "texto": "Conhecimento em suporte e configuração dos sistemas operacionais Windows e macOS."
-          },
-          {
-            "tipo": "item",
-            "texto": "Conhecimento geral em instalação, configuração e suporte a aplicações do pacote Microsoft Office."
-          },
-          {
-            "tipo": "item",
-            "texto": "Conhecimento em instalação e desinstalação de softwares."
-          },
-          {
-            "tipo": "item",
-            "texto": "Familiaridade com equipamentos e periféricos de microinformática, telefonia, redes e videoconferência."
-          },
-          {
-            "tipo": "item",
-            "texto": "Boa comunicação, organização, capacidade de atendimento ao usuário e trabalho em equipe."
-          },
-          {
-            "tipo": "item",
-            "texto": "Informações adicionais🍛 Vale-alimentação ou vale-refeição"
-          },
-          {
-            "tipo": "item",
-            "texto": "👨🏼‍🎓 Desconto em cursos, universidades e instituições de idiomas"
-          },
-          {
-            "tipo": "item",
-            "texto": "📚 Academia Stefanini — plataforma com cursos on-line, gratuitos, atualizados e com certificado"
-          },
-          {
-            "tipo": "item",
-            "texto": "🗣 Mentoring"
-          },
-          {
-            "tipo": "item",
-            "texto": "💉 Clube de vantagens para consultas e exames"
-          },
-          {
-            "tipo": "item",
-            "texto": "🏥 Assistência médica"
-          },
-          {
-            "tipo": "item",
-            "texto": "🦷 Assistência odontológica"
-          },
-          {
-            "tipo": "item",
-            "texto": "💰 Clube de vantagens e descontos nos melhores estabelecimentos"
-          },
-          {
-            "tipo": "item",
-            "texto": "🛫 Clube de viagens"
-          },
-          {
-            "tipo": "item",
-            "texto": "🐶 Convênio para pets."
-          }
-        ]
-      }
-    ]
-  },
   "12956229": {
     "fonte": "html",
     "secoes": [
@@ -1520,647 +1346,6 @@
           {
             "tipo": "item",
             "texto": "Programas de Bem-estar."
-          }
-        ]
-      }
-    ]
-  },
-  "12981014": {
-    "fonte": "html",
-    "secoes": [
-      {
-        "titulo": "Responsabilidades",
-        "blocos": [
-          {
-            "tipo": "item",
-            "texto": "Prestar suporte aos casos de falha de Telecom dos sites do cliente, casos que virão via acionamento ou por monitoramento;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Realizar troubleshootings de nível 1;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Acompanhar tratativa técnica em equipamentos de redes de ponta final para o cliente, como routers, switches e afins."
-          }
-        ]
-      },
-      {
-        "titulo": "Requisitos",
-        "blocos": [
-          {
-            "tipo": "item",
-            "texto": "Formação técnica concluída ou superior em curso em Gestão de Redes ou áreas correlatas;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Conhecimentos em rotinas de áreas de Telecom;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Conhecimentos básicos de protocolos de rede (TCP/IP, BGP, OSPF, ISDN, R2, entre outros);"
-          },
-          {
-            "tipo": "item",
-            "texto": "Conhecimento em gestão de chamados (SIGITM, SAE, STAR e Service Now)."
-          }
-        ]
-      },
-      {
-        "titulo": "Informações adicionais",
-        "blocos": [
-          {
-            "tipo": "subtitulo",
-            "texto": "Benefícios de um Vitalent:"
-          },
-          {
-            "tipo": "item",
-            "texto": "Vale refeição (Pluxee Benefícios);"
-          },
-          {
-            "tipo": "item",
-            "texto": "Assistência Médica e Assistência Odontológica (extensível aos dependentes);"
-          },
-          {
-            "tipo": "item",
-            "texto": "Auxílio creche;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Seguro de vida;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Previdência Privada;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Dayoff ( 1 dia de folga dentro do mês de aniversário);"
-          },
-          {
-            "tipo": "item",
-            "texto": "Participação de Lucros;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Oferta colaborador exclusiva da Vivo (50% desconto fatura em seu nome), com desconto especial em linha fixa, banda larga e TV;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Descontos em universidades, cursos e extensão;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Parcerias com Sesc e Senai;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Programas de Bem-estar."
-          }
-        ]
-      }
-    ]
-  },
-  "12979977": {
-    "fonte": "texto",
-    "secoes": [
-      {
-        "titulo": "Responsabilidades",
-        "blocos": [
-          {
-            "tipo": "item",
-            "texto": "Realizar monitoração proativa de ambientes críticos, atuando na identificação e tratamento de eventos e incidentes"
-          },
-          {
-            "tipo": "item",
-            "texto": "Garantir o cumprimento dos SLAs estabelecidos para atendimento e resolução de chamados"
-          },
-          {
-            "tipo": "item",
-            "texto": "Realizar análise inicial de incidentes, executando rotinas de plano de contorno mapeadas, e/ou acionando equipes responsáveis quando necessário"
-          },
-          {
-            "tipo": "item",
-            "texto": "Monitorar e acompanhar a performance, disponibilidade e capacidade dos ambientes"
-          },
-          {
-            "tipo": "item",
-            "texto": "Administrar e manter atualizadas as matrizes de escalonamento, listas de contatos das equipes técnicas, gestores, fornecedores e parceiros, assegurando o correto acionamento dos responsáveis durante incidentes, indisponibilidades e salas de crise."
-          },
-          {
-            "tipo": "item",
-            "texto": "Conduzir e participar de salas de crise, registrando evidências e informações relevantes para análises posteriores"
-          },
-          {
-            "tipo": "item",
-            "texto": "Elaborar atas, relatórios e documentação relacionados a incidentes críticos e emergenciais"
-          },
-          {
-            "tipo": "item",
-            "texto": "Criar sala para atividades de análise de causa raiz (RCA) e processos de Post Mortem"
-          },
-          {
-            "tipo": "item",
-            "texto": "Realizar abertura, acompanhamento (follow-up) e escalonamento junto aos fornecedores e fabricantes"
-          },
-          {
-            "tipo": "item",
-            "texto": "Atuar em situações emergenciais e críticas visando restabelecimento dos serviços dentro dos níveis de serviço acordados"
-          },
-          {
-            "tipo": "item",
-            "texto": "Identificar oportunidades de melhoria contínua monitoramento e operação."
-          }
-        ]
-      },
-      {
-        "titulo": "Requisitos",
-        "blocos": [
-          {
-            "tipo": "item",
-            "texto": "Ensino Superior completo ou cursando em Tecnologia da Informação, Redes de Computadores, Sistemas de Informação ou áreas correlatas"
-          },
-          {
-            "tipo": "item",
-            "texto": "Experiência em operações de monitoramento (NOC) e sustentação de ambientes críticos"
-          },
-          {
-            "tipo": "item",
-            "texto": "Conhecimento em ferramentas de monitoramento e observabilidade, como Dynatrace, Zabbix e Grafana"
-          },
-          {
-            "tipo": "item",
-            "texto": "Conhecimento ferramenta de comunicação Teams (Criar salas)Conhecimento em sistemas operacionais Microsoft Windows Server e Linux"
-          },
-          {
-            "tipo": "item",
-            "texto": "Conhecimento em ambientes Cloud Computing, preferencialmente Azure, Microsoft 365, AWS"
-          },
-          {
-            "tipo": "item",
-            "texto": "Conhecimento em infraestrutura de redes (VPN, Links de Comunicação, DNS, DHCP e TCP/IP)"
-          },
-          {
-            "tipo": "item",
-            "texto": "Conhecimento em servidores Web (IIS e Apache)"
-          },
-          {
-            "tipo": "item",
-            "texto": "Conhecimento em ambientes de alta disponibilidade, Disaster Recovery (DR) e Clustering"
-          },
-          {
-            "tipo": "item",
-            "texto": "Boa capacidade de comunicação para gestão, reporte e acompanhamento de incidentes em ambientes complexos"
-          },
-          {
-            "tipo": "item",
-            "texto": "Conhecimento de boas práticas de Governança e Gestão de Serviços de TI (ITIL)"
-          },
-          {
-            "tipo": "item",
-            "texto": "Inglês técnico para leitura e interpretação de documentação técnica."
-          }
-        ]
-      },
-      {
-        "titulo": "Informações adicionais",
-        "blocos": [
-          {
-            "tipo": "item",
-            "texto": "Para se destacar nessa posição, seria legal se você também tivesse:Disponibilidade para atuar na escala 12x36 das 07hs às 19hs."
-          }
-        ]
-      }
-    ]
-  },
-  "12980522": {
-    "fonte": "texto",
-    "secoes": [
-      {
-        "titulo": "Responsabilidades",
-        "blocos": [
-          {
-            "tipo": "item",
-            "texto": "📝 Principais atividadesPrestar suporte técnico de primeiro nível aos colaboradores."
-          },
-          {
-            "tipo": "item",
-            "texto": "Realizar instalação, configuração e manutenção básica de computadores e periféricos."
-          },
-          {
-            "tipo": "item",
-            "texto": "Auxiliar na identificação e resolução de problemas de hardware e software."
-          },
-          {
-            "tipo": "item",
-            "texto": "Apoiar na configuração de acessos, sistemas e recursos de rede."
-          },
-          {
-            "tipo": "item",
-            "texto": "Auxiliar na organização e manutenção da infraestrutura de TI."
-          },
-          {
-            "tipo": "item",
-            "texto": "Realizar atendimento e acompanhamento de chamados técnicos."
-          },
-          {
-            "tipo": "item",
-            "texto": "Apoiar o departamento de TI nas atividades operacionais e demandas do dia a dia."
-          },
-          {
-            "tipo": "item",
-            "texto": "Requisitos e qualificações🎯"
-          }
-        ]
-      },
-      {
-        "titulo": "Requisitos",
-        "blocos": [
-          {
-            "tipo": "item",
-            "texto": "Ensino médio completo."
-          },
-          {
-            "tipo": "item",
-            "texto": "Conhecimentos básicos em informática e sistema operacional Windows."
-          },
-          {
-            "tipo": "item",
-            "texto": "Conhecimentos básicos em hardware e periféricos."
-          },
-          {
-            "tipo": "item",
-            "texto": "Noções de redes de computadores."
-          },
-          {
-            "tipo": "item",
-            "texto": "Boa comunicação e facilidade para atendimento aos usuários."
-          },
-          {
-            "tipo": "item",
-            "texto": "Organização, proatividade e disposição para aprender.⭐ Será um diferencialExperiência anterior com suporte técnico e atendimento ao usuário."
-          },
-          {
-            "tipo": "item",
-            "texto": "Conhecimentos em cabeamento estruturado e infraestrutura de redes."
-          },
-          {
-            "tipo": "item",
-            "texto": "Noções de configuração de impressoras, switches e equipamentos de rede."
-          },
-          {
-            "tipo": "item",
-            "texto": "Conhecimento em Microsoft 365 e ferramentas de suporte remoto."
-          },
-          {
-            "tipo": "item",
-            "texto": "Curso técnico ou profissionalizante em Informática, Manutenção de Computadores ou áreas relacionadas."
-          },
-          {
-            "tipo": "item",
-            "texto": "Estar cursando ou possuir formação técnica em Tecnologia da Informação."
-          }
-        ]
-      },
-      {
-        "titulo": "Jornada de trabalho",
-        "blocos": [
-          {
-            "tipo": "item",
-            "texto": "Opção 1: Segunda a quinta-feira, das 08h às 18h, e sexta-feira, das 08h às 17h."
-          },
-          {
-            "tipo": "item",
-            "texto": "Opção 2: Segunda a quinta-feira, das 09h às 17h, e sexta-feira, das 09h às 18h📍 Localização: Liberdade – São Paulo / SP (Próximo à Estação Vergueiro do Metrô).🎁 O que oferecemos ("
-          }
-        ]
-      },
-      {
-        "titulo": "Salário",
-        "blocos": [
-          {
-            "tipo": "item",
-            "texto": "& Benefícios)"
-          },
-          {
-            "tipo": "item",
-            "texto": "R$ 2.000,00 a R$ 2.200,00 🍽️ Vale Alimentação (VA): R$ 260,00 Vale Refeição (VR)"
-          },
-          {
-            "tipo": "item",
-            "texto": "R$ 20,00 por dia trabalhado 🚌 Vale-Transporte (VT)🏥 Assistência Médica🦷 Assistência Odontológica🏋️ Bem-estar e Saúde: Totalpass / Gympass e SESC"
-          }
-        ]
-      }
-    ]
-  },
-  "12984227": {
-    "fonte": "html",
-    "secoes": [
-      {
-        "titulo": "Responsabilidades",
-        "blocos": [
-          {
-            "tipo": "texto",
-            "texto": "•"
-          },
-          {
-            "tipo": "texto",
-            "texto": "Configuração, testes e manutenção de equipamentos Wi-Fi;"
-          },
-          {
-            "tipo": "texto",
-            "texto": "• Instalação em ônibus, terminais e pontos de acesso;"
-          },
-          {
-            "tipo": "texto",
-            "texto": "• Montagem de racks, antenas e controladoras;"
-          },
-          {
-            "tipo": "texto",
-            "texto": "• Relatórios fotográficos e técnicos (As Built);"
-          },
-          {
-            "tipo": "texto",
-            "texto": "• Cabeamento e infraestrutura de rede;"
-          },
-          {
-            "tipo": "texto",
-            "texto": "• Monitoramento de Hotspots e usabilidade de sistemas;"
-          },
-          {
-            "tipo": "texto",
-            "texto": "• Visitas técnicas para implantação e manutenção de projetos."
-          }
-        ]
-      },
-      {
-        "titulo": "Requisitos",
-        "blocos": [
-          {
-            "tipo": "texto",
-            "texto": "•"
-          },
-          {
-            "tipo": "texto",
-            "texto": "Formação: Técnico em Suporte ou Redes (desejável);"
-          },
-          {
-            "tipo": "texto",
-            "texto": "• Conhecimento em suporte de microinformática e redes;"
-          },
-          {
-            "tipo": "texto",
-            "texto": "• Pacote Office (Outlook, Word, Excel e PowerPoint);"
-          },
-          {
-            "tipo": "texto",
-            "texto": "• CNH B – indispensável;"
-          },
-          {
-            "tipo": "texto",
-            "texto": "• Desejável residir próximo ao local de trabalho"
-          },
-          {
-            "tipo": "texto",
-            "texto": "Disponibilidade para trabalhar aos sábados"
-          }
-        ]
-      },
-      {
-        "titulo": "Informações adicionais",
-        "blocos": [
-          {
-            "tipo": "texto",
-            "texto": "Salário: R$ 2.500,00"
-          },
-          {
-            "tipo": "texto",
-            "texto": "Benefícios:"
-          },
-          {
-            "tipo": "texto",
-            "texto": "VT;"
-          },
-          {
-            "tipo": "texto",
-            "texto": "Vale Refeição: R$ 32,00/dia;"
-          },
-          {
-            "tipo": "texto",
-            "texto": "Adicional Noturno."
-          },
-          {
-            "tipo": "texto",
-            "texto": "Horário de trabalho:"
-          },
-          {
-            "tipo": "texto",
-            "texto": "Segunda a sexta-feira (21h às 06h)"
-          }
-        ]
-      }
-    ]
-  },
-  "12948252": {
-    "fonte": "texto",
-    "secoes": [
-      {
-        "titulo": "Responsabilidades",
-        "blocos": [
-          {
-            "tipo": "item",
-            "texto": "Irá executar análise e execução de tarefas dentro do ambiente de data center, envolvendo infraestrutura de servidores, firewall, switch e cabeamento estruturado"
-          },
-          {
-            "tipo": "item",
-            "texto": "Irá apoiar as equipes de pré-vendas, arquitetura e delivery nos levantamentos de insumos de projetos e análises de recursos (hardware e cabeamento estruturado)"
-          },
-          {
-            "tipo": "item",
-            "texto": "Fará atendimento (registro, triagem, monitoramento de filas e encaminhamento) de chamados de TI (incidentes e solicitações) bem como direcionamento e escalonamento das equipes responsáveis pelo atendimento."
-          }
-        ]
-      },
-      {
-        "titulo": "Requisitos",
-        "blocos": [
-          {
-            "tipo": "item",
-            "texto": "Requisitos necessários:Ensino técnico ou superior em tecnologia da informação e afins"
-          },
-          {
-            "tipo": "item",
-            "texto": "Conhecimento de hardware de equipamentos (servidores e blades, switchs, roteadores, firewall)"
-          },
-          {
-            "tipo": "item",
-            "texto": "Configuração inicial de switch CISCO"
-          },
-          {
-            "tipo": "item",
-            "texto": "Configuração e suporte de servidores USC (Cisco), C7000/Synergy (HPE) e Poweredge (Dell)"
-          },
-          {
-            "tipo": "item",
-            "texto": "Configuração de Idrac/ILO/CIMC, service profile, Virtual Connect"
-          },
-          {
-            "tipo": "item",
-            "texto": "Conhecimentos em telecomunicações e básicos de redes de computadores e cabeamento estruturado de dados e em sistemas operacionais (Windows/Linux)."
-          },
-          {
-            "tipo": "item",
-            "texto": "Requisitos desejáveisConhecimento em virtualização"
-          },
-          {
-            "tipo": "item",
-            "texto": "Certificações ITIL Foundation"
-          },
-          {
-            "tipo": "item",
-            "texto": "Experiência como operador de data center"
-          },
-          {
-            "tipo": "item",
-            "texto": "Inglês técnico."
-          }
-        ]
-      },
-      {
-        "titulo": "Informações adicionais",
-        "blocos": [
-          {
-            "tipo": "item",
-            "texto": "Quer conhecer todas as nossas vagas?"
-          },
-          {
-            "tipo": "item",
-            "texto": "Acesse a nossa página:Hitss - Trabalhe Conoscohttps://globalhitss.gupy.io/https://www.hitss.com/br/https://www.hitss.com/politicas/Importante: Todas as nossas vagas são elegíveis para profissionais com deficiência, equidade de gênero e raça/ etnia."
-          }
-        ]
-      }
-    ]
-  },
-  "12972064": {
-    "fonte": "html",
-    "secoes": [
-      {
-        "titulo": "Responsabilidades",
-        "blocos": [
-          {
-            "tipo": "item",
-            "texto": "Inserir e atualizar informações de clientes e operações em sistemas internos (Apex e outras ferramentas);"
-          },
-          {
-            "tipo": "item",
-            "texto": "Elaborar, conferir e consolidar relatórios de medição e desempenho de clientes;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Apoiar na criação de apresentações/relatórios e resumos executivos;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Montagem dos HL/LL (highlights e lowlights) dos clientes;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Prestar suporte administrativo à equipe de TI, participando de reuniões e acompanhando demandas operacionais;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Contribuir para a organização e envio de informações para faturamento e controle interno dos clientes;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Análise das pesquisas de usuários;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Apoio administrativo à gestão;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Mentalidade digital, curiosidade por novas tecnologias e interesse em entender como a Inteligência Artificial pode transformar processos, experiências e resultados."
-          }
-        ]
-      },
-      {
-        "titulo": "Requisitos",
-        "blocos": [
-          {
-            "tipo": "item",
-            "texto": "Ensino técnico ou superior em andamento em Tecnologia da Informação, Administração, Sistemas de Informação ou áreas correlatas;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Experiência anterior em atividades administrativas, de suporte ou atendimento ao cliente;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Facilidade no uso e aprendizado de sistemas internos e ferramentas digitais (planilhas, portais e plataformas de gestão);"
-          },
-          {
-            "tipo": "item",
-            "texto": "Conhecimento ou interesse em tecnologias de Inteligência Artificial: ferramentas, aplicações e conceitos."
-          }
-        ]
-      },
-      {
-        "titulo": "Informações adicionais",
-        "blocos": [
-          {
-            "tipo": "subtitulo",
-            "texto": "Modelo de trabalho:"
-          },
-          {
-            "tipo": "texto",
-            "texto": "Anywhere Office - 100% remoto"
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "Benefícios:"
-          },
-          {
-            "tipo": "item",
-            "texto": "Vale-alimentação/Vale-refeição;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Plano de saúde e odontológico;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Auxílio Home Office;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Participação nos Lucros e Resultados;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Voucher para Kit Setup;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Seguro de vida;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Day Off aniversário;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Programa de promoção à saúde e bem-estar;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Parcerias e descontos."
-          },
-          {
-            "tipo": "texto",
-            "texto": "Um dos nossos pilares é a valorização das pessoas e temos orgulho de dizer que somos uma empresa que apoia a diversidade e inclusão. Sendo assim, consideramos todos os candidatos para as nossas vagas, sem distinção de raça, cor, religião, gênero e identidade de gênero, nacionalidade, deficiência, orientação sexual, ascendência, idade, etc."
           }
         ]
       }
@@ -5113,6 +4298,907 @@
           {
             "tipo": "item",
             "texto": "Nosso ambienteTime técnico de alto nívelBaixa burocracia e alto impactoLiberdade com responsabilidadeDiversidade, respeito e criatividade valorizadosEspaço para crescer e contribuir com decisões técnicas estratégicasAlém disso…Fazemos happy hour constantesNão usamos roupa social sem necessidadeTemos espaço de descontraçãoOferecemos diversos tipos de comidas e bebidas, todos os dias, à vontadeFazemos feedback periódicoTemos um ambiente colaborativo, com respeito à diversidade, de baixa burocracia e com constante incentivo à criatividade e ao crescimento profissional"
+          }
+        ]
+      }
+    ]
+  },
+  "13014734": {
+    "fonte": "texto",
+    "secoes": [
+      {
+        "titulo": "Responsabilidades",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Atendimento e Triagem: Registrar incidentes e solicitações, coletar informações iniciais, classificar prioridades e encaminhar demandas rigorosamente dentro do SLA.🔹 Suporte Técnico (Remoto e Presencial): Realizar o diagnóstico inicial e solucionar problemas comuns de hardware, software, impressoras, conectividade Wi-Fi e VPN, validando cada solução junto ao usuário final.🔹 Gestão de Acessos e Serviços: Atender requisições de instalação de softwares, configurações de e-mail e políticas, além de abrir e tratar tickets para criação, desbloqueio ou recuperação de senhas e gestão simples de permissões.🔹 Governança e Escalonamento: Manter uma comunicação transparente com o usuário sobre o status dos chamados, identificar casos complexos que exigem níveis superiores e encaminhá-los com notas técnicas claras.🔹 Gestão de Ativos e Segurança: Registrar e atualizar o inventário de hardware e software (acompanhando entregas e devoluções), além de aplicar políticas de senha, MFA e orientar os usuários sobre prevenção contra phishing.🔹 Monitoramento e Base de Conhecimento: Acompanhar alertas básicos para detecção rápida de incidentes, registrar métricas de tempo de resposta/resolução e criar artigos técnicos simples para alimentar a base de conhecimento."
+          },
+          {
+            "tipo": "item",
+            "texto": "Requisitos e qualificações✅ Vivência prática em rotinas de suporte técnico N1/N2 básico (presencial e remoto) e troubleshooting de incidentes.✅ Familiaridade consolidada com ferramentas corporativas de ITSM (como ServiceNow, Jira Service Management ou Zendesk) para registro, categorização e fechamento de tickets.✅ Conhecimento prático na configuração e suporte aos Sistemas Operacionais Windows e macOS básicos (além de cenários simples em Linux), incluindo atualizações, drivers e rede.✅ Domínio no suporte a ferramentas de produtividade e colaboração (Exchange / Office 365, MS Office, Google Workspace e clientes de mensagens).✅ Experiência na administração básica de contas e diretórios (Active Directory e Azure AD) e uso de ferramentas de acesso remoto (TeamViewer, AnyDesk, Remote Desktop).✅ Noções estruturadas de redes e conectividade básica (Wi-Fi corporativo, VPN e configuração de impressoras de rede).✅ Vivência com controle de inventário/ativos de TI, leitura básica de alertas de monitoramento e boas práticas de segurança aplicadas ao usuário final."
+          }
+        ]
+      },
+      {
+        "titulo": "Informações adicionais",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "ESCALA: 12x36, em regime 100% presencial.🕑 HORÁRIO 07h00 às 19h (DIURNO) e 19h00 às 07h00 (NOTURNO)."
+          },
+          {
+            "tipo": "item",
+            "texto": "BENEFÍCIOS:🍽️ VALE-REFEIÇÃO: R$ 32,00 por dia trabalhado, através do Cartão Flash Benefícios.🚌 VALE-TRANSPORTE:Opcional, com desconto em folha de pagamento de 6% sobre o salário-base do colaborador.🏨 CONVÊNIO MÉDICO: Plano Amil, 100% custeado para o colaborador."
+          },
+          {
+            "tipo": "item",
+            "texto": "Extensivo a cônjuge e filhos até 24 anos, com desconto mensal e de coparticipação em folha, conforme política interna.🦷 CONVÊNIO ODONTOLÓGICO: Opcional, Plano Amil, com desconto em folha conforme o plano selecionado."
+          },
+          {
+            "tipo": "item",
+            "texto": "Extensivo a cônjuge e filhos até 24 anos, com desconto em folha.🛡️ SEGURO DE VIDA Cobertura corporativa para garantir a sua tranquilidade e a segurança da sua família.💪 TOTALPASS: Acesso a uma ampla rede de academias e estúdios de bem-estar, com plano extensível aos seus dependentes.🎓 UNIVERSIDADE ENGEMON Plataforma de cursos com certificados digitais, focada no seu desenvolvimento técnico e profissional.🍼 KIT NATALIDADE Um mimo preparado com carinho para celebrar a chegada do mais novo membro da sua família.🧸 AUXÍLIO CRECHE:Reembolso para filhos até 60 meses de acordo com a convenção coletiva vigente."
+          },
+          {
+            "tipo": "item",
+            "texto": "Para solicitar o auxílio é necessário enviar documento comprovatório.🧩 AUXÍLIO CRIANÇA EXCEPCIONAL Auxílio financeiro para filhos ou dependentes portadores de necessidades especiais, de acordo com a convenção coletiva vigente."
+          },
+          {
+            "tipo": "item",
+            "texto": "Para solicitar o auxílio é necessário enviar o laudo comprobatório."
+          }
+        ]
+      }
+    ]
+  },
+  "13018880": {
+    "fonte": "html",
+    "secoes": [
+      {
+        "titulo": "Responsabilidades",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Prestar suporte técnico e funcional aos usuários da plataforma Genesys Cloud CX."
+          },
+          {
+            "tipo": "item",
+            "texto": "Realizar a abertura, classificação, acompanhamento e resolução de chamados."
+          },
+          {
+            "tipo": "item",
+            "texto": "Monitorar a operação e identificar possíveis falhas ou degradações nos serviços."
+          },
+          {
+            "tipo": "item",
+            "texto": "Apoiar configurações de usuários, filas, grupos, permissões e demais recursos da plataforma."
+          },
+          {
+            "tipo": "item",
+            "texto": "Auxiliar na manutenção e atualização de fluxos de atendimento e URAs."
+          },
+          {
+            "tipo": "item",
+            "texto": "Apoiar a equipe na documentação de procedimentos, incidentes e soluções aplicadas."
+          },
+          {
+            "tipo": "item",
+            "texto": "Identificar problemas e realizar o troubleshooting inicial, escalando situações de maior complexidade para os níveis superiores."
+          },
+          {
+            "tipo": "item",
+            "texto": "Participar de projetos, melhorias e atividades relacionadas à evolução do ambiente Genesys Cloud."
+          },
+          {
+            "tipo": "item",
+            "texto": "Apoiar as atividades de sustentação, buscando garantir a continuidade e a qualidade da operação."
+          }
+        ]
+      },
+      {
+        "titulo": "Requisitos",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Ensino Superior Completo."
+          },
+          {
+            "tipo": "item",
+            "texto": "Experiência inicial em suporte técnico, Service Desk ou operações de Contact Center."
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimento básico em Genesys Cloud CX ou em outras plataformas de atendimento."
+          },
+          {
+            "tipo": "item",
+            "texto": "Noções de telefonia IP, protocolos SIP e tecnologia VoIP."
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimentos básicos em redes e troubleshooting."
+          },
+          {
+            "tipo": "item",
+            "texto": "Boa comunicação e facilidade de relacionamento interpessoal."
+          },
+          {
+            "tipo": "item",
+            "texto": "Capacidade de aprendizado, organização e interesse em desenvolver conhecimentos em soluções de Contact Center Cloud."
+          }
+        ]
+      },
+      {
+        "titulo": "Informações adicionais",
+        "blocos": [
+          {
+            "tipo": "subtitulo",
+            "texto": "Benefícios"
+          },
+          {
+            "tipo": "item",
+            "texto": "Vale Refeição: R$748,00 mensal;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Curso Espanhol e Inglês In Company;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Incentivo a educação."
+          },
+          {
+            "tipo": "texto",
+            "texto": "___________________________________________________________________"
+          },
+          {
+            "tipo": "item",
+            "texto": "Local de trabalho: Berrini"
+          }
+        ]
+      }
+    ]
+  },
+  "13012743": {
+    "fonte": "html",
+    "secoes": [
+      {
+        "titulo": "Responsabilidades",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Realizar atendimento e suporte técnico aos usuários, presencialmente ou remotamente;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Efetuar liberações, configurações e verificações de acessos a sistemas, pastas e diretórios;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Realizar o monitoramento e a verificação do funcionamento de impressoras, identificando e solucionando erros de impressão, conectividade e configuração;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Prestar suporte na configuração de computadores, notebooks e periféricos;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Identificar, diagnosticar e solucionar problemas relacionados a hardware, software e conectividade;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Realizar a instalação e configuração de softwares e equipamentos;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Acompanhar chamados técnicos, registrando ocorrências e soluções aplicadas;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Apoiar na manutenção preventiva dos equipamentos e no controle do inventário de TI;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Direcionar incidentes de maior complexidade para os times responsáveis."
+          }
+        ]
+      },
+      {
+        "titulo": "Requisitos",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Ensino técnico ou superior cursando/completo em Tecnologia da Informação, Redes de Computadores, Sistemas de Informação ou áreas correlatas;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Experiência anterior com suporte técnico e atendimento a usuários;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimento em configuração e manutenção de computadores e periféricos;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimento em gerenciamento de acessos e permissões de usuários;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Experiência com instalação, configuração e troubleshooting de impressoras;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimento básico em redes e conectividade."
+          }
+        ]
+      }
+    ]
+  },
+  "13016280": {
+    "fonte": "texto",
+    "secoes": [
+      {
+        "titulo": "Responsabilidades",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Suporte:Responder e solucionar chamados de suporte técnico."
+          },
+          {
+            "tipo": "item",
+            "texto": "Interagir com áreas relacionadas aos problemas dos clientes (garantir solução)."
+          },
+          {
+            "tipo": "item",
+            "texto": "Facilitar resolução de problemas de tech em casos de bug (criar task)."
+          },
+          {
+            "tipo": "item",
+            "texto": "Orientar cliente e manter informado sobre resolução."
+          },
+          {
+            "tipo": "item",
+            "texto": "Construir materiais de apoio de acordo com demandas de suporte."
+          },
+          {
+            "tipo": "item",
+            "texto": "Sucesso do Cliente:Monitorar de indicadores de satisfação do cliente (quanti e quali)."
+          },
+          {
+            "tipo": "item",
+            "texto": "Desenvolver de relacionamento com cliente."
+          },
+          {
+            "tipo": "item",
+            "texto": "Criar materiais / comunicação em lançamento de novas features."
+          },
+          {
+            "tipo": "item",
+            "texto": "Construir treinamentos e orientações de uso de features."
+          },
+          {
+            "tipo": "item",
+            "texto": "Identificar melhorias de produto e repassar para time."
+          }
+        ]
+      },
+      {
+        "titulo": "Requisitos",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Disponibilidade para trabalhar na escala 12x36 (isso incluindo feriados e fins de semana)."
+          },
+          {
+            "tipo": "item",
+            "texto": "Experiência prévia com atendimento ao cliente."
+          },
+          {
+            "tipo": "item",
+            "texto": "Facilidade em utilizar inteligência artificial no dia a dia."
+          },
+          {
+            "tipo": "item",
+            "texto": "Foco em qualidade e atenção aos detalhes."
+          },
+          {
+            "tipo": "item",
+            "texto": "Comunicação assertiva e didática."
+          },
+          {
+            "tipo": "item",
+            "texto": "Proatividade e iniciativa."
+          },
+          {
+            "tipo": "item",
+            "texto": "Capacidade de resolver problemas de forma eficaz."
+          },
+          {
+            "tipo": "item",
+            "texto": "Facilidade de aprendizado."
+          },
+          {
+            "tipo": "item",
+            "texto": "Energia positiva e bom relacionamento interpessoal."
+          }
+        ]
+      },
+      {
+        "titulo": "Informações adicionais",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Remuneração R$2.300,00Cartão Caju bonificação flexível de R$700 mensais, podendo ser usado como você quiser."
+          },
+          {
+            "tipo": "item",
+            "texto": "Reembolso AI um valor mensal de até R$200,00 destinado ao reembolso de ferramentas de inteligência artificial da sua escolha."
+          },
+          {
+            "tipo": "item",
+            "texto": "Totalpass acesso ao plano Totalpass, possibilidade aulas/musculação em diversas academias parceiras."
+          },
+          {
+            "tipo": "item",
+            "texto": "Remote First aqui a gente trabalha de qualquer lugar do mundo (literalmente)!"
+          },
+          {
+            "tipo": "item",
+            "texto": "Day-Off no Aniversário celebre seu aniversário com um dia day-off de presente :)Days-off remunerados 30 dias por ano, contabilizadas proporcionalmente todos os meses (desde o primeiro mês)."
+          }
+        ]
+      }
+    ]
+  },
+  "13010412": {
+    "fonte": "texto",
+    "secoes": [
+      {
+        "titulo": "Responsabilidades",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Responsabilidades e atribuiçõesMonitorar continuamente redes, servidores, aplicações e serviços de TI, utilizando ferramentas como Zabbix e Grafana."
+          },
+          {
+            "tipo": "item",
+            "texto": "Identificar alertas, eventos e possíveis incidentes que possam comprometer a disponibilidade e o desempenho dos ambientes."
+          },
+          {
+            "tipo": "item",
+            "texto": "Realizar análises iniciais e diagnósticos de falhas relacionadas à conectividade, lentidão e indisponibilidade de serviços."
+          },
+          {
+            "tipo": "item",
+            "texto": "Executar procedimentos básicos de troubleshooting, utilizando ferramentas como ping, traceroute e análise de logs."
+          },
+          {
+            "tipo": "item",
+            "texto": "Acompanhar indicadores de disponibilidade e performance dos ambientes monitorados."
+          },
+          {
+            "tipo": "item",
+            "texto": "Registrar, classificar e acompanhar incidentes em ferramentas de gerenciamento de chamados."
+          },
+          {
+            "tipo": "item",
+            "texto": "Acionar equipes técnicas, provedores de serviços e data centers sempre que necessário."
+          },
+          {
+            "tipo": "item",
+            "texto": "Realizar o escalonamento de incidentes conforme a criticidade, os procedimentos estabelecidos e os acordos de nível de serviço (SLAs)."
+          },
+          {
+            "tipo": "item",
+            "texto": "Garantir a atualização e a qualidade dos registros técnicos, mantendo a rastreabilidade das ocorrências."
+          },
+          {
+            "tipo": "item",
+            "texto": "Contribuir para a identificação preventiva de falhas e para a melhoria contínua dos processos de monitoramento."
+          }
+        ]
+      },
+      {
+        "titulo": "Requisitos",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "REQUISITOS E QUALIFICAÇÕESConhecimentos básicos de infraestrutura de TI, servidores e redes corporativas."
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimento em protocolos de rede, especialmente TCP/IP e DNS."
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimento de soluções de armazenamento em nuvem."
+          },
+          {
+            "tipo": "item",
+            "texto": "Experiência com análise de incidentes, diagnóstico de problemas e suporte técnico."
+          },
+          {
+            "tipo": "item",
+            "texto": "Familiaridade com ferramentas e procedimentos básicos de troubleshooting."
+          },
+          {
+            "tipo": "item",
+            "texto": "Capacidade de interpretar alertas, identificar possíveis falhas e realizar o direcionamento adequado das ocorrências."
+          },
+          {
+            "tipo": "item",
+            "texto": "Boa comunicação verbal e escrita para interação com equipes técnicas e registro de informações."
+          },
+          {
+            "tipo": "item",
+            "texto": "Organização, atenção aos detalhes, raciocínio analítico e senso de urgência."
+          },
+          {
+            "tipo": "item",
+            "texto": "Disponibilidade para atuar em escala 12x36, das 09h às 21h."
+          },
+          {
+            "tipo": "item",
+            "texto": "Será um diferencial se você tiver Experiência com ferramentas de gerenciamento de chamados."
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimento em ferramentas de monitoramento."
+          },
+          {
+            "tipo": "item",
+            "texto": "Familiaridade com ambientes de mensageria corporativa e painéis de administração como Microsoft 365."
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimento de processos de gestão de incidentes, escalonamento e acompanhamento de SLAs."
+          },
+          {
+            "tipo": "item",
+            "texto": "Inglês básico ou técnico para leitura e interpretação de documentações e materiais de suporte."
+          }
+        ]
+      }
+    ]
+  },
+  "13016043": {
+    "fonte": "texto",
+    "secoes": [
+      {
+        "titulo": "Responsabilidades",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Desenvolver, manter e evoluir aplicações utilizando Java, Go (Golang) e PL/SQL avançado."
+          },
+          {
+            "tipo": "item",
+            "texto": "Projetar e implementar soluções de software escaláveis, resilientes e de alta performance."
+          },
+          {
+            "tipo": "item",
+            "texto": "Atuar diretamente na codificação, análise, otimização e refatoração de aplicações."
+          },
+          {
+            "tipo": "item",
+            "texto": "Exercer liderança técnica, orientando desenvolvedores e apoiando decisões de arquitetura."
+          },
+          {
+            "tipo": "item",
+            "texto": "Definir e disseminar boas práticas de desenvolvimento, qualidade de código e engenharia de software."
+          },
+          {
+            "tipo": "item",
+            "texto": "Realizar revisões de código e apoiar a implementação de testes automatizados."
+          },
+          {
+            "tipo": "item",
+            "texto": "Investigar e solucionar problemas técnicos complexos em sistemas de missão crítica."
+          },
+          {
+            "tipo": "item",
+            "texto": "Identificar oportunidades de automação, modernização e melhoria contínua das aplicações."
+          },
+          {
+            "tipo": "item",
+            "texto": "Participar da evolução arquitetural e tecnológica das plataformas de OCS."
+          },
+          {
+            "tipo": "item",
+            "texto": "Explorar e aplicar recursos de Inteligência Artificial para aumentar a produtividade e a qualidade do desenvolvimento de software."
+          }
+        ]
+      },
+      {
+        "titulo": "Requisitos",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Conhecimentos técnicos obrigatórios"
+          },
+          {
+            "tipo": "item",
+            "texto": "Linguagens de programação"
+          },
+          {
+            "tipo": "item",
+            "texto": "Experiência avançada em desenvolvimento com Java."
+          },
+          {
+            "tipo": "item",
+            "texto": "Experiência prática em desenvolvimento com Go (Golang)."
+          },
+          {
+            "tipo": "item",
+            "texto": "Domínio avançado de PL/SQL, incluindo procedures, packages, functions e otimização de consultas."
+          },
+          {
+            "tipo": "item",
+            "texto": "Engenharia de software"
+          },
+          {
+            "tipo": "item",
+            "texto": "Sólidos conhecimentos de arquitetura e design de software."
+          },
+          {
+            "tipo": "item",
+            "texto": "Experiência com APIs REST, microsserviços e integração entre sistemas."
+          },
+          {
+            "tipo": "item",
+            "texto": "Domínio de programação orientada a objetos, SOLID, Design Patterns e Clean Code."
+          },
+          {
+            "tipo": "item",
+            "texto": "Experiência com testes unitários, integrados e automatizados."
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimento de Git, CI/CD e práticas DevOps."
+          },
+          {
+            "tipo": "item",
+            "texto": "Experiência com sistemas distribuídos e aplicações de alta disponibilidade."
+          },
+          {
+            "tipo": "item",
+            "texto": "Banco de dados"
+          },
+          {
+            "tipo": "item",
+            "texto": "Experiência com Oracle Database."
+          },
+          {
+            "tipo": "item",
+            "texto": "Modelagem de dados e otimização de consultas SQL."
+          },
+          {
+            "tipo": "item",
+            "texto": "Análise e resolução de problemas de performance."
+          },
+          {
+            "tipo": "item",
+            "texto": "Experiência profissional"
+          },
+          {
+            "tipo": "item",
+            "texto": "Experiência sólida em desenvolvimento de sistemas corporativos."
+          },
+          {
+            "tipo": "item",
+            "texto": "Vivência com aplicações críticas e ambientes de alta disponibilidade."
+          },
+          {
+            "tipo": "item",
+            "texto": "Experiência em liderança técnica, revisão de código e definição de soluções."
+          },
+          {
+            "tipo": "item",
+            "texto": "Capacidade de atuar diretamente na implementação e resolução de problemas complexos."
+          },
+          {
+            "tipo": "item",
+            "texto": "Diferenciais"
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimento em Telecomunicações e OCS"
+          },
+          {
+            "tipo": "item",
+            "texto": "Experiência com plataformas de OCS (Online Charging System)."
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimento de processos de tarifação online de serviços móveis."
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimento de provisionamento de serviços no Core Mobile."
+          },
+          {
+            "tipo": "item",
+            "texto": "Familiaridade com arquiteturas de charging em redes 4G e 5G."
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimento de protocolos e interfaces de integração com elementos de rede, especialmente Diameter."
+          },
+          {
+            "tipo": "item",
+            "texto": "Experiência com sistemas de telecomunicações de missão crítica."
+          },
+          {
+            "tipo": "item",
+            "texto": "Engenharia de Software com Inteligência Artificial"
+          },
+          {
+            "tipo": "item",
+            "texto": "Experiência com AI-Assisted Software Engineering, utilizando IA no desenvolvimento, testes, revisão e manutenção de código."
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimento de sistemas agênticos (Agentic AI) e utilização de agentes inteligentes para automação de atividades de engenharia de software."
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimento de SDD (Spec-Driven Development), utilizando especificações estruturadas para orientar o desenvolvimento e a implementação de soluções."
+          },
+          {
+            "tipo": "item",
+            "texto": "Familiaridade com ferramentas de desenvolvimento assistido por IA, como GitHub Copilot e outras soluções similares."
+          },
+          {
+            "tipo": "item",
+            "texto": "Experiência na utilização de IA para modernização de aplicações legadas, geração de testes e melhoria da qualidade de software."
+          },
+          {
+            "tipo": "item",
+            "texto": "Competências comportamentais"
+          },
+          {
+            "tipo": "item",
+            "texto": "Protagonismo técnico: autonomia para assumir desafios e construir soluções."
+          },
+          {
+            "tipo": "item",
+            "texto": "Perfil hands-on: interesse genuíno em programar e participar diretamente das entregas."
+          },
+          {
+            "tipo": "item",
+            "texto": "Pensamento analítico: capacidade de investigar problemas complexos e identificar soluções estruturais."
+          },
+          {
+            "tipo": "item",
+            "texto": "Visão sistêmica: compreensão das integrações e dos impactos das decisões técnicas."
+          },
+          {
+            "tipo": "item",
+            "texto": "Colaboração: facilidade para compartilhar conhecimento e apoiar o desenvolvimento técnico do time."
+          },
+          {
+            "tipo": "item",
+            "texto": "Aprendizado contínuo: curiosidade e disposição para explorar novas tecnologias e práticas."
+          },
+          {
+            "tipo": "item",
+            "texto": "Orientação a resultados: compromisso com qualidade, eficiência e confiabilidade das soluções."
+          },
+          {
+            "tipo": "item",
+            "texto": "Perfil profissional que buscamos"
+          },
+          {
+            "tipo": "item",
+            "texto": "Buscamos um(a) profissional que combine três características fundamentais"
+          },
+          {
+            "tipo": "item",
+            "texto": "Excelência em desenvolvimento"
+          },
+          {
+            "tipo": "item",
+            "texto": "Domínio técnico e experiência prática em Java, Go e PL/SQL avançado, com capacidade de desenvolver soluções complexas."
+          },
+          {
+            "tipo": "item",
+            "texto": "Liderança técnica"
+          },
+          {
+            "tipo": "item",
+            "texto": "Capacidade de orientar outros desenvolvedores, definir padrões técnicos e contribuir para a evolução da arquitetura e da qualidade das aplicações."
+          },
+          {
+            "tipo": "item",
+            "texto": "Mentalidade de inovação"
+          },
+          {
+            "tipo": "item",
+            "texto": "Interesse em aplicar Inteligência Artificial, sistemas agênticos e novas metodologias de engenharia para transformar a forma como desenvolvemos software."
+          }
+        ]
+      },
+      {
+        "titulo": "Informações adicionais",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Veja o que ofereceremos para você"
+          },
+          {
+            "tipo": "item",
+            "texto": "Na Vivo não medimos esforços em apoiar e valorizar nossos colaboradores."
+          },
+          {
+            "tipo": "item",
+            "texto": "Não são apenas excelentes benefícios, mas também flexíveis."
+          },
+          {
+            "tipo": "item",
+            "texto": "Escolher o benefício ideal para você e seus dependentes, numa plataforma digital com diversas categorias de Academia, VR, VA, Auxílio Farmácia, Assistência Médica, Odontológica e Seguro de Vida"
+          },
+          {
+            "tipo": "item",
+            "texto": "Celular corporativo."
+          },
+          {
+            "tipo": "item",
+            "texto": "Sim, um smartphone novinho para você!"
+          },
+          {
+            "tipo": "item",
+            "texto": "Plano de voz e Dados ilimitado!"
+          },
+          {
+            "tipo": "item",
+            "texto": "Sim ilimitado!"
+          },
+          {
+            "tipo": "item",
+            "texto": "Com a melhor rede móvel, ainda mais rápida com o 5G da Vivo!"
+          },
+          {
+            "tipo": "item",
+            "texto": "Uma oferta exclusiva da Vivo, com desconto especial em linha fixa, banda larga, TV e apps"
+          },
+          {
+            "tipo": "item",
+            "texto": "Terá direito a receber Bônus ou PPR anual"
+          },
+          {
+            "tipo": "item",
+            "texto": "Planejará seu futuro através do plano de Previdência Privada"
+          },
+          {
+            "tipo": "item",
+            "texto": "Tem filhos?"
+          },
+          {
+            "tipo": "item",
+            "texto": "Terá direito a um subsídio para ajudar nas despesas com escola, creche ou babá"
+          },
+          {
+            "tipo": "item",
+            "texto": "Viver em um ambiente que respeitará sua personalidade, seu estilo de se vestir, seu jeito de ser e poderá ser autêntico. #VemdeVocê"
+          },
+          {
+            "tipo": "item",
+            "texto": "Trabalhar remotamente até 2 vezes por semana. #Mobility"
+          },
+          {
+            "tipo": "item",
+            "texto": "Ter flexibilidade de horário"
+          },
+          {
+            "tipo": "item",
+            "texto": "Aproveitar um dia de folga (Day off) para comemorar seu aniversário"
+          },
+          {
+            "tipo": "item",
+            "texto": "Participar de um dos maiores programas de voluntariado corporativo para você transformar o mundo"
+          },
+          {
+            "tipo": "item",
+            "texto": "Usufruir do nosso Programa de Desenvolvimento Educacional que oferece parcerias em instituições de ensino com desconto"
+          },
+          {
+            "tipo": "item",
+            "texto": "certificações e cursos online."
+          },
+          {
+            "tipo": "item",
+            "texto": "Potencializar sua carreira por meio do nosso Programa de Recrutamento Interno, no Brasil ou fora, afinal estamos presentes em mais de 17 países! #VivoMinhaCarreira"
+          },
+          {
+            "tipo": "item",
+            "texto": "Contar com uma série de iniciativas para melhorar a sua saúde física, emocional e social!"
+          },
+          {
+            "tipo": "item",
+            "texto": "Por aqui, temos o #VivoBemEstar, que estimula o nosso time a ter hábitos saudáveis e mais qualidade de vida!"
+          },
+          {
+            "tipo": "item",
+            "texto": "Disponibilizados aos nossos colaboradores consultas com nutricionista, psicólogos, serviço social, telemedicina, e muito mais!"
+          },
+          {
+            "tipo": "item",
+            "texto": "Todas as nossas vagas são elegíveis a pessoas com deficiência e/ou reabilitados."
+          },
+          {
+            "tipo": "item",
+            "texto": "Temos uma cultura que valoriza a diversidade, as diferenças e o potencial das pessoas!"
+          },
+          {
+            "tipo": "item",
+            "texto": "#VivoDiversidade #VemPraVivo"
+          }
+        ]
+      }
+    ]
+  },
+  "12935242": {
+    "fonte": "texto",
+    "secoes": [
+      {
+        "titulo": "Responsabilidades",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Auxiliar na execução de todas as redes do radier e todas as redes enterradas da infra (hidráulica agua, esgoto e drenagem, gás e incêndio)"
+          },
+          {
+            "tipo": "item",
+            "texto": "Auxiliar na execução das bases de postes balizadores"
+          },
+          {
+            "tipo": "item",
+            "texto": "Auxiliar na execução das caixas sendo essa atividade subdividida dentro da equipe"
+          },
+          {
+            "tipo": "item",
+            "texto": "Auxiliar na finalização de todas as atividades que a parte inicial do time não finalizou, como: subir o pescoço de caixas, dar acabamento, fazer as instalações de anexos, casa de bombas e retorno para qualquer assistência Gape de atividades na infra."
+          }
+        ]
+      },
+      {
+        "titulo": "Requisitos",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Desejável Ensino Fundamental,"
+          }
+        ]
+      },
+      {
+        "titulo": "Informações adicionais",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Day off de aniversário"
+          },
+          {
+            "tipo": "item",
+            "texto": "Vale refeição e vale transporte"
+          },
+          {
+            "tipo": "item",
+            "texto": "Plano de saúde e seguro de vida"
+          },
+          {
+            "tipo": "item",
+            "texto": "Auxílio creche até os 2 anos do bebê"
+          },
+          {
+            "tipo": "item",
+            "texto": "Adicional de 1 mês de licença maternidade não remunerada"
+          },
+          {
+            "tipo": "item",
+            "texto": "Licença paternidade estendida"
+          },
+          {
+            "tipo": "item",
+            "texto": "Clube de parcerias"
           }
         ]
       }
