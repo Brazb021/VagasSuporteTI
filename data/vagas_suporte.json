@@ -1868,39 +1868,5 @@
     "state": "São Paulo",
     "country": "",
     "fonte": "Catho"
-  },
-  {
-    "id": "12956229",
-    "name": "TECNICO SUPORTE I",
-    "workplaceType": "on-site",
-    "jobUrl": "https://bootcampstefanini.gupy.io/job/eyJqb2JJZCI6MTI5NTYyMjksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publishedDate": "2026-11-28T16:45:54.384Z",
-    "topic": "Suporte Técnico",
-    "data_formatada_br": "28/11/2026 às 13:45",
-    "careerPageName": "Bootcamp - Stefanini",
-    "careerPageUrl": "",
-    "careerPageLogo": "https://attachments.gupy.io/production/companies/39703/career/244870/images/2026-04-28_18-13_companyLogoUrl.png",
-    "isRemoteWork": false,
-    "city": "São Paulo",
-    "state": "São Paulo",
-    "country": "",
-    "fonte": "Gupy"
-  },
-  {
-    "id": "li-4495350722",
-    "name": "Analista de Service Desk - Quality Assurance",
-    "workplaceType": "on-site",
-    "jobUrl": "https://br.linkedin.com/jobs/view/analista-de-service-desk-quality-assurance-at-dxc-technology-4495350722",
-    "publishedDate": "2026-11-28T15:00:00.000Z",
-    "topic": "Help Desk",
-    "data_formatada_br": "28/11/2026 às 12:00",
-    "careerPageName": "DXC Technology",
-    "careerPageUrl": "",
-    "careerPageLogo": "",
-    "isRemoteWork": false,
-    "city": "São Paulo",
-    "state": "São Paulo",
-    "country": "",
-    "fonte": "LinkedIn"
   }
 ]
