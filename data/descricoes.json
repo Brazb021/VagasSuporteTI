@@ -2015,154 +2015,6 @@
       }
     ]
   },
-  "12974068": {
-    "fonte": "html",
-    "secoes": [
-      {
-        "titulo": "Responsabilidades",
-        "blocos": [
-          {
-            "tipo": "item",
-            "texto": "Realizar o atendimento de primeiro nível por telefone, chat, e-mail e ferramenta de chamados (Service Desk), registrando e classificando corretamente as solicitações e os incidentes."
-          },
-          {
-            "tipo": "item",
-            "texto": "Prestar suporte aos usuários do Portal eSAJ e seus módulos, como Peticionamento Eletrônico, Consulta Processual, Certidões, Push, Conferência de Documentos Digitais e sistemas de 1º e 2º grau (SAJ/PG e SAJ/SG)."
-          },
-          {
-            "tipo": "item",
-            "texto": "Orientar usuários sobre cadastro, acesso, recuperação de senha e uso de certificado digital (tokens, leitoras, assinadores e instalação de plugins)."
-          },
-          {
-            "tipo": "item",
-            "texto": "Diagnosticar e solucionar problemas básicos de navegador, compatibilidade, configurações de ambiente e envio de documentos (formato, tamanho e assinatura de PDF)."
-          },
-          {
-            "tipo": "item",
-            "texto": "Seguir scripts, procedimentos e a base de conhecimento, e contribuir com a atualização dos artigos existentes."
-          },
-          {
-            "tipo": "item",
-            "texto": "Escalar para o Nível 2 ou 3 os chamados que não forem resolvidos no primeiro atendimento, com uma descrição técnica clara e as evidências necessárias."
-          },
-          {
-            "tipo": "item",
-            "texto": "Acompanhar os chamados até o encerramento, respeitando os SLAs e os indicadores de qualidade definidos em contrato."
-          },
-          {
-            "tipo": "item",
-            "texto": "Identificar incidentes recorrentes ou de grande impacto e comunicá-los rapidamente à liderança."
-          },
-          {
-            "tipo": "item",
-            "texto": "Mentalidade digital, curiosidade por novas tecnologias e interesse em entender como a Inteligência Artificial pode transformar processos, experiências e resultados."
-          }
-        ]
-      },
-      {
-        "titulo": "Requisitos",
-        "blocos": [
-          {
-            "tipo": "item",
-            "texto": "Ensino superior completo ou em andamento em Tecnologia da Informação, Sistemas de Informação, Ciência da Computação ou áreas correlatas;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Experiência com atendimento ao usuário ou suporte técnico (Help Desk / Service Desk);"
-          },
-          {
-            "tipo": "item",
-            "texto": "Conhecimentos em sistemas operacionais Windows, navegadores web e pacote Office;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Conhecimento em tecnologias de Inteligência Artificial: ferramentas, aplicações e conceitos."
-          },
-          {
-            "tipo": "texto",
-            "texto": "Diferenciais"
-          },
-          {
-            "tipo": "item",
-            "texto": "Experiência prévia com o eSAJ ou com outros sistemas de processo judicial eletrônico (PJe, Projudi, eproc);"
-          },
-          {
-            "tipo": "item",
-            "texto": "Conhecimento sobre certificação digital (ICP-Brasil, tokens A3, certificados A1) e assinatura digital de documentos;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Vivência com ferramentas de ITSM (Jira Service Management, ServiceNow, GLPI, Otrs ou similares);"
-          },
-          {
-            "tipo": "item",
-            "texto": "Conhecimento das boas práticas de ITIL (certificação ITIL Foundation é um diferencial);"
-          },
-          {
-            "tipo": "item",
-            "texto": "Familiaridade com a rotina e a terminologia do Poder Judiciário."
-          }
-        ]
-      },
-      {
-        "titulo": "Informações adicionais",
-        "blocos": [
-          {
-            "tipo": "subtitulo",
-            "texto": "Modelo de trabalho:"
-          },
-          {
-            "tipo": "texto",
-            "texto": "Anywhere Office - 100% remoto"
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "Benefícios:"
-          },
-          {
-            "tipo": "item",
-            "texto": "Vale-alimentação/Vale-refeição;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Plano de saúde e odontológico;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Auxílio Home Office;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Participação nos Lucros e Resultados;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Voucher para Kit Setup;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Seguro de vida;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Day Off aniversário;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Programa de promoção à saúde e bem-estar;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Parcerias e descontos."
-          },
-          {
-            "tipo": "texto",
-            "texto": "Um dos nossos pilares é a valorização das pessoas e temos orgulho de dizer que somos uma empresa que apoia a diversidade e inclusão. Sendo assim, consideramos todos os candidatos para as nossas vagas, sem distinção de raça, cor, religião, gênero e identidade de gênero, nacionalidade, deficiência, orientação sexual, ascendência, idade, etc."
-          }
-        ]
-      }
-    ]
-  },
   "12998094": {
     "fonte": "html",
     "secoes": [
@@ -5199,6 +5051,485 @@
           {
             "tipo": "item",
             "texto": "Clube de parcerias"
+          }
+        ]
+      }
+    ]
+  },
+  "13024084": {
+    "fonte": "html",
+    "secoes": [
+      {
+        "titulo": "Responsabilidades",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Prestação de serviços técnicos relacionados à monitoração e operação contínuas, bem como de tratamento de incidentes nos ambientes de Tecnologia da Informação e Comunicação (TIC), nas infraestruturas de Data Center e na rede corporativa de dados do Cliente."
+          },
+          {
+            "tipo": "item",
+            "texto": "Prestação de serviços técnicos relacionados à monitoração, operação e tratamento de incidentes em primeiro nível de suporte dos ambientes de Tecnologia da Informação e Comunicação (TIC), das infraestruturas de Data Center e da rede corporativa do Cliente"
+          }
+        ]
+      },
+      {
+        "titulo": "Requisitos",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Possuir diploma ou certificação de conclusão de"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "ensino médio ou curso técnico na área de informática"
+          },
+          {
+            "tipo": "item",
+            "texto": "Experiência em monitoração de ativos de TIC, Data Center ou NOC;"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Cursos Obrigatórios:"
+          },
+          {
+            "tipo": "item",
+            "texto": "Certificado de conclusão do curso em ferramenta de monitoração;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Certificado de conclusão do curso de segurança da informação."
+          },
+          {
+            "tipo": "item",
+            "texto": "Certificado de conclusão do curso de redes de computadores."
+          },
+          {
+            "tipo": "item",
+            "texto": "Certificado de conclusão do curso de rede SD-WAN"
+          }
+        ]
+      },
+      {
+        "titulo": "Informações adicionais",
+        "blocos": [
+          {
+            "tipo": "subtitulo",
+            "texto": "Tipo de contratação"
+          },
+          {
+            "tipo": "texto",
+            "texto": ": CLT, Efetivo"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Horário de trabalho"
+          },
+          {
+            "tipo": "texto",
+            "texto": ": Atuação presencial por escala 5x2 (incluindo domingos e feriados).Operação 24x7."
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Local de trabalho"
+          },
+          {
+            "tipo": "texto",
+            "texto": ": Endereço: Vila Leopoldina, São Paulo/SP"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Benefícios:"
+          },
+          {
+            "tipo": "item",
+            "texto": "Vale-refeição ou Alimentação;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Vale-transporte;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Plano de Saúde;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Plano Odontológico;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Seguro de Vida;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Wellhub;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Clube de Vantagens;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Auxílio Creche (quando previsto em convenção ou acordo coletivo)."
+          }
+        ]
+      }
+    ]
+  },
+  "13021695": {
+    "fonte": "html",
+    "secoes": [
+      {
+        "titulo": "Responsabilidades",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Atender e dar suporte a centenas de centrais de mobilidade em todo o Brasil, via Chat, e-mail e telefone."
+          },
+          {
+            "tipo": "item",
+            "texto": "Apoiar clientes na configuração e utilização da plataforma, orientando sobre boas práticas e ajustando parâmetros quando necessário."
+          },
+          {
+            "tipo": "item",
+            "texto": "Colaborar com as áreas de Produto e Sucesso do Cliente, compartilhando feedbacks, relatos de clientes e oportunidades de melhoria."
+          },
+          {
+            "tipo": "item",
+            "texto": "Registrar e documentar soluções, aprendizados e padrões de atendimento para fortalecer a base de conhecimento e agilizar futuras resoluções."
+          },
+          {
+            "tipo": "item",
+            "texto": "Atuar com empatia, paciência e foco em resultado, garantindo que cada atendimento se transforme em uma boa experiência para o cliente."
+          }
+        ]
+      },
+      {
+        "titulo": "Requisitos",
+        "blocos": [
+          {
+            "tipo": "subtitulo",
+            "texto": "Obrigatórios:"
+          },
+          {
+            "tipo": "item",
+            "texto": "Experiência em atendimento ao cliente (receptivo e resolutivo)."
+          },
+          {
+            "tipo": "item",
+            "texto": "Experiência em configuração e suporte a sistemas de TI ou plataformas SaaS."
+          },
+          {
+            "tipo": "item",
+            "texto": "Gostar de ensinar com empatia e paciência."
+          },
+          {
+            "tipo": "item",
+            "texto": "Ser organizado."
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "O que pode te destacar para a vaga (diferencial):"
+          },
+          {
+            "tipo": "item",
+            "texto": "Vontade de aprender e se desenvolver em áreas técnicas."
+          },
+          {
+            "tipo": "item",
+            "texto": "Experiência com análise e solução de problemas técnicos."
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimento em APIs REST."
+          }
+        ]
+      },
+      {
+        "titulo": "Informações adicionais",
+        "blocos": [
+          {
+            "tipo": "subtitulo",
+            "texto": "Benefícios:"
+          },
+          {
+            "tipo": "item",
+            "texto": "Trabalho 100% home office: trabalho de casa, necessita de um ambiente tranquilo, boa conexão de internet e privacidade para reuniões;"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Salário CLT (R$ 3.622,00 a R$ 4.128,00)"
+          },
+          {
+            "tipo": "item",
+            "texto": "Plano de saúde - Bradesco Saúde ou SulAmérica (Oferecido pela empresa sem custo para o colaborador, caso tenha dependentes, há um custo por dependente);"
+          },
+          {
+            "tipo": "item",
+            "texto": "Plano odontológico - Bradesco Saúde (Opcional e custeado pelo colaborador);"
+          },
+          {
+            "tipo": "item",
+            "texto": "Seguro de vida;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Vale Alimentação diário de R$ 52,00 (cartão flash benefícios);"
+          },
+          {
+            "tipo": "item",
+            "texto": "Auxilio trabalho remoto de R$ 136,40"
+          },
+          {
+            "tipo": "item",
+            "texto": "Wellhub (Gympass);"
+          },
+          {
+            "tipo": "item",
+            "texto": "Day off: Um dia de folga no mês do seu aniversário; No carnaval e quarta-feira de cinzas; Nos dias 24 e 31/12."
+          },
+          {
+            "tipo": "item",
+            "texto": "Ambiente com vários desafios que farão você crescer e se desenvolver rapidamente."
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Valores da empresa:"
+          },
+          {
+            "tipo": "item",
+            "texto": "O"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Cliente"
+          },
+          {
+            "tipo": "texto",
+            "texto": "é a nossa prioridade número 1;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Somos um time de"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Alto Desempenho"
+          },
+          {
+            "tipo": "texto",
+            "texto": ";"
+          },
+          {
+            "tipo": "item",
+            "texto": "Somos corajosos para trabalhar com a"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Verdade"
+          },
+          {
+            "tipo": "texto",
+            "texto": "."
+          },
+          {
+            "tipo": "texto",
+            "texto": "Para se candidatar às vagas, é necessário clicar no botão \"Candidatar-se\" e realizar o preenchimento do currículo através da plataforma."
+          },
+          {
+            "tipo": "texto",
+            "texto": "Atenção: Não respondemos a mensagens via LinkedIn ou recebemos currículos por outros canais de comunicação, centralizamos todas as comunicações na Gupy para garantir um contato mais eficiente e um melhor gerenciamento."
+          }
+        ]
+      }
+    ]
+  },
+  "12765265": {
+    "fonte": "html",
+    "secoes": [
+      {
+        "titulo": "Responsabilidades",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Atuar em procedimentos"
+          },
+          {
+            "tipo": "texto",
+            "texto": "licitatórios para o fornecimento de bens e serviços, bem como para a outorga de"
+          },
+          {
+            "tipo": "texto",
+            "texto": "concessões sob as diversas formas de contratação;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Atuar na modelagem e na"
+          },
+          {
+            "tipo": "texto",
+            "texto": "elaboração dos estudos da viabilidade de delegação de projetos de"
+          },
+          {
+            "tipo": "texto",
+            "texto": "Infraestrutura;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Auxiliar na gestão de"
+          },
+          {
+            "tipo": "texto",
+            "texto": "concessões de bens e serviços públicos, incluindo saneamento, estacionamentos"
+          },
+          {
+            "tipo": "texto",
+            "texto": "públicos, parques, iluminação pública, transportes (metroferroviário,"
+          },
+          {
+            "tipo": "texto",
+            "texto": "ferroviário, rodoviário, aéreo e portos) e gás;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Apoio em projetos de"
+          },
+          {
+            "tipo": "texto",
+            "texto": "energia elétrica, bem como de geração distribuída."
+          }
+        ]
+      },
+      {
+        "titulo": "Requisitos",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Graduação superior completa em Direito;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Experiência profissional (preferencialmente em escritório) em projetos de Infraestrutura sob a ótica de direito público;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Inglês avançado/ fluente."
+          }
+        ]
+      },
+      {
+        "titulo": "Informações adicionais",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Variável anual;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Assistência médica e odontológica;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Wellhub;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Zenklub;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Estacionamento;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Iniciativas de desenvolvimento e treinamento."
+          }
+        ]
+      }
+    ]
+  },
+  "13021356": {
+    "fonte": "texto",
+    "secoes": [
+      {
+        "titulo": "Responsabilidades",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "📝 Como vai ser o seu dia a dia?"
+          },
+          {
+            "tipo": "item",
+            "texto": "Desenvolvimento de interfaces: Criar e manter telas e componentes reutilizáveis utilizando React."
+          },
+          {
+            "tipo": "item",
+            "texto": "Integração com APIs: Consumir APIs REST para conectar o front-end aos serviços de back-end."
+          },
+          {
+            "tipo": "item",
+            "texto": "Fidelidade visual: Implementar layouts responsivos a partir de protótipos criados pelo time de UX e Design."
+          },
+          {
+            "tipo": "item",
+            "texto": "Manutenção e qualidade: Investigar e corrigir bugs, além de apoiar em melhorias de usabilidade e performance."
+          },
+          {
+            "tipo": "item",
+            "texto": "Colaboração: Participar de code reviews (recebendo e dando feedbacks) e das cerimônias ágeis da equipe."
+          },
+          {
+            "tipo": "item",
+            "texto": "Requisitos e qualificações💡 Se liga no que precisa ter/saber"
+          },
+          {
+            "tipo": "item",
+            "texto": "Base sólida em HTML5, CSS3 e JavaScript (ES6+)."
+          },
+          {
+            "tipo": "item",
+            "texto": "Experiência prática com React (seja em empregos anteriores, estágios, projetos acadêmicos ou portfólio)."
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimento em consumo de APIs REST e manipulação de dados em JSON."
+          },
+          {
+            "tipo": "item",
+            "texto": "Familiaridade com versionamento de código utilizando Git (GitHub/GitLab)."
+          },
+          {
+            "tipo": "item",
+            "texto": "Boa comunicação, proatividade e vontade de aprender em equipe."
+          },
+          {
+            "tipo": "item",
+            "texto": "DiferenciaisConhecimento em back-end com Ruby e Ruby on Rails, incluindo desenvolvimento de APIs RESTful, SQL e bancos de dados relacionais."
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimento em TypeScript."
+          },
+          {
+            "tipo": "item",
+            "texto": "Noções de testes automatizados (Jest, React Testing Library) e TDD."
+          },
+          {
+            "tipo": "item",
+            "texto": "Familiaridade com GraphQL ou frameworks como Next.js."
+          },
+          {
+            "tipo": "item",
+            "texto": "Vivência com ferramentas de prototipação (como Figma)."
+          }
+        ]
+      },
+      {
+        "titulo": "Informações adicionais",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Informações adicionais:Modelo de Trabalho: Híbrido (2x Presencial e 3x remoto)Jornada: 7h30/diaRegime de Contratação: CLTLocal: Pinheiros/SP"
           }
         ]
       }
