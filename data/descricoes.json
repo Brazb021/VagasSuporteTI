@@ -511,106 +511,6 @@
       }
     ]
   },
-  "12964279": {
-    "fonte": "html",
-    "secoes": [
-      {
-        "titulo": "Responsabilidades",
-        "blocos": [
-          {
-            "tipo": "item",
-            "texto": "Atuar no gerenciamento de chamados e incidentes, utilizando o Jira Service Management (Atlassian);"
-          },
-          {
-            "tipo": "item",
-            "texto": "Realizar acompanhamento, atualização e controle das demandas até sua resolução;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Prestar atendimento e suporte aos usuários, garantindo retorno adequado e dentro dos prazos estabelecidos;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Registrar, classificar, priorizar e acompanhar chamados e incidentes;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Realizar a comunicação e interface entre usuários, equipes técnicas e demais áreas envolvidas;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Acompanhar o cumprimento de SLA e indicadores de atendimento;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Identificar recorrências, gargalos e oportunidades de melhoria nos processos de atendimento e gestão de serviços;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Apoiar iniciativas de melhoria contínua, propondo ajustes e otimizações nos processos;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Garantir a qualidade e consistência das informações registradas na ferramenta;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Apoiar a análise de incidentes e demandas recorrentes, contribuindo para a identificação de causas e prevenção de novos problemas;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Elaborar e acompanhar indicadores relacionados à operação de suporte e gestão de serviços."
-          }
-        ]
-      },
-      {
-        "titulo": "Requisitos",
-        "blocos": [
-          {
-            "tipo": "item",
-            "texto": "Experiência com suporte e gestão de serviços de TI;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Experiência com gerenciamento de chamados e incidentes;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Conhecimento e experiência com Jira Service Management / Atlassian;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Conhecimento de conceitos de ITIL e Gestão de Serviços de TI;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Experiência com acompanhamento de SLA, indicadores e métricas de atendimento;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Boa comunicação e capacidade de relacionamento com usuários e equipes técnicas;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Perfil analítico, organizado e orientado à resolução de problemas;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Vivência com melhoria contínua e otimização de processos."
-          }
-        ]
-      },
-      {
-        "titulo": "Informações adicionais",
-        "blocos": [
-          {
-            "tipo": "texto",
-            "texto": "Profissional responsável pela atuação em suporte, gestão de serviços e melhoria contínua de processos, contribuindo para a eficiência operacional, qualidade do atendimento e cumprimento dos níveis de serviço estabelecidos."
-          }
-        ]
-      }
-    ]
-  },
   "12980273": {
     "fonte": "html",
     "secoes": [
@@ -2646,70 +2546,6 @@
           {
             "tipo": "item",
             "texto": "Auxílio Creche (quando previsto em convenção ou acordo coletivo)."
-          }
-        ]
-      }
-    ]
-  },
-  "12917158": {
-    "fonte": "html",
-    "secoes": [
-      {
-        "titulo": "Responsabilidades",
-        "blocos": [
-          {
-            "tipo": "texto",
-            "texto": "O Assistente de Infraestrutura irá apoiar o processo de Gestão de Mudanças de TI, contribuindo para o registro, acompanhamento, comunicação e documentação das alterações realizadas em infraestrutura, sistemas, aplicações, redes, segurança da informação e serviços de tecnologia. Atuará no suporte às etapas do processo, acompanhando prazos, organizando evidências e verificando o cumprimento dos procedimentos estabelecidos, sob orientação da equipe responsável, contribuindo para a redução de riscos e a estabilidade dos ambientes tecnológicos."
-          },
-          {
-            "tipo": "item",
-            "texto": "Atuar no apoio operacional à Gestão de Mudanças de TI, realizando o registro, acompanhamento e controle das solicitações de mudanças, garantindo o cumprimento dos fluxos de aprovação, documentação e governança estabelecidos."
-          },
-          {
-            "tipo": "item",
-            "texto": "Apoiar a organização das reuniões de avaliação de mudanças (CAB), acompanhar cronogramas, janelas de manutenção e planos de contingência, além de apoiar a comunicação entre as equipes de Tecnologia e demais áreas envolvidas."
-          },
-          {
-            "tipo": "item",
-            "texto": "Assegurar a atualização dos registros em ferramentas de ITSM."
-          },
-          {
-            "tipo": "item",
-            "texto": "Apoiar no alinhamento entre equipes de Infraestrutura, Redes, Nuvem, Segurança, Sistemas e fornecedores, além de elaborar comunicações executivas sobre mudanças de alto impacto."
-          },
-          {
-            "tipo": "item",
-            "texto": "Contribuir para a atualização de sistemas e controles, elaboração de relatórios e indicadores, organização de evidências para auditorias e identificação de oportunidades de melhoria nos processos, em alinhamento às boas práticas de Governança de TI e ITIL."
-          }
-        ]
-      },
-      {
-        "titulo": "Requisitos",
-        "blocos": [
-          {
-            "tipo": "item",
-            "texto": "Ensino superior cursando ou completo em Tecnologia da Informação, Sistemas de Informação, Ciência da Computação, Engenharia da Computação ou áreas correlatas."
-          },
-          {
-            "tipo": "item",
-            "texto": "Conhecimento básico em processos de TI e Governança de TI."
-          },
-          {
-            "tipo": "item",
-            "texto": "Conhecimento em conceitos de Gestão de Mudanças e boas práticas ITIL será considerado um diferencial."
-          },
-          {
-            "tipo": "item",
-            "texto": "Conhecimento em Excel e elaboração de relatórios e indicadores."
-          }
-        ]
-      },
-      {
-        "titulo": "Informações adicionais",
-        "blocos": [
-          {
-            "tipo": "texto",
-            "texto": "Modelo de trabalho remoto."
           }
         ]
       }
@@ -5706,6 +5542,489 @@
           {
             "tipo": "item",
             "texto": "Uma oportunidade de ampliar seu repertório empresarial, construir relacionamentos com grandes lideranças e participar da formação de uma rede de referência no empreendedorismo brasileiro."
+          }
+        ]
+      }
+    ]
+  },
+  "12798543": {
+    "fonte": "texto",
+    "secoes": [
+      {
+        "titulo": "Responsabilidades",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Principais desafios da cadeira:Reversa ParceiroGestão de divergênciasGestão de destrocaRemanejamento do parceiroProcessamento das regularizaçõesRequisitos e qualificaçõesO que você precisa ter para fazer parte desse time: Ensino Superior Cursando em Administração, Gestão Financeira, Gestão de Negócios ou áreas correlatas."
+          },
+          {
+            "tipo": "item",
+            "texto": "Experiência com clientes externos e rotinas administrativas"
+          },
+          {
+            "tipo": "item",
+            "texto": "Experiência em Excel (intermediário ao avançado)"
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimento Pacote Office (intermediário)."
+          }
+        ]
+      },
+      {
+        "titulo": "Informações adicionais",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Conheça nossos benefícios:Para o seu bem-estar e qualidade de vida 🍔 Vale Refeição ou Alimentação –para garantir sua energia."
+          },
+          {
+            "tipo": "item",
+            "texto": "🏥 Assistência Médica e Odontológica – Porque saúde é prioridade."
+          },
+          {
+            "tipo": "item",
+            "texto": "🔒 Seguro de Vida – Para sua segurança e tranquilidade."
+          },
+          {
+            "tipo": "item",
+            "texto": "🎂 Day Off no Aniversário – Para você aproveitar o seu dia especial."
+          },
+          {
+            "tipo": "item",
+            "texto": "💰 Participação nos Lucros – Se a empresa ganha, você também ganha!"
+          },
+          {
+            "tipo": "item",
+            "texto": "🚌 Vale Transporte – Para nos encontrarmos no escritório.🎄 Boas Festas – Um bônus especial no fim do ano para contribuir com a ceia de Natal."
+          },
+          {
+            "tipo": "item",
+            "texto": "💆 Zenklub – Cuidando da saúde mental e emocional, incluindo consultas com nutricionistas.💊 Vitta - Atendimento médico e auxílio com medicamentos quando você precisar.🏋️‍♀️ Wellhub e TotalPass Para equilibrar corpo e mente com atividades físicas."
+          },
+          {
+            "tipo": "item",
+            "texto": "🛫🏝️ OnHappy - Para curtir o final de semana, o feriado ou as férias!"
+          },
+          {
+            "tipo": "item",
+            "texto": "Para o seu crescimento e aprendizado 📚 Edu-k – Uma plataforma cheia de conteúdo para o seu desenvolvimento.🧩 Galena - Uma plataforma com cursos nas principais instituições de ensino do país."
+          },
+          {
+            "tipo": "item",
+            "texto": "Para a sua família 👶 Auxílio Creche – Apoio nos primeiros passos dos pequenos."
+          },
+          {
+            "tipo": "item",
+            "texto": "👨‍👩‍👧 Mais Família – Home office para mamães até 12 meses do bebê e para papais no primeiro mês."
+          },
+          {
+            "tipo": "item",
+            "texto": "🤝 Auxílio Dependente – Benefício especial para filhos com deficiência."
+          },
+          {
+            "tipo": "item",
+            "texto": "🎁 Kit Bebê – Um mimo para quem está se tornando mamãe ou papai."
+          },
+          {
+            "tipo": "item",
+            "texto": "📒 Material Escolar – Ajuda para compra de materiais escolares para filhos de até 14 anos."
+          },
+          {
+            "tipo": "item",
+            "texto": "🎉 Happy Kids – Um momento de celebração em nosso escritório preparado com carinho para crianças de até 10 anos."
+          },
+          {
+            "tipo": "item",
+            "texto": "A Voke está aqui para cuidar de você e da sua família! 💙Não perca essa chance de dar o próximo passo na sua trajetória."
+          },
+          {
+            "tipo": "item",
+            "texto": "Inscreva-se e mostre que você está pronto para encarar esse desafio!"
+          }
+        ]
+      }
+    ]
+  },
+  "13031369": {
+    "fonte": "html",
+    "secoes": [
+      {
+        "titulo": "Responsabilidades",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Repassar aos usuários orientações para resolução de dúvidas e/ou problemas;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Escalonar dúvidas dos usuários na utilização do sistema, quando o chamado demandar avaliação mais aprofundada sob a ótica das regras de negócio, configurações e comportamentos da aplicação;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Investigação e análises iniciais (primeiro nível) de ocorrência de incidentes em produção na utilização de funcionalidades da aplicação;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Assegurar registro detalhado dos chamados, incluindo a correta descrição da demanda, classificação do nível de criticidade, sistemas e tipo de atendimento;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Acompanhar o status dos chamados em aberto, interagindo com equipes internas e usuários mantendo as partes interessadas atualizadas quanto ao andamento das demandas;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Manter-se atualizado quanto a alterações no sistema e na regra de negócio, visando o adequado repasse e suporte aos usuários;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Realizar homologação do sistema, abrir GMUD;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Participar, de acordo com a disponibilidade pessoal e da empresa, das capacitações, treinamentos, repasses, e reuniões propostas;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Mentalidade digital, curiosidade por novas tecnologias e interesse em entender como a Inteligência Artificial pode transformar processos, experiências e resultados."
+          }
+        ]
+      },
+      {
+        "titulo": "Requisitos",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Curso superior completo, em Análise de Sistemas, Processamento de Dados, Ciência da Computação, Direito ou cursos equivalentes;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Habilidade de comunicação verbal e por escrito;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Habilidades técnicas de atendimento ao cliente e negociação;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Experiência com atendimento a órgãos públicos;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimento em SQL, ITIL, SCRUM;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimento intermediário do pacote Office 365;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimento ou interesse em tecnologias de Inteligência Artificial: ferramentas, aplicações e conceitos (Claude, Copilot, etc)."
+          }
+        ]
+      },
+      {
+        "titulo": "Informações adicionais",
+        "blocos": [
+          {
+            "tipo": "subtitulo",
+            "texto": "Modelo de trabalho:"
+          },
+          {
+            "tipo": "texto",
+            "texto": "100% Presencial (Zona Oeste)"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Benefícios:"
+          },
+          {
+            "tipo": "item",
+            "texto": "Vale-alimentação/Vale-refeição;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Plano de saúde e odontológico;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Vale Transporte;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Participação nos Lucros e Resultados;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Voucher para Kit Setup;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Seguro de vida;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Day Off aniversário;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Programa de promoção à saúde e bem-estar;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Parcerias e descontos."
+          },
+          {
+            "tipo": "texto",
+            "texto": "Um dos nossos pilares é a valorização das pessoas e temos orgulho de dizer que somos uma empresa que apoia a diversidade e inclusão. Sendo assim, consideramos todos os candidatos para as nossas vagas, sem distinção de raça, cor, religião, gênero e identidade de gênero, nacionalidade, deficiência, orientação sexual, ascendência, idade, etc."
+          }
+        ]
+      }
+    ]
+  },
+  "13033183": {
+    "fonte": "html",
+    "secoes": [
+      {
+        "titulo": "Responsabilidades",
+        "blocos": [
+          {
+            "tipo": "subtitulo",
+            "texto": "O que é importante você ter?"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "O que estará sobre seus cuidados:"
+          },
+          {
+            "tipo": "texto",
+            "texto": "Desenvolver"
+          },
+          {
+            "tipo": "texto",
+            "texto": "auditorias vinculadas a processos de Tecnologia e Segurança da Informação e de"
+          },
+          {
+            "tipo": "texto",
+            "texto": "Negócio de Seguros;"
+          },
+          {
+            "tipo": "texto",
+            "texto": "Conduzir"
+          },
+          {
+            "tipo": "texto",
+            "texto": "entrevistas, mapear fluxo do processo e riscos atrelados;"
+          },
+          {
+            "tipo": "texto",
+            "texto": "Executar"
+          },
+          {
+            "tipo": "texto",
+            "texto": "testes de auditoria por meio de análise de dados, sistemas e documentações;"
+          },
+          {
+            "tipo": "texto",
+            "texto": "Formalizar"
+          },
+          {
+            "tipo": "texto",
+            "texto": "os levantamentos e análises realizadas, em conformidade com a metodologia e"
+          },
+          {
+            "tipo": "texto",
+            "texto": "normas internas;"
+          },
+          {
+            "tipo": "texto",
+            "texto": "Apoiar"
+          },
+          {
+            "tipo": "texto",
+            "texto": "na elaboração de relatórios de auditoria, incluindo classificação dos riscos e"
+          },
+          {
+            "tipo": "texto",
+            "texto": "recomendações;"
+          },
+          {
+            "tipo": "texto",
+            "texto": "Realizar"
+          },
+          {
+            "tipo": "texto",
+            "texto": "o acompanhamento dos apontamentos de auditoria, avaliando a efetividade dos"
+          },
+          {
+            "tipo": "texto",
+            "texto": "planos de ação e respectivas evidências."
+          }
+        ]
+      },
+      {
+        "titulo": "Requisitos",
+        "blocos": [
+          {
+            "tipo": "subtitulo",
+            "texto": "Requisitos e qualificações:"
+          },
+          {
+            "tipo": "texto",
+            "texto": "Ensino superior completo em Tecnologia da"
+          },
+          {
+            "tipo": "texto",
+            "texto": "Informação ou áreas correlatas;"
+          },
+          {
+            "tipo": "texto",
+            "texto": "Conhecimento em auditoria externa de controles"
+          },
+          {
+            "tipo": "texto",
+            "texto": "gerais de TI (ITGC), revisão de riscos e controles de Tecnologia e Segurança da"
+          },
+          {
+            "tipo": "texto",
+            "texto": "Informação e/ou tenha trabalho de auditoria interna de controles de Tecnologia"
+          },
+          {
+            "tipo": "texto",
+            "texto": "e Segurança da Informação;"
+          },
+          {
+            "tipo": "texto",
+            "texto": "Conhecimento em áreas de Tecnologia, Segurança da"
+          },
+          {
+            "tipo": "texto",
+            "texto": "Informação ou similares;"
+          },
+          {
+            "tipo": "texto",
+            "texto": "Capacidade analítica, manipulação e"
+          },
+          {
+            "tipo": "texto",
+            "texto": "interpretação de dados (conhecimento em ferramenta de manipulação de dados –"
+          },
+          {
+            "tipo": "texto",
+            "texto": "SQL, Python, entre outros – será um diferencial);"
+          },
+          {
+            "tipo": "texto",
+            "texto": "Conhecimentos em Governança de TI,"
+          },
+          {
+            "tipo": "texto",
+            "texto": "Cibersegurança, Ambiente em Nuvem, Infraestrutura e Arquitetura de TI, Gestão"
+          },
+          {
+            "tipo": "texto",
+            "texto": "de Mudanças e DevSecOps, Continuidade de Negócio, Gestão de Acessos e Identidade, entre outros;"
+          },
+          {
+            "tipo": "texto",
+            "texto": "Conhecimentos em COBIT, ITIL, ISO 27001, COSO,"
+          },
+          {
+            "tipo": "texto",
+            "texto": "Normas e práticas adotadas pelo IIA;"
+          },
+          {
+            "tipo": "texto",
+            "texto": "Conhecimento em sistemas como SAP, Github e"
+          },
+          {
+            "tipo": "texto",
+            "texto": "ServiceNow, será diferencial;"
+          }
+        ]
+      },
+      {
+        "titulo": "Informações adicionais",
+        "blocos": [
+          {
+            "tipo": "subtitulo",
+            "texto": "Informações adicionais"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Como Cuidamos de você:"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Benefícios:"
+          },
+          {
+            "tipo": "item",
+            "texto": "Seguro Saúde;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Seguro Odontológico;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Seguro Decesso;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Vale Transporte"
+          },
+          {
+            "tipo": "item",
+            "texto": "Vale Refeição;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Vale Alimentação;"
+          },
+          {
+            "tipo": "item",
+            "texto": "13ª Cesta de Alimentação;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Seguro de Vida em Grupo;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Plano de Previdência Privada;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Auxílio Creche e/ou Babá;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Participação nos Lucros e Resultados (PLR);"
+          },
+          {
+            "tipo": "item",
+            "texto": "Gympass;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Day off para comemorar seu aniversário;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Programa Desenvolve com mais 500 cursos;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Programa de Saúde Integrada: mental, social, financeira e física."
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Onde ficamos?"
+          },
+          {
+            "tipo": "texto",
+            "texto": "Nossa sede fica localizada na zona sul de São Paulo, próximo a estação de trem Morumbi (linha 9 – Esmeralda), na região do bairro Chácara Santo Antônio."
           }
         ]
       }
