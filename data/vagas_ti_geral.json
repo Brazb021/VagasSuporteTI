@@ -1,5 +1,22 @@
 [
   {
+    "id": "13031533",
+    "name": "Analista de Comunidade | Gestão de Rede de Mentores",
+    "workplaceType": "hybrid",
+    "jobUrl": "https://b55.gupy.io/job/eyJqb2JJZCI6MTMwMzE1MzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publishedDate": "2026-12-14T22:37:26.005Z",
+    "topic": "Redes",
+    "data_formatada_br": "14/12/2026 às 19:37",
+    "careerPageName": "Instituto B55",
+    "careerPageUrl": "",
+    "careerPageLogo": "https://attachments.gupy.io/production/companies/97354/career/264439/images/2026-10-23_14-31_companyLogoUrl.webp",
+    "isRemoteWork": false,
+    "city": "São Paulo",
+    "state": "São Paulo",
+    "country": "",
+    "fonte": "Gupy"
+  },
+  {
     "id": "12765265",
     "name": "Pessoa Advogada Plena | Infraestrutura",
     "workplaceType": "hybrid",
@@ -166,40 +183,6 @@
     "isRemoteWork": false,
     "city": "",
     "state": "",
-    "country": "",
-    "fonte": "Gupy"
-  },
-  {
-    "id": "12987694",
-    "name": "PROFESSOR I  A - REDES, INFRAESTRUTURA E SEGURANÇA - VIA CORPVS  - ESTÁCIO AO VIVO",
-    "workplaceType": "remote",
-    "jobUrl": "https://vempraestacio.gupy.io/job/eyJqb2JJZCI6MTI5ODc2OTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publishedDate": "2026-12-07T17:11:15.047Z",
-    "topic": "Infraestrutura Remoto",
-    "data_formatada_br": "07/12/2026 às 14:11",
-    "careerPageName": "Estácio",
-    "careerPageUrl": "",
-    "careerPageLogo": "https://attachments.gupy.io/production/companies/981/career/2015/images/2021-07-23_18-00_logo.png",
-    "isRemoteWork": false,
-    "city": "",
-    "state": "",
-    "country": "",
-    "fonte": "Gupy"
-  },
-  {
-    "id": "12993930",
-    "name": "Analista de Atendimento e Serviço de TI CSC I",
-    "workplaceType": "on-site",
-    "jobUrl": "https://encantech.gupy.io/job/eyJqb2JJZCI6MTI5OTM5MzAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publishedDate": "2026-12-07T11:09:17.195Z",
-    "topic": "TI Geral",
-    "data_formatada_br": "07/12/2026 às 08:09",
-    "careerPageName": "Encantech - Lojas Renner S.A.",
-    "careerPageUrl": "",
-    "careerPageLogo": "https://attachments.gupy.io/production/companies/246/career/18655/images/2026-11-09_23-14_companyLogoUrl.webp",
-    "isRemoteWork": false,
-    "city": "São Paulo",
-    "state": "São Paulo",
     "country": "",
     "fonte": "Gupy"
   }
