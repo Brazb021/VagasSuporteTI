@@ -1,356 +1,4 @@
 {
-  "12955781": {
-    "fonte": "html",
-    "secoes": [
-      {
-        "titulo": "Responsabilidades",
-        "blocos": [
-          {
-            "tipo": "subtitulo",
-            "texto": "O que buscamos?"
-          },
-          {
-            "tipo": "texto",
-            "texto": "Uma pessoa proativa, comprometida e com bom relacionamento interpessoal."
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "Como será o seu dia a dia:"
-          },
-          {
-            "tipo": "item",
-            "texto": "Registrar e gerenciar chamados, deparando-se com demandas de 1º e 2º nível;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Prestar suporte a sistemas operacionais e instalação de softwares, Pacote Office, Redes, Impressoras e Periféricos, bem como manutenção em desktops e notebooks;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Realizar mapeamento diretório, configuração de e-mail POP/ Exchange, Lotus Notes, configurar perfil, instalar VPN, Configuração de IP;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Acompanhar, atender e atualizar os chamados da Base, evitando filas que possam comprometer o SLA do projeto, assim como diminuir ao máximo o número de backlog de chamados;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Criar e atualizar base de conhecimento, procedimentos, script de atendimento e resolução de problemas no portal KCS."
-          }
-        ]
-      },
-      {
-        "titulo": "Requisitos",
-        "blocos": [
-          {
-            "tipo": "item",
-            "texto": "Ensino médio completo"
-          },
-          {
-            "tipo": "item",
-            "texto": "Conhecimento em Troubleshooting de Redes, Microinformática, Software e Hardware, ferramentas de Service Desk, Sistemas Operacionais e Pacote Office."
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "Serão diferenciais"
-          },
-          {
-            "tipo": "item",
-            "texto": "Cursando superior na área de Tecnologia."
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "Modelo de Atuação"
-          },
-          {
-            "tipo": "item",
-            "texto": "Escala 5x2 - das 08:00 às 17:00"
-          },
-          {
-            "tipo": "item",
-            "texto": "Presencial em Jardim São Marcos, Cubatão - SP;"
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "OBS.:"
-          },
-          {
-            "tipo": "texto",
-            "texto": "Hey! Caso você não preencha todos os requisitos da vaga, te convidamos a se candidatar mesmo assim, ok? Faremos uma análise cuidadosa do seu perfil considerando todas as suas qualificações 😉"
-          }
-        ]
-      },
-      {
-        "titulo": "Informações adicionais",
-        "blocos": [
-          {
-            "tipo": "subtitulo",
-            "texto": "O que você vai encontrar aqui:"
-          },
-          {
-            "tipo": "item",
-            "texto": "Um ambiente propício para"
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "aprendizado"
-          },
-          {
-            "tipo": "texto",
-            "texto": "e"
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "crescimento profissional 🎯"
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "Avaliação de desempenho"
-          },
-          {
-            "tipo": "texto",
-            "texto": "e"
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "feedbacks"
-          },
-          {
-            "tipo": "texto",
-            "texto": ", visando o desenvolvimento contínuo das nossas pessoas"
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "📊"
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "Vale alimentação e/ou refeição"
-          },
-          {
-            "tipo": "texto",
-            "texto": "para suas compras de mercado e refeições 🍴"
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "Assistência médica e odontológica"
-          },
-          {
-            "tipo": "texto",
-            "texto": "para que você e sua família estejam com a saúde em dia"
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "💙"
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "Convênio com farmácias"
-          },
-          {
-            "tipo": "texto",
-            "texto": "para descontos em medicamentos"
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "💊"
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "Auxílio creche"
-          },
-          {
-            "tipo": "texto",
-            "texto": "de acordo com política vigente"
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "🍼"
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "Parceria com o SESC"
-          },
-          {
-            "tipo": "texto",
-            "texto": "para programações variadas de cultura e lazer"
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "✈"
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "Parcerias para seus estudos"
-          },
-          {
-            "tipo": "texto",
-            "texto": "de idiomas, tecnologia e plataforma de cursos"
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "📚"
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "Empréstimo consignado"
-          },
-          {
-            "tipo": "texto",
-            "texto": "com taxas atrativas + programa de educação financeira 💰"
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "Universidade Corporativa e trilhas de conhecimento"
-          },
-          {
-            "tipo": "texto",
-            "texto": "com conteúdos diversos de tecnologia, soft skills, tendências de mercado e muito mais 👨‍💻"
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "Programa de Indicações"
-          },
-          {
-            "tipo": "texto",
-            "texto": "com possibilidade de prêmios e bonificações 🎁"
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "Seguro de vida"
-          },
-          {
-            "tipo": "texto",
-            "texto": "coletivo ⛑"
-          }
-        ]
-      }
-    ]
-  },
-  "12613232": {
-    "fonte": "texto",
-    "secoes": [
-      {
-        "titulo": "Responsabilidades",
-        "blocos": [
-          {
-            "tipo": "item",
-            "texto": "Instalação, alinhamento, configuração e suporte de enlaces de rádio"
-          },
-          {
-            "tipo": "item",
-            "texto": "Elaboração de relatórios de instalações e suporte"
-          },
-          {
-            "tipo": "item",
-            "texto": "Realização de visadas, vistorias e relatórios fotográficos"
-          },
-          {
-            "tipo": "item",
-            "texto": "Execução de infraestrutura para instalação de links de rádio"
-          },
-          {
-            "tipo": "item",
-            "texto": "Realização de passagem e conectorização de cabos"
-          },
-          {
-            "tipo": "item",
-            "texto": "Execução de instalações elétricas básicas"
-          },
-          {
-            "tipo": "item",
-            "texto": "Conferência dos equipamentos e materiais necessários para a ativaçãoAnálise de causa raiz de problemas"
-          }
-        ]
-      },
-      {
-        "titulo": "Requisitos",
-        "blocos": [
-          {
-            "tipo": "item",
-            "texto": "Conceitos de elétrica"
-          },
-          {
-            "tipo": "item",
-            "texto": "Conhecimento em segurança do trabalho e NR10/35"
-          },
-          {
-            "tipo": "item",
-            "texto": "Técnicas de atendimento ao cliente."
-          }
-        ]
-      },
-      {
-        "titulo": "Informações adicionais",
-        "blocos": [
-          {
-            "tipo": "item",
-            "texto": "Horário:Segunda a sexta-feira, das 08:00 às 17:00Benefícios e parcerias:VR Flex - R$ 814/mêsExcelente localização!"
-          },
-          {
-            "tipo": "item",
-            "texto": "Estamos ao lado da estação de trem e principais vias de acesso"
-          },
-          {
-            "tipo": "item",
-            "texto": "Vale Transporte ou estacionamento"
-          },
-          {
-            "tipo": "item",
-            "texto": "Premiação por tempo de casa"
-          },
-          {
-            "tipo": "item",
-            "texto": "Campanha de assiduidade"
-          },
-          {
-            "tipo": "item",
-            "texto": "Meio período de folga no aniversário"
-          },
-          {
-            "tipo": "item",
-            "texto": "Empréstimo consignado (após 3 meses de empresa)"
-          },
-          {
-            "tipo": "item",
-            "texto": "Programa de participação nos resultados"
-          },
-          {
-            "tipo": "item",
-            "texto": "Seguro de vida em grupo"
-          },
-          {
-            "tipo": "item",
-            "texto": "Auxílio creche (conforme faixa etária e convenção coletiva)"
-          },
-          {
-            "tipo": "item",
-            "texto": "Parceria com universidades (descontos em cursos EAD de Graduação, Pós-graduação e MBA)."
-          },
-          {
-            "tipo": "item",
-            "texto": "Programas de saúde e bem-estar:Seguro saúde"
-          },
-          {
-            "tipo": "item",
-            "texto": "Acesso ao Psicologia Viva através do Seguro Saúde"
-          },
-          {
-            "tipo": "item",
-            "texto": "Plano odontológico"
-          },
-          {
-            "tipo": "item",
-            "texto": "Convênio farmácia"
-          },
-          {
-            "tipo": "item",
-            "texto": "Academia TotalPass"
-          }
-        ]
-      }
-    ]
-  },
   "12980273": {
     "fonte": "html",
     "secoes": [
@@ -2090,468 +1738,6 @@
           {
             "tipo": "texto",
             "texto": "Local de trabalho: Cerqueira César - São Paulo/SP"
-          }
-        ]
-      }
-    ]
-  },
-  "13010225": {
-    "fonte": "texto",
-    "secoes": [
-      {
-        "titulo": "Responsabilidades",
-        "blocos": [
-          {
-            "tipo": "item",
-            "texto": "🎯No dia a dia você irá"
-          },
-          {
-            "tipo": "item",
-            "texto": "Atuar de forma consultiva e estratégica junto às áreas de negócio e equipes de TI, identificando necessidades, oportunidades de melhoria e soluções de Infraestrutura de TI alinhadas aos objetivos corporativos."
-          },
-          {
-            "tipo": "item",
-            "texto": "Conduzir e acompanhar o ciclo de vida de projetos, produtos e soluções de infraestrutura, desde a concepção e planejamento até a implantação, sustentação, evolução tecnológica e descomissionamento."
-          },
-          {
-            "tipo": "item",
-            "texto": "Atuar em ambiente ágil, colaborando com squads e stakeholders na priorização de demandas, gestão do backlog, definição de roadmap e planejamento de entregas."
-          },
-          {
-            "tipo": "item",
-            "texto": "Avaliar e propor novas tecnologias, tendências e oportunidades de inovação, promovendo a modernização e a evolução contínua do ambiente tecnológico."
-          },
-          {
-            "tipo": "item",
-            "texto": "Facilitar a comunicação e integração entre equipes técnicas, fornecedores, áreas de negócio e liderança, assegurando alinhamento, transparência e eficiência nas entregas."
-          },
-          {
-            "tipo": "item",
-            "texto": "Participar da seleção, avaliação e gestão de fornecedores e parceiros tecnológicos, incluindo acompanhamento contratual, financeiro e orçamentário das soluções de infraestrutura."
-          },
-          {
-            "tipo": "item",
-            "texto": "Monitorar indicadores de desempenho, disponibilidade e qualidade dos serviços de infraestrutura, identificando riscos e oportunidades de melhoria para garantir estabilidade, segurança e eficiência operacional."
-          },
-          {
-            "tipo": "item",
-            "texto": "Apoiar a evolução das práticas ágeis, contribuindo para a melhoria contínua dos processos, previsibilidade das entregas e geração de valor para o negócio."
-          },
-          {
-            "tipo": "item",
-            "texto": "Requisitos e qualificações📝 Para participar do nosso processo:Experiência sólida em Infraestrutura de TI, com atuação em projetos, produtos ou sustentação de ambientes corporativos."
-          },
-          {
-            "tipo": "item",
-            "texto": "Vivência prática como Product Owner e/ou Scrum Master em times técnicos, preferencialmente em infraestrutura, redes ou Data Center."
-          },
-          {
-            "tipo": "item",
-            "texto": "Experiência em gestão e priorização de backlog, definição de roadmap, planejamento de entregas e facilitação de práticas ágeis."
-          },
-          {
-            "tipo": "item",
-            "texto": "Conhecimentos em tecnologias e soluções de infraestrutura, incluindo:Redes corporativas, switching, routing e Wi-Fi Cisco."
-          },
-          {
-            "tipo": "item",
-            "texto": "Segurança de redes, firewalls e conectividade."
-          },
-          {
-            "tipo": "item",
-            "texto": "Virtualização e ambientes VMware."
-          },
-          {
-            "tipo": "item",
-            "texto": "Soluções de backup, alta disponibilidade, continuidade de negócios e Disaster Recovery."
-          },
-          {
-            "tipo": "item",
-            "texto": "Familiaridade com frameworks e metodologias ágeis, como Scrum, Kanban e SAFe."
-          },
-          {
-            "tipo": "item",
-            "texto": "Experiência com ferramentas de gestão e colaboração, como Jira, Azure DevOps, Trello ou similares."
-          },
-          {
-            "tipo": "item",
-            "texto": "Experiência com interpretação métricas ágeis e operacionais, como lead time, cycle time, throughput, velocity, burn-down, SLA e disponibilidade.⭐ Você se destacará se tiver:CertificaçõesProfessional Scrum Master (PSM I ou II) — Scrum.org."
-          },
-          {
-            "tipo": "item",
-            "texto": "Professional Scrum Product Owner (PSPO I ou II) — Scrum.org."
-          },
-          {
-            "tipo": "item",
-            "texto": "Certified Scrum Product Owner (CSPO) — Scrum Alliance."
-          },
-          {
-            "tipo": "item",
-            "texto": "Certified ScrumMaster (CSM) — Scrum Alliance."
-          },
-          {
-            "tipo": "item",
-            "texto": "SAFe Product Owner/Product Manager (POPM) — Scaled Agile."
-          },
-          {
-            "tipo": "item",
-            "texto": "CCNA — Cisco Certified Network Associate."
-          },
-          {
-            "tipo": "item",
-            "texto": "CCNP Enterprise — Cisco Certified Network Professional Enterprise."
-          },
-          {
-            "tipo": "item",
-            "texto": "VCP-VVF Administrator — VMware Certified Professional, VMware vSphere Foundation Administrator."
-          },
-          {
-            "tipo": "item",
-            "texto": "VCP-VCF Administrator — VMware Certified Professional, VMware Cloud Foundation Administrator."
-          },
-          {
-            "tipo": "item",
-            "texto": "Informações adicionais+ Informações📍"
-          }
-        ]
-      },
-      {
-        "titulo": "Local de trabalho",
-        "blocos": [
-          {
-            "tipo": "item",
-            "texto": "Brasil - Com disponibilidade para encontros pontuais e organizados."
-          },
-          {
-            "tipo": "item",
-            "texto": "🕑 Horário: Segunda à Sexta – Horário Móvel (Entrada entre 7h – 9h e saída entre 16h – 18h)🔖 Para colaboradores LibbsAs inscrições serão até 15/12/2026"
-          },
-          {
-            "tipo": "item",
-            "texto": "Os requisitos diferenciais poderão ser priorizados para a seleção dos candidatos para a próxima etapa"
-          },
-          {
-            "tipo": "item",
-            "texto": "Não é permitida a participação em processos seletivos internos diferentes simultaneamente.📌 Benefícios pra você!"
-          },
-          {
-            "tipo": "item",
-            "texto": "Vale Refeição"
-          },
-          {
-            "tipo": "item",
-            "texto": "Vale Alimentação"
-          },
-          {
-            "tipo": "item",
-            "texto": "Medicamentos Libbs - 100%"
-          },
-          {
-            "tipo": "item",
-            "texto": "Convênio Farmácia – Vidalink"
-          },
-          {
-            "tipo": "item",
-            "texto": "PPR - Programa de Participação dos Lucros e Resultados da companhia"
-          },
-          {
-            "tipo": "item",
-            "texto": "Estacionamento, vale-transporte ou fretado."
-          },
-          {
-            "tipo": "item",
-            "texto": "Para atuação nas unidades Galênica ou Fármacos, o fretado está disponível conforme a área de cobertura, a disponibilidade das linhas e os pontos de embarque existentes."
-          },
-          {
-            "tipo": "item",
-            "texto": "Para conhecer as orientações de utilização, consulte a Cartilha do Fretado e acesse o CGF, onde você poderá verificar as linhas, os itinerários, os horários e os pontos de embarque disponíveis."
-          },
-          {
-            "tipo": "item",
-            "texto": "Recomendamos avaliar previamente se as opções são compatíveis com sua rotina de deslocamento e com o turno da vaga, considerando que o fretado opera com rotas e pontos fixos"
-          },
-          {
-            "tipo": "item",
-            "texto": "Programa USE: subsídio para compra do equipamento que será utilizado para o trabalho, podendo utilizá-lo para fins pessoais"
-          },
-          {
-            "tipo": "item",
-            "texto": "Benefícios flexíveis (TotalPass, seguro de vida, previdência privada, assistência médica, odontológica e auxílio alimentação)."
-          }
-        ]
-      }
-    ]
-  },
-  "13007127": {
-    "fonte": "texto",
-    "secoes": [
-      {
-        "titulo": "Responsabilidades",
-        "blocos": [
-          {
-            "tipo": "item",
-            "texto": "🎯No dia a dia você irá"
-          },
-          {
-            "tipo": "item",
-            "texto": "Atuar de forma consultiva e estratégica junto às áreas de negócio e equipes de TI, identificando necessidades, oportunidades de melhoria e soluções de Infraestrutura de TI alinhadas aos objetivos corporativos."
-          },
-          {
-            "tipo": "item",
-            "texto": "Conduzir e acompanhar o ciclo de vida de projetos, produtos e soluções de infraestrutura, desde a concepção e planejamento até a implantação, sustentação, evolução tecnológica e descomissionamento."
-          },
-          {
-            "tipo": "item",
-            "texto": "Atuar em ambiente ágil, colaborando com squads e stakeholders na priorização de demandas, gestão do backlog, definição de roadmap e planejamento de entregas."
-          },
-          {
-            "tipo": "item",
-            "texto": "Avaliar e propor novas tecnologias, tendências e oportunidades de inovação, promovendo a modernização e a evolução contínua do ambiente tecnológico."
-          },
-          {
-            "tipo": "item",
-            "texto": "Facilitar a comunicação e integração entre equipes técnicas, fornecedores, áreas de negócio e liderança, assegurando alinhamento, transparência e eficiência nas entregas."
-          },
-          {
-            "tipo": "item",
-            "texto": "Participar da seleção, avaliação e gestão de fornecedores e parceiros tecnológicos, incluindo acompanhamento contratual, financeiro e orçamentário das soluções de infraestrutura."
-          },
-          {
-            "tipo": "item",
-            "texto": "Monitorar indicadores de desempenho, disponibilidade e qualidade dos serviços de infraestrutura, identificando riscos e oportunidades de melhoria para garantir estabilidade, segurança e eficiência operacional."
-          },
-          {
-            "tipo": "item",
-            "texto": "Apoiar a evolução das práticas ágeis, contribuindo para a melhoria contínua dos processos, previsibilidade das entregas e geração de valor para o negócio."
-          },
-          {
-            "tipo": "item",
-            "texto": "Requisitos e qualificações📝 Para participar do nosso processo:Experiência sólida em Infraestrutura de TI, com atuação em projetos, produtos ou sustentação de ambientes corporativos."
-          },
-          {
-            "tipo": "item",
-            "texto": "Vivência prática como Product Owner e/ou Scrum Master em times técnicos, preferencialmente em infraestrutura, redes ou Data Center."
-          },
-          {
-            "tipo": "item",
-            "texto": "Experiência em gestão e priorização de backlog, definição de roadmap, planejamento de entregas e facilitação de práticas ágeis."
-          },
-          {
-            "tipo": "item",
-            "texto": "Conhecimentos em tecnologias e soluções de infraestrutura, incluindo:Redes corporativas, switching, routing e Wi-Fi Cisco."
-          },
-          {
-            "tipo": "item",
-            "texto": "Segurança de redes, firewalls e conectividade."
-          },
-          {
-            "tipo": "item",
-            "texto": "Virtualização e ambientes VMware."
-          },
-          {
-            "tipo": "item",
-            "texto": "Soluções de backup, alta disponibilidade, continuidade de negócios e Disaster Recovery."
-          },
-          {
-            "tipo": "item",
-            "texto": "Familiaridade com frameworks e metodologias ágeis, como Scrum, Kanban e SAFe."
-          },
-          {
-            "tipo": "item",
-            "texto": "Experiência com ferramentas de gestão e colaboração, como Jira, Azure DevOps, Trello ou similares."
-          },
-          {
-            "tipo": "item",
-            "texto": "Experiência com interpretação métricas ágeis e operacionais, como lead time, cycle time, throughput, velocity, burn-down, SLA e disponibilidade.⭐ Você se destacará se tiver:CertificaçõesProfessional Scrum Master (PSM I ou II) — Scrum.org."
-          },
-          {
-            "tipo": "item",
-            "texto": "Professional Scrum Product Owner (PSPO I ou II) — Scrum.org."
-          },
-          {
-            "tipo": "item",
-            "texto": "Certified Scrum Product Owner (CSPO) — Scrum Alliance."
-          },
-          {
-            "tipo": "item",
-            "texto": "Certified ScrumMaster (CSM) — Scrum Alliance."
-          },
-          {
-            "tipo": "item",
-            "texto": "SAFe Product Owner/Product Manager (POPM) — Scaled Agile."
-          },
-          {
-            "tipo": "item",
-            "texto": "CCNA — Cisco Certified Network Associate."
-          },
-          {
-            "tipo": "item",
-            "texto": "CCNP Enterprise — Cisco Certified Network Professional Enterprise."
-          },
-          {
-            "tipo": "item",
-            "texto": "VCP-VVF Administrator — VMware Certified Professional, VMware vSphere Foundation Administrator."
-          },
-          {
-            "tipo": "item",
-            "texto": "VCP-VCF Administrator — VMware Certified Professional, VMware Cloud Foundation Administrator."
-          },
-          {
-            "tipo": "item",
-            "texto": "Informações adicionais+ Informações📍"
-          }
-        ]
-      },
-      {
-        "titulo": "Local de trabalho",
-        "blocos": [
-          {
-            "tipo": "item",
-            "texto": "Brasil - Com disponibilidade para encontros pontuais e organizados."
-          },
-          {
-            "tipo": "item",
-            "texto": "🕑 Horário: Segunda à Sexta – Horário Móvel (Entrada entre 7h – 9h e saída entre 16h – 18h)🔖 Para colaboradores LibbsAs inscrições serão até 15/12/2026"
-          },
-          {
-            "tipo": "item",
-            "texto": "Os requisitos diferenciais poderão ser priorizados para a seleção dos candidatos para a próxima etapa"
-          },
-          {
-            "tipo": "item",
-            "texto": "Não é permitida a participação em processos seletivos internos diferentes simultaneamente.📌 Benefícios pra você!"
-          },
-          {
-            "tipo": "item",
-            "texto": "Vale Refeição"
-          },
-          {
-            "tipo": "item",
-            "texto": "Vale Alimentação"
-          },
-          {
-            "tipo": "item",
-            "texto": "Medicamentos Libbs - 100%"
-          },
-          {
-            "tipo": "item",
-            "texto": "Convênio Farmácia – Vidalink"
-          },
-          {
-            "tipo": "item",
-            "texto": "PPR - Programa de Participação dos Lucros e Resultados da companhia"
-          },
-          {
-            "tipo": "item",
-            "texto": "Estacionamento, vale-transporte ou fretado."
-          },
-          {
-            "tipo": "item",
-            "texto": "Para atuação nas unidades Galênica ou Fármacos, o fretado está disponível conforme a área de cobertura, a disponibilidade das linhas e os pontos de embarque existentes."
-          },
-          {
-            "tipo": "item",
-            "texto": "Para conhecer as orientações de utilização, consulte a Cartilha do Fretado e acesse o CGF, onde você poderá verificar as linhas, os itinerários, os horários e os pontos de embarque disponíveis."
-          },
-          {
-            "tipo": "item",
-            "texto": "Recomendamos avaliar previamente se as opções são compatíveis com sua rotina de deslocamento e com o turno da vaga, considerando que o fretado opera com rotas e pontos fixos"
-          },
-          {
-            "tipo": "item",
-            "texto": "Programa USE: subsídio para compra do equipamento que será utilizado para o trabalho, podendo utilizá-lo para fins pessoais"
-          },
-          {
-            "tipo": "item",
-            "texto": "Benefícios flexíveis (TotalPass, seguro de vida, previdência privada, assistência médica, odontológica e auxílio alimentação)."
-          }
-        ]
-      }
-    ]
-  },
-  "13012317": {
-    "fonte": "texto",
-    "secoes": [
-      {
-        "titulo": "Responsabilidades",
-        "blocos": [
-          {
-            "tipo": "item",
-            "texto": "Administrar, configurar, atualizar e realizar troubleshooting avançado em soluções Palo Alto Networks (NGFW, Cortex e Prisma Access)."
-          },
-          {
-            "tipo": "item",
-            "texto": "Gerenciar políticas de acesso seguro, controle de navegação, DLP e proteção em nuvem utilizando Netskope."
-          },
-          {
-            "tipo": "item",
-            "texto": "Operar e otimizar camadas de proteção de borda, WAF, mitigação de DDoS e gestão de DNS na plataforma Cloudflare."
-          },
-          {
-            "tipo": "item",
-            "texto": "Apoiar a sustentação avançada, integração e definição de políticas de segurança no cofre de acessos privilegiados Segura (PAM)."
-          },
-          {
-            "tipo": "item",
-            "texto": "Atuar no atendimento de chamados de alta complexidade (N2/N3), mudanças planejadas (GMUD) e resposta a incidentes de segurança de rede e perímetro."
-          },
-          {
-            "tipo": "item",
-            "texto": "Elaborar documentações técnicas, procedimentos operacionais padrão (POPs) e relatórios executivos de performance e postura de segurança."
-          }
-        ]
-      },
-      {
-        "titulo": "Requisitos",
-        "blocos": [
-          {
-            "tipo": "item",
-            "texto": "OBRIGATÓRIOS:Você deve atender aos requisitos de formação abaixo:Experiência sólida atuando como Analista de Segurança da Informação (Pleno ou Sênior), preferencialmente em ambientes de MSSP, SOC ou infraestrutura corporativa de médio/grande porte."
-          },
-          {
-            "tipo": "item",
-            "texto": "Domínio prático na administração e troubleshooting de Firewall Palo Alto e conceitos de redes TCP/IP, roteamento, VPN e segmentação."
-          },
-          {
-            "tipo": "item",
-            "texto": "Vivência comprovada com soluções SASE/SSE (como Prisma Access e/ou Netskope) ou ferramentas equivalentes de segurança em nuvem (CASB, SWG, ZTNA)."
-          },
-          {
-            "tipo": "item",
-            "texto": "Conhecimento prático em segurança de borda e aplicações web (WAF, DDoS, DNS — preferencialmente Cloudflare)."
-          },
-          {
-            "tipo": "item",
-            "texto": "Formação superior completa ou em andamento em Segurança da Informação, Redes de Computadores, Sistemas de Informação ou áreas correlatas."
-          },
-          {
-            "tipo": "item",
-            "texto": "Desejáveis:Experiência prática com Palo Alto Cortex (XDR/XSOAR) e Segura (antigo senhasegura) para gestão de acessos privilegiados (PAM)."
-          },
-          {
-            "tipo": "item",
-            "texto": "Certificações de fabricantes ou de mercado (não obrigatórias para a posição), como: Palo Alto (PCNSA, PCNSE, PCCET), Netskope (NSK), Cloudflare, CompTIA Security+ ou equivalentes."
-          },
-          {
-            "tipo": "item",
-            "texto": "Conhecimento em automação de tarefas com scripts (Python, PowerShell ou APIs REST)."
-          },
-          {
-            "tipo": "item",
-            "texto": "Vivência com metodologias ITIL e atendimento baseado em SLAs."
-          }
-        ]
-      },
-      {
-        "titulo": "Informações adicionais",
-        "blocos": [
-          {
-            "tipo": "item",
-            "texto": "A Kryptus oferece:✔️PLR✔️Plano de Saúde✔️Plano Odontológico✔️Pacote atrativo de benefícios vale refeição, alimentação etc✔️Vale Transporte✔️TotalPass✔️Day off (seu dia do seu jeito)✔️Convênio Sesc✔️Licença Maternidade/ Paternidade Estendida✔️Plataforma de Saúde Mental (Terapia)."
-          },
-          {
-            "tipo": "item",
-            "texto": "Nosso ambienteTime técnico de alto nívelBaixa burocracia e alto impactoLiberdade com responsabilidadeDiversidade, respeito e criatividade valorizadosEspaço para crescer e contribuir com decisões técnicas estratégicasAlém disso…Fazemos happy hour constantesNão usamos roupa social sem necessidadeTemos espaço de descontraçãoOferecemos diversos tipos de comidas e bebidas, todos os dias, à vontadeFazemos feedback periódicoTemos um ambiente colaborativo, com respeito à diversidade, de baixa burocracia e com constante incentivo à criatividade e ao crescimento profissional"
           }
         ]
       }
@@ -5774,6 +4960,2920 @@
           {
             "tipo": "subtitulo",
             "texto": "Local de Trabalho: São Bernardo do Campo-SP."
+          }
+        ]
+      }
+    ]
+  },
+  "13034703": {
+    "fonte": "html",
+    "secoes": [
+      {
+        "titulo": "Responsabilidades",
+        "blocos": [
+          {
+            "tipo": "texto",
+            "texto": "🎯"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "#Desafios que você vai encontrar:"
+          },
+          {
+            "tipo": "item",
+            "texto": "Suporte Técnico Remoto e Presencial: Prestar suporte a hardware (notebooks, periféricos, monitores) e software (Sistemas Operacionais Windows, macOS e Linux, Pacote Office, Google Workspace, Slack), incluindo instalação, configuração e resolução de problemas;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Gestão de Chamados: Gerenciar o ciclo de vida completo dos chamados (abertura, classificação, priorização, escalonamento e encerramento) utilizando nossa ferramenta de ITSM, garantindo o cumprimento dos SLAs;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Gestão de Acessos e Identidades: Administrar contas de usuários, grupos e listas de distribuição no Google Workspace, além de gerenciar acessos a sistemas e configurar políticas de segurança (MFA/MDM);"
+          },
+          {
+            "tipo": "item",
+            "texto": "Infraestrutura e Eventos: Oferecer suporte técnico à infraestrutura de salas de reunião, auditórios e estúdios de gravação para garantir o bom funcionamento de videoconferências, treinamentos, lives e podcasts;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Gestão de Ativos e Estoque: Controlar o inventário de equipamentos e licenças, preparar kits de boas-vindas para novos colaboradores, gerenciar o estoque de periféricos e acionar garantias com fornecedores;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Documentação e Melhoria Contínua: Criar e manter a base de conhecimento com manuais e procedimentos técnicos. Propor automações e melhorias nos fluxos e ferramentas de TI para aumentar a eficiência e reduzir o volume de chamados."
+          }
+        ]
+      },
+      {
+        "titulo": "Requisitos",
+        "blocos": [
+          {
+            "tipo": "texto",
+            "texto": "✔️ #"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Conhecimentos importantes para a posição:"
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimentos em sistemas operacionais Windows, macOS e Linux;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Proficiência no suporte a ferramentas de produtividade como Google Workspace;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Experiência com ferramentas de ITSM para gestão de chamados e conhecimento da metodologia ITIL;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimento em gestão de hardware (diagnóstico e troca de peças) e software;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Familiaridade com administração de usuários no Google Workspace, configuração de MFA e MDM;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Noções de redes de computadores e suporte a ferramentas de comunicação (VoIP, Slack, WhatsApp Business, Smartphones e operadoras de telefonia);"
+          },
+          {
+            "tipo": "item",
+            "texto": "Excelente comunicação verbal e escrita, com foco total na experiência do usuário."
+          },
+          {
+            "tipo": "texto",
+            "texto": "⭐"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "#Diferencial para a posição:"
+          },
+          {
+            "tipo": "item",
+            "texto": "Vivência no suporte ao Provedor de Credenciais do Google para Windows (GCPW);"
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimento em gestão de inventário automatizado (ex: LogMeIn / Anydesk);"
+          },
+          {
+            "tipo": "item",
+            "texto": "Certificações técnicas (ITIL Foundation, Google Workspace Administrator, etc.)."
+          },
+          {
+            "tipo": "item",
+            "texto": "Experiência em Service Desk ou Suporte Técnico."
+          }
+        ]
+      },
+      {
+        "titulo": "Informações adicionais",
+        "blocos": [
+          {
+            "tipo": "texto",
+            "texto": "💜"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "#PraVocê Nossos Beneficios:"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "PraVocê no dia a dia"
+          },
+          {
+            "tipo": "texto",
+            "texto": "🌞:"
+          },
+          {
+            "tipo": "item",
+            "texto": "Vale Refeição e Alimentação;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Wellhub/TotalPass;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Auxílio home-office;"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "PraVocê & Família"
+          },
+          {
+            "tipo": "texto",
+            "texto": "👩‍👩‍👧‍👦"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": ":"
+          },
+          {
+            "tipo": "item",
+            "texto": "Plano de Saúde e Plano Odontológico (odonto é opcional);"
+          },
+          {
+            "tipo": "item",
+            "texto": "Auxílio creche (até os 6 anos completos da criança):"
+          },
+          {
+            "tipo": "item",
+            "texto": "Licença-Maternidade, Paternidade e Adotante Estendidas (#todasasfamíliasimportam);"
+          },
+          {
+            "tipo": "item",
+            "texto": "Seguro de Vida;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Day Off de Aniversário (Um dia de folga para tirar no dia ou durante o mês do seu aniversário.);"
+          },
+          {
+            "tipo": "item",
+            "texto": "Dia da Família (Um dia de folga para mamães e papais tirarem entre os meses de maio e agosto e aproveitar como quiserem.);"
+          },
+          {
+            "tipo": "item",
+            "texto": "Pausa Mental (Uma semana corrida de folga em dezembro para que descansem e recarreguem as baterias."
+          },
+          {
+            "tipo": "texto",
+            "texto": "*Benefícios de acordo com a política vigente*"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "PraVocê AINDA MAIS"
+          },
+          {
+            "tipo": "texto",
+            "texto": "🔝"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": ":"
+          },
+          {
+            "tipo": "texto",
+            "texto": "● Senso de propósito ao fazer parte de um time que está construindo algo que será perene e trará frutos para a sociedade, seja a Cortex em si enquanto \"startup\" em rápido crescimento que gerará cada vez mais empregos, seja o produto Plataforma Cortex, que será usado por cada vez mais usuários no Brasil e exterior."
+          },
+          {
+            "tipo": "texto",
+            "texto": "● Ambiente de trabalho descontraído, jovem, empreendedor e meritocrático, sem espaço para política.. ;-)"
+          },
+          {
+            "tipo": "texto",
+            "texto": "● Oportunidade de desenvolvimento de carreira e crescimento numa empresa que não para de crescer."
+          },
+          {
+            "tipo": "texto",
+            "texto": "Valorizamos, cultivamos e respeitamos as diferenças, por isso proporcionamos um ambiente aberto e inclusivo."
+          },
+          {
+            "tipo": "texto",
+            "texto": "Todas as nossas posições são elegíveis para pessoas com deficiência."
+          }
+        ]
+      }
+    ]
+  },
+  "13044046": {
+    "fonte": "html",
+    "secoes": [
+      {
+        "titulo": "Responsabilidades",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Atender clientes por chat e telefone em demandas técnicas: queda de conexão, wifi lento, configuração e problemas de roteador e modem"
+          },
+          {
+            "tipo": "item",
+            "texto": "Conduzir o diagnóstico remoto de conectividade, orientando o cliente de forma clara e acessível"
+          },
+          {
+            "tipo": "item",
+            "texto": "Resolver no primeiro contato os casos ao alcance do N1"
+          },
+          {
+            "tipo": "item",
+            "texto": "Escalar para o N2 os casos não resolvidos, com o diagnóstico e os testes já registrados"
+          },
+          {
+            "tipo": "item",
+            "texto": "Registrar cada atendimento no CRM: relato, ações tomadas e encaminhamento"
+          },
+          {
+            "tipo": "item",
+            "texto": "Colaborar com outras áreas quando necessário para resolver o caso do cliente"
+          },
+          {
+            "tipo": "item",
+            "texto": "Identificar problemas recorrentes e sugerir melhorias no processo de atendimento"
+          },
+          {
+            "tipo": "item",
+            "texto": "Participar de treinamentos e seguir os procedimentos e padrões de atendimento"
+          }
+        ]
+      },
+      {
+        "titulo": "Requisitos",
+        "blocos": [
+          {
+            "tipo": "subtitulo",
+            "texto": "Esperamos que você tenha"
+          },
+          {
+            "tipo": "item",
+            "texto": "Ensino superior completo ou em andamento"
+          },
+          {
+            "tipo": "texto",
+            "texto": "(TI, Redes, Sistemas de Informação ou correlatas)"
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimento em redes, roteadores e modems."
+          },
+          {
+            "tipo": "item",
+            "texto": "Experiência com atendimento técnico ou de suporte técnico."
+          },
+          {
+            "tipo": "item",
+            "texto": "Excelente comunicação verbal e escrita"
+          },
+          {
+            "tipo": "item",
+            "texto": "Habilidade em resolução de problemas e atenção aos detalhes"
+          },
+          {
+            "tipo": "item",
+            "texto": "Familiaridade com ferramentas de CRM e sistemas de gestão de atendimento"
+          },
+          {
+            "tipo": "item",
+            "texto": "Disponibilidade para atuar presencialmente em Belenzinho na escala 5x2- Zona Leste;"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "E será um diferencial se você tiver"
+          },
+          {
+            "tipo": "item",
+            "texto": "Experiência anterior em empresas de telecomunicações ou provedores de serviços de internet (ISP)"
+          },
+          {
+            "tipo": "item",
+            "texto": "Vivência com atendimento técnico especializado"
+          },
+          {
+            "tipo": "item",
+            "texto": "Experiência com troubleshooting de conectividade"
+          },
+          {
+            "tipo": "texto",
+            "texto": "Curso técnico em Redes ou Informática, Cisco Networking Academy ou CCNA (mesmo em andamento)"
+          }
+        ]
+      },
+      {
+        "titulo": "Informações adicionais",
+        "blocos": [
+          {
+            "tipo": "texto",
+            "texto": "🗓️Regime de contratação CLT"
+          },
+          {
+            "tipo": "texto",
+            "texto": "🎉VT"
+          },
+          {
+            "tipo": "texto",
+            "texto": "💚VR"
+          },
+          {
+            "tipo": "texto",
+            "texto": "💚Plano de saúde"
+          },
+          {
+            "tipo": "texto",
+            "texto": "📌Atuação presencial em Belenzinho - ZL - 14h às 22h12, em escala 5x2 com folgas rotativas ( no mínimo uma das folgas será sempre garantida no final de semana, no sábado ou domingo. As escalas são sempre previamente informada ao colaborador um mês antes)"
+          }
+        ]
+      }
+    ]
+  },
+  "13043638": {
+    "fonte": "html",
+    "secoes": [
+      {
+        "titulo": "Responsabilidades",
+        "blocos": [
+          {
+            "tipo": "texto",
+            "texto": "1. Suporte Presencial:"
+          },
+          {
+            "tipo": "texto",
+            "texto": "- Fornecer suporte matinal para executivos."
+          },
+          {
+            "tipo": "texto",
+            "texto": "- Garantir o funcionamento de todas as salas de reunião, impressoras e espaços operacionais."
+          },
+          {
+            "tipo": "texto",
+            "texto": "2. Serviços de Suporte Técnico:"
+          },
+          {
+            "tipo": "texto",
+            "texto": "- Oferecer suporte presencial para funcionários."
+          },
+          {
+            "tipo": "texto",
+            "texto": "- Solucionar problemas de hardware de TI e responder a dúvidas sobre software."
+          },
+          {
+            "tipo": "texto",
+            "texto": "- Atendimento Vip"
+          },
+          {
+            "tipo": "texto",
+            "texto": "3. Suporte a Aplicativos:"
+          },
+          {
+            "tipo": "texto",
+            "texto": "- Auxiliar na solução de problemas relacionados a aplicativos Microsoft."
+          },
+          {
+            "tipo": "texto",
+            "texto": "4. Sistema de Helpdesk e Abertura de Chamados"
+          }
+        ]
+      },
+      {
+        "titulo": "Requisitos",
+        "blocos": [
+          {
+            "tipo": "texto",
+            "texto": "Ensino Médio técnico completo ou graduação em andamento"
+          },
+          {
+            "tipo": "texto",
+            "texto": "Disponibilidade para atuar temporário"
+          }
+        ]
+      },
+      {
+        "titulo": "Informações adicionais",
+        "blocos": [
+          {
+            "tipo": "texto",
+            "texto": "🍛 Vale-alimentação ou vale-refeição;"
+          },
+          {
+            "tipo": "texto",
+            "texto": "👨🏼‍🎓 Desconto em cursos, universidades e instituições de idiomas;"
+          },
+          {
+            "tipo": "texto",
+            "texto": "📚 Academia Stefanini — plataforma com cursos on-line, gratuitos, atualizados e com certificado;"
+          },
+          {
+            "tipo": "texto",
+            "texto": "🗣 Mentoring;"
+          },
+          {
+            "tipo": "texto",
+            "texto": "💉 Clube de vantagens para consultas e exames;"
+          },
+          {
+            "tipo": "texto",
+            "texto": "🏥 Assistência médica;"
+          },
+          {
+            "tipo": "texto",
+            "texto": "🦷 Assistência odontológica;"
+          },
+          {
+            "tipo": "texto",
+            "texto": "💰 Clube de vantagens e descontos nos melhores estabelecimentos;"
+          },
+          {
+            "tipo": "texto",
+            "texto": "🛫 Clube de viagens;"
+          },
+          {
+            "tipo": "texto",
+            "texto": "🐶 Convênio para pets."
+          }
+        ]
+      }
+    ]
+  },
+  "13043187": {
+    "fonte": "texto",
+    "secoes": [
+      {
+        "titulo": "Responsabilidades",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Suporte, Instalação e configuração de novos equipamentos de TI e reconfiguração de outros previamente instalados"
+          },
+          {
+            "tipo": "item",
+            "texto": "Análise e diagnóstico de incidentes para solução de problemas, eventualmente com atuação conjunta com fornecedores e outros profissionais"
+          },
+          {
+            "tipo": "item",
+            "texto": "Suporte à instalação e configuração de sistemas operacionais (MS-Windows 7/8/10/11 ou suas evoluções tecnológicas)"
+          },
+          {
+            "tipo": "item",
+            "texto": "Suporte à instalação e configuração de ferramentas de usuário nativas nos equipamentos (MS-Office Professional, MSOutlook, Navegadores) ou em Nuvem (Office365, Teams, One Drive)"
+          },
+          {
+            "tipo": "item",
+            "texto": "Instalação de softwares padrão de mercado homologados e disponibilizados pelo cliente (agentes de antivírus, leitores PDF, plug-in etc)"
+          },
+          {
+            "tipo": "item",
+            "texto": "Instalação de aplicações ou sistemas de informação específicos desde que com procedimentos, manuais ou tutoriais fornecidos pela PRODESP e caso necessário com auxílio do fornecedor ou desenvolvedor"
+          },
+          {
+            "tipo": "item",
+            "texto": "Verificação e identificação de problemas em sistemas de cabeamento, configuração ereparos básicos e esporádicos na infraestrutura de rede como por exemplo: crimpagem de cabos de rede e instalação física de \"switches\" de acesso em rack (sem configuração ou programação)"
+          },
+          {
+            "tipo": "item",
+            "texto": "Registro, acompanhamento, andamento e resolução dos atendimentos em sistema de gestão de chamados, desde que adotado pela CONTRATANTE"
+          },
+          {
+            "tipo": "item",
+            "texto": "Escrever procedimentos para aplicação na solução de incidentes e problemas conhecidos"
+          },
+          {
+            "tipo": "item",
+            "texto": "Manter atualizada a base de conhecimento."
+          }
+        ]
+      },
+      {
+        "titulo": "Requisitos",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Formação: Nível Médio com formação Técnica em TI (completo) ou Nível Superior em TI (completo ou cursando)"
+          },
+          {
+            "tipo": "item",
+            "texto": "Experiência prévia na área de suporte técnico"
+          },
+          {
+            "tipo": "item",
+            "texto": "Desejável Certificação: ITIL V4 ou superior"
+          },
+          {
+            "tipo": "item",
+            "texto": "Desejável Certificação: Microsoft Certified Solution Associate (MCSA) ou superior em Windows 10"
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimentos: Básico em Sistemas Operacionais Linux"
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimentos: Avançado em manutenção e configuração de ambientes Microsoft Windows 7 ou superior"
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimentos: Tecnologia de autenticação Active Directory:Conhecimentos: Office 365 e pacote office 2016 ou superior"
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimentos: Modem Desktop: MD-100 (Microsoft 365)"
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimentos: Redes de computadores, com e sem fio, protocolo TCP/IP, criptografia e segurança de rede wireless"
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimentos: Avançado em manutenção de hardware"
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimentos: Inglês básico para leitura"
+          },
+          {
+            "tipo": "item",
+            "texto": "Habilidades: Comunicação oral e escrita com clareza e objetividade."
+          },
+          {
+            "tipo": "item",
+            "texto": "Informações adicionais🍛 Vale-alimentação ou vale-refeição"
+          },
+          {
+            "tipo": "item",
+            "texto": "👨🏼‍🎓 Desconto em cursos, universidades e instituições de idiomas"
+          },
+          {
+            "tipo": "item",
+            "texto": "📚 Academia Stefanini — plataforma com cursos on-line, gratuitos, atualizados e com certificado"
+          },
+          {
+            "tipo": "item",
+            "texto": "🗣 Mentoring"
+          },
+          {
+            "tipo": "item",
+            "texto": "💉 Clube de vantagens para consultas e exames"
+          },
+          {
+            "tipo": "item",
+            "texto": "🏥 Assistência médica"
+          },
+          {
+            "tipo": "item",
+            "texto": "🦷 Assistência odontológica"
+          },
+          {
+            "tipo": "item",
+            "texto": "💰 Clube de vantagens e descontos nos melhores estabelecimentos"
+          },
+          {
+            "tipo": "item",
+            "texto": "🛫 Clube de viagens"
+          },
+          {
+            "tipo": "item",
+            "texto": "🐶 Convênio para pets."
+          }
+        ]
+      }
+    ]
+  },
+  "13036549": {
+    "fonte": "texto",
+    "secoes": [
+      {
+        "titulo": "Responsabilidades",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Responsabilidades e atribuições"
+          },
+          {
+            "tipo": "item",
+            "texto": "Monitoramento e disponibilidade"
+          },
+          {
+            "tipo": "item",
+            "texto": "Monitorar em tempo real os sistemas críticos da operação: controle de tráfego, sinalização, telecomunicações, rádio, CFTV, SCADA e as redes de dados."
+          },
+          {
+            "tipo": "item",
+            "texto": "Acompanhar alarmes, painéis e ferramentas de monitoramento, como Zabbix e PRTG, identificando desvios antes que afetem a circulação."
+          },
+          {
+            "tipo": "item",
+            "texto": "Fazer as verificações de rotina (health checks) no início e ao longo de cada turno."
+          },
+          {
+            "tipo": "item",
+            "texto": "Atendimento e gestão de incidentes"
+          },
+          {
+            "tipo": "item",
+            "texto": "Atender chamados de nível 1 e 2 vindos de controladores, maquinistas, equipes de manutenção e áreas administrativas."
+          },
+          {
+            "tipo": "item",
+            "texto": "Registrar, classificar e priorizar incidentes conforme o impacto na operação e os acordos de nível de serviço (SLA)."
+          },
+          {
+            "tipo": "item",
+            "texto": "Fazer o diagnóstico inicial e aplicar as soluções de contorno previstas em procedimento."
+          },
+          {
+            "tipo": "item",
+            "texto": "Escalar para o nível 3, fornecedores ou plantonistas quando necessário, seguindo a matriz de escalonamento."
+          },
+          {
+            "tipo": "item",
+            "texto": "Acompanhar os incidentes até o encerramento e informar o CCO e CCM sobre o status."
+          },
+          {
+            "tipo": "item",
+            "texto": "Suporte técnico"
+          },
+          {
+            "tipo": "item",
+            "texto": "Dar suporte a estações de trabalho, consoles do CCO e CCM, servidores, impressoras, telefonia e dispositivos móveis da operação."
+          },
+          {
+            "tipo": "item",
+            "texto": "Administrar contas de usuários, perfis de acesso e senhas conforme a política de segurança."
+          },
+          {
+            "tipo": "item",
+            "texto": "Fazer testes básicos de conectividade de rede, como LAN/WAN, VPN e links de comunicação com a via."
+          },
+          {
+            "tipo": "item",
+            "texto": "Apoiar mudanças programadas, janelas de manutenção e a implantação de novas versões de sistemas."
+          },
+          {
+            "tipo": "item",
+            "texto": "Continuidade operacional"
+          },
+          {
+            "tipo": "item",
+            "texto": "Executar os procedimentos de contingência e de recuperação em caso de falha de sistemas críticos."
+          },
+          {
+            "tipo": "item",
+            "texto": "Verificar rotinas de backup e a integridade dos ambientes."
+          },
+          {
+            "tipo": "item",
+            "texto": "Participar de simulados de contingência e de testes de redundância."
+          },
+          {
+            "tipo": "item",
+            "texto": "Documentação e comunicação"
+          },
+          {
+            "tipo": "item",
+            "texto": "Registrar ocorrências, ações tomadas e pendências no livro de turno ou na ferramenta de ITSM, como GLPI, ServiceNow ou Jira Service Management."
+          },
+          {
+            "tipo": "item",
+            "texto": "Fazer a passagem de turno de forma estruturada, garantindo a continuidade dos atendimentos."
+          },
+          {
+            "tipo": "item",
+            "texto": "Atualizar a base de conhecimento, os procedimentos operacionais e os inventários de ativos."
+          },
+          {
+            "tipo": "item",
+            "texto": "Emitir relatórios de disponibilidade e de incidentes do turno."
+          },
+          {
+            "tipo": "item",
+            "texto": "Segurança"
+          },
+          {
+            "tipo": "item",
+            "texto": "Cumprir as normas de segurança da informação, de segurança operacional ferroviária e de saúde e segurança do trabalho."
+          },
+          {
+            "tipo": "item",
+            "texto": "Reportar vulnerabilidades, acessos indevidos e comportamentos suspeitos."
+          },
+          {
+            "tipo": "item",
+            "texto": "Seguir as regras de acesso a áreas restritas, como CCO e CCM, salas técnicas e faixa de domínio."
+          }
+        ]
+      },
+      {
+        "titulo": "Requisitos",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Requisitos obrigatórios"
+          },
+          {
+            "tipo": "item",
+            "texto": "Formação"
+          },
+          {
+            "tipo": "item",
+            "texto": "Ensino superior completo ou em andamento em Ciência da Computação, Sistemas de Informação, Engenharia (Computação, Telecomunicações, Elétrica ou Controle e Automação), Redes de Computadores ou área afim."
+          },
+          {
+            "tipo": "item",
+            "texto": "Também é aceito curso técnico completo em Informática, Redes ou Telecomunicações, com experiência compatível."
+          },
+          {
+            "tipo": "item",
+            "texto": "Experiência"
+          },
+          {
+            "tipo": "item",
+            "texto": "De 6 meses a 2 anos em suporte técnico, service desk ou monitoramento de infraestrutura de TI."
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimentos técnicos"
+          },
+          {
+            "tipo": "item",
+            "texto": "Sistemas operacionais Windows (desktop e servidor) e noções de Linux."
+          },
+          {
+            "tipo": "item",
+            "texto": "Fundamentos de redes: TCP/IP, DNS, DHCP, VLAN, roteamento básico e ferramentas de diagnóstico como ping, traceroute e nslookup."
+          },
+          {
+            "tipo": "item",
+            "texto": "Hardware de microinformática e periféricos."
+          },
+          {
+            "tipo": "item",
+            "texto": "Ferramentas de abertura e gestão de chamados."
+          },
+          {
+            "tipo": "item",
+            "texto": "Noções de Active Directory e gestão de usuários."
+          },
+          {
+            "tipo": "item",
+            "texto": "Pacote Office / Microsoft 365."
+          },
+          {
+            "tipo": "item",
+            "texto": "Disponibilidade"
+          },
+          {
+            "tipo": "item",
+            "texto": "Trabalhar em escala de revezamento, incluindo noites, fins de semana e feriados."
+          },
+          {
+            "tipo": "item",
+            "texto": "Fazer deslocamentos eventuais a instalações operacionais."
+          },
+          {
+            "tipo": "item",
+            "texto": "Qualificações desejáveis"
+          },
+          {
+            "tipo": "item",
+            "texto": "Experiência anterior em ambientes 24x7 ou de missão crítica, como ferrovias, metrôs, energia, telecom, mineração ou centros de operação."
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimento de sistemas de tecnologia operacional (OT): SCADA, CLPs, supervisórios, sinalização ferroviária, CBTC ou licenciamento de trens."
+          },
+          {
+            "tipo": "item",
+            "texto": "Noções de rádio digital (TETRA ou DMR), telefonia IP e CFTV."
+          },
+          {
+            "tipo": "item",
+            "texto": "Certificação ITIL 4 Foundation."
+          },
+          {
+            "tipo": "item",
+            "texto": "Certificações de redes ou sistemas, como CCNA, CompTIA A+, Network+ ou LPI."
+          },
+          {
+            "tipo": "item",
+            "texto": "Noções de virtualização (VMware ou Hyper-V) e de scripts (PowerShell, Bash ou Python)."
+          },
+          {
+            "tipo": "item",
+            "texto": "Inglês técnico para leitura de manuais."
+          },
+          {
+            "tipo": "item",
+            "texto": "Competências comportamentais"
+          },
+          {
+            "tipo": "item",
+            "texto": "Calma e tomada de decisão sob pressão."
+          },
+          {
+            "tipo": "item",
+            "texto": "Senso de urgência e foco na continuidade da operação."
+          },
+          {
+            "tipo": "item",
+            "texto": "Comunicação clara e objetiva, sobretudo com o CCO e nas passagens de turno."
+          },
+          {
+            "tipo": "item",
+            "texto": "Disciplina para seguir procedimentos e normas de segurança."
+          },
+          {
+            "tipo": "item",
+            "texto": "Organização e cuidado no registro das informações."
+          },
+          {
+            "tipo": "item",
+            "texto": "Trabalho em equipe e colaboração entre turnos."
+          },
+          {
+            "tipo": "item",
+            "texto": "Raciocínio lógico e capacidade analítica para diagnosticar problemas."
+          },
+          {
+            "tipo": "item",
+            "texto": "Proatividade e vontade de aprender sobre os sistemas ferroviários."
+          },
+          {
+            "tipo": "item",
+            "texto": "Condições e observações"
+          },
+          {
+            "tipo": "item",
+            "texto": "Treinamento inicial nos sistemas operacionais, nos procedimentos do CCO e nas normas de segurança ferroviária antes de assumir o turno sozinho."
+          },
+          {
+            "tipo": "item",
+            "texto": "Adicional noturno e demais benefícios conforme a legislação, o acordo coletivo e a política interna."
+          },
+          {
+            "tipo": "item",
+            "texto": "Admissão condicionada a exames médicos ocupacionais e às exigências de segurança da função."
+          }
+        ]
+      },
+      {
+        "titulo": "Informações adicionais",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Atuação no Cliente: PresencialHorário de Atuação: Escala de TurnoLocalidade: Belo Horizonte - MG"
+          }
+        ]
+      }
+    ]
+  },
+  "13036571": {
+    "fonte": "html",
+    "secoes": [
+      {
+        "titulo": "Responsabilidades e atribuições",
+        "blocos": [
+          {
+            "tipo": "subtitulo",
+            "texto": "Monitoramento e disponibilidade"
+          },
+          {
+            "tipo": "item",
+            "texto": "Monitorar em tempo real os sistemas críticos da operação: controle de tráfego, sinalização, telecomunicações, rádio, CFTV, SCADA e as redes de dados."
+          },
+          {
+            "tipo": "item",
+            "texto": "Acompanhar alarmes, painéis e ferramentas de monitoramento, como Zabbix e PRTG, identificando desvios antes que afetem a circulação."
+          },
+          {
+            "tipo": "item",
+            "texto": "Fazer as verificações de rotina (health checks) no início e ao longo de cada turno."
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Atendimento e gestão de incidentes"
+          },
+          {
+            "tipo": "item",
+            "texto": "Atender chamados de nível 1 e 2 vindos de controladores, maquinistas, equipes de manutenção e áreas administrativas."
+          },
+          {
+            "tipo": "item",
+            "texto": "Registrar, classificar e priorizar incidentes conforme o impacto na operação e os acordos de nível de serviço (SLA)."
+          },
+          {
+            "tipo": "item",
+            "texto": "Fazer o diagnóstico inicial e aplicar as soluções de contorno previstas em procedimento."
+          },
+          {
+            "tipo": "item",
+            "texto": "Escalar para o nível 3, fornecedores ou plantonistas quando necessário, seguindo a matriz de escalonamento."
+          },
+          {
+            "tipo": "item",
+            "texto": "Acompanhar os incidentes até o encerramento e informar o CCO e CCM sobre o status."
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Suporte técnico"
+          },
+          {
+            "tipo": "item",
+            "texto": "Dar suporte a estações de trabalho, consoles do CCO e CCM, servidores, impressoras, telefonia e dispositivos móveis da operação."
+          },
+          {
+            "tipo": "item",
+            "texto": "Administrar contas de usuários, perfis de acesso e senhas conforme a política de segurança."
+          },
+          {
+            "tipo": "item",
+            "texto": "Fazer testes básicos de conectividade de rede, como LAN/WAN, VPN e links de comunicação com a via."
+          },
+          {
+            "tipo": "item",
+            "texto": "Apoiar mudanças programadas, janelas de manutenção e a implantação de novas versões de sistemas."
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Continuidade operacional"
+          },
+          {
+            "tipo": "item",
+            "texto": "Executar os procedimentos de contingência e de recuperação em caso de falha de sistemas críticos."
+          },
+          {
+            "tipo": "item",
+            "texto": "Verificar rotinas de backup e a integridade dos ambientes."
+          },
+          {
+            "tipo": "item",
+            "texto": "Participar de simulados de contingência e de testes de redundância."
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Documentação e comunicação"
+          },
+          {
+            "tipo": "item",
+            "texto": "Registrar ocorrências, ações tomadas e pendências no livro de turno ou na ferramenta de ITSM, como GLPI, ServiceNow ou Jira Service Management."
+          },
+          {
+            "tipo": "item",
+            "texto": "Fazer a passagem de turno de forma estruturada, garantindo a continuidade dos atendimentos."
+          },
+          {
+            "tipo": "item",
+            "texto": "Atualizar a base de conhecimento, os procedimentos operacionais e os inventários de ativos."
+          },
+          {
+            "tipo": "item",
+            "texto": "Emitir relatórios de disponibilidade e de incidentes do turno."
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Segurança"
+          },
+          {
+            "tipo": "item",
+            "texto": "Cumprir as normas de segurança da informação, de segurança operacional ferroviária e de saúde e segurança do trabalho."
+          },
+          {
+            "tipo": "item",
+            "texto": "Reportar vulnerabilidades, acessos indevidos e comportamentos suspeitos."
+          },
+          {
+            "tipo": "item",
+            "texto": "Seguir as regras de acesso a áreas restritas, como CCO e CCM, salas técnicas e faixa de domínio."
+          }
+        ]
+      },
+      {
+        "titulo": "Requisitos obrigatórios",
+        "blocos": [
+          {
+            "tipo": "subtitulo",
+            "texto": "Formação"
+          },
+          {
+            "tipo": "item",
+            "texto": "Ensino superior completo ou em andamento em Ciência da Computação, Sistemas de Informação, Engenharia (Computação, Telecomunicações, Elétrica ou Controle e Automação), Redes de Computadores ou área afim."
+          },
+          {
+            "tipo": "item",
+            "texto": "Também é aceito curso técnico completo em Informática, Redes ou Telecomunicações, com experiência compatível."
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Experiência"
+          },
+          {
+            "tipo": "item",
+            "texto": "De 6 meses a 2 anos em suporte técnico, service desk ou monitoramento de infraestrutura de TI."
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Conhecimentos técnicos"
+          },
+          {
+            "tipo": "item",
+            "texto": "Sistemas operacionais Windows (desktop e servidor) e noções de Linux."
+          },
+          {
+            "tipo": "item",
+            "texto": "Fundamentos de redes: TCP/IP, DNS, DHCP, VLAN, roteamento básico e ferramentas de diagnóstico como ping, traceroute e nslookup."
+          },
+          {
+            "tipo": "item",
+            "texto": "Hardware de microinformática e periféricos."
+          },
+          {
+            "tipo": "item",
+            "texto": "Ferramentas de abertura e gestão de chamados."
+          },
+          {
+            "tipo": "item",
+            "texto": "Noções de Active Directory e gestão de usuários."
+          },
+          {
+            "tipo": "item",
+            "texto": "Pacote Office / Microsoft 365."
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Disponibilidade"
+          },
+          {
+            "tipo": "item",
+            "texto": "Trabalhar em escala de revezamento, incluindo noites, fins de semana e feriados."
+          },
+          {
+            "tipo": "item",
+            "texto": "Fazer deslocamentos eventuais a instalações operacionais."
+          }
+        ]
+      },
+      {
+        "titulo": "Qualificações desejáveis",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Experiência anterior em ambientes 24x7 ou de missão crítica, como ferrovias, metrôs, energia, telecom, mineração ou centros de operação."
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimento de sistemas de tecnologia operacional (OT): SCADA, CLPs, supervisórios, sinalização ferroviária, CBTC ou licenciamento de trens."
+          },
+          {
+            "tipo": "item",
+            "texto": "Noções de rádio digital (TETRA ou DMR), telefonia IP e CFTV."
+          },
+          {
+            "tipo": "item",
+            "texto": "Certificação ITIL 4 Foundation."
+          },
+          {
+            "tipo": "item",
+            "texto": "Certificações de redes ou sistemas, como CCNA, CompTIA A+, Network+ ou LPI."
+          },
+          {
+            "tipo": "item",
+            "texto": "Noções de virtualização (VMware ou Hyper-V) e de scripts (PowerShell, Bash ou Python)."
+          },
+          {
+            "tipo": "item",
+            "texto": "Inglês técnico para leitura de manuais."
+          }
+        ]
+      },
+      {
+        "titulo": "Competências comportamentais",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Calma e tomada de decisão sob pressão."
+          },
+          {
+            "tipo": "item",
+            "texto": "Senso de urgência e foco na continuidade da operação."
+          },
+          {
+            "tipo": "item",
+            "texto": "Comunicação clara e objetiva, sobretudo com o CCO e nas passagens de turno."
+          },
+          {
+            "tipo": "item",
+            "texto": "Disciplina para seguir procedimentos e normas de segurança."
+          },
+          {
+            "tipo": "item",
+            "texto": "Organização e cuidado no registro das informações."
+          },
+          {
+            "tipo": "item",
+            "texto": "Trabalho em equipe e colaboração entre turnos."
+          },
+          {
+            "tipo": "item",
+            "texto": "Raciocínio lógico e capacidade analítica para diagnosticar problemas."
+          },
+          {
+            "tipo": "item",
+            "texto": "Proatividade e vontade de aprender sobre os sistemas ferroviários."
+          }
+        ]
+      },
+      {
+        "titulo": "Condições e observações",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Treinamento inicial nos sistemas operacionais, nos procedimentos do CCO e nas normas de segurança ferroviária antes de assumir o turno sozinho."
+          },
+          {
+            "tipo": "item",
+            "texto": "Adicional noturno e demais benefícios conforme a legislação, o acordo coletivo e a política interna."
+          },
+          {
+            "tipo": "item",
+            "texto": "Admissão condicionada a exames médicos ocupacionais e às exigências de segurança da função."
+          }
+        ]
+      },
+      {
+        "titulo": "Informações adicionais",
+        "blocos": [
+          {
+            "tipo": "texto",
+            "texto": "Atuação no Cliente:"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Presencial"
+          },
+          {
+            "tipo": "texto",
+            "texto": "Horário de Atuação:"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Escala de Turno"
+          },
+          {
+            "tipo": "texto",
+            "texto": "Localidade:"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Belo Horizonte - MG"
+          }
+        ]
+      }
+    ]
+  },
+  "13036611": {
+    "fonte": "texto",
+    "secoes": [
+      {
+        "titulo": "Responsabilidades",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Responsabilidades e atribuições"
+          },
+          {
+            "tipo": "item",
+            "texto": "Monitoramento e disponibilidade"
+          },
+          {
+            "tipo": "item",
+            "texto": "Monitorar em tempo real os sistemas críticos da operação: controle de tráfego, sinalização, telecomunicações, rádio, CFTV, SCADA e as redes de dados."
+          },
+          {
+            "tipo": "item",
+            "texto": "Acompanhar alarmes, painéis e ferramentas de monitoramento, como Zabbix e PRTG, identificando desvios antes que afetem a circulação."
+          },
+          {
+            "tipo": "item",
+            "texto": "Fazer as verificações de rotina (health checks) no início e ao longo de cada turno."
+          },
+          {
+            "tipo": "item",
+            "texto": "Atendimento e gestão de incidentes"
+          },
+          {
+            "tipo": "item",
+            "texto": "Atender chamados de nível 1 e 2 vindos de controladores, maquinistas, equipes de manutenção e áreas administrativas."
+          },
+          {
+            "tipo": "item",
+            "texto": "Registrar, classificar e priorizar incidentes conforme o impacto na operação e os acordos de nível de serviço (SLA)."
+          },
+          {
+            "tipo": "item",
+            "texto": "Fazer o diagnóstico inicial e aplicar as soluções de contorno previstas em procedimento."
+          },
+          {
+            "tipo": "item",
+            "texto": "Escalar para o nível 3, fornecedores ou plantonistas quando necessário, seguindo a matriz de escalonamento."
+          },
+          {
+            "tipo": "item",
+            "texto": "Acompanhar os incidentes até o encerramento e informar o CCO e CCM sobre o status."
+          },
+          {
+            "tipo": "item",
+            "texto": "Suporte técnico"
+          },
+          {
+            "tipo": "item",
+            "texto": "Dar suporte a estações de trabalho, consoles do CCO e CCM, servidores, impressoras, telefonia e dispositivos móveis da operação."
+          },
+          {
+            "tipo": "item",
+            "texto": "Administrar contas de usuários, perfis de acesso e senhas conforme a política de segurança."
+          },
+          {
+            "tipo": "item",
+            "texto": "Fazer testes básicos de conectividade de rede, como LAN/WAN, VPN e links de comunicação com a via."
+          },
+          {
+            "tipo": "item",
+            "texto": "Apoiar mudanças programadas, janelas de manutenção e a implantação de novas versões de sistemas."
+          },
+          {
+            "tipo": "item",
+            "texto": "Continuidade operacional"
+          },
+          {
+            "tipo": "item",
+            "texto": "Executar os procedimentos de contingência e de recuperação em caso de falha de sistemas críticos."
+          },
+          {
+            "tipo": "item",
+            "texto": "Verificar rotinas de backup e a integridade dos ambientes."
+          },
+          {
+            "tipo": "item",
+            "texto": "Participar de simulados de contingência e de testes de redundância."
+          },
+          {
+            "tipo": "item",
+            "texto": "Documentação e comunicação"
+          },
+          {
+            "tipo": "item",
+            "texto": "Registrar ocorrências, ações tomadas e pendências no livro de turno ou na ferramenta de ITSM, como GLPI, ServiceNow ou Jira Service Management."
+          },
+          {
+            "tipo": "item",
+            "texto": "Fazer a passagem de turno de forma estruturada, garantindo a continuidade dos atendimentos."
+          },
+          {
+            "tipo": "item",
+            "texto": "Atualizar a base de conhecimento, os procedimentos operacionais e os inventários de ativos."
+          },
+          {
+            "tipo": "item",
+            "texto": "Emitir relatórios de disponibilidade e de incidentes do turno."
+          },
+          {
+            "tipo": "item",
+            "texto": "Segurança"
+          },
+          {
+            "tipo": "item",
+            "texto": "Cumprir as normas de segurança da informação, de segurança operacional ferroviária e de saúde e segurança do trabalho."
+          },
+          {
+            "tipo": "item",
+            "texto": "Reportar vulnerabilidades, acessos indevidos e comportamentos suspeitos."
+          },
+          {
+            "tipo": "item",
+            "texto": "Seguir as regras de acesso a áreas restritas, como CCO e CCM, salas técnicas e faixa de domínio."
+          }
+        ]
+      },
+      {
+        "titulo": "Requisitos",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Requisitos obrigatórios"
+          },
+          {
+            "tipo": "item",
+            "texto": "Formação"
+          },
+          {
+            "tipo": "item",
+            "texto": "Ensino superior completo ou em andamento em Ciência da Computação, Sistemas de Informação, Engenharia (Computação, Telecomunicações, Elétrica ou Controle e Automação), Redes de Computadores ou área afim."
+          },
+          {
+            "tipo": "item",
+            "texto": "Também é aceito curso técnico completo em Informática, Redes ou Telecomunicações, com experiência compatível."
+          },
+          {
+            "tipo": "item",
+            "texto": "Experiência"
+          },
+          {
+            "tipo": "item",
+            "texto": "De 6 meses a 2 anos em suporte técnico, service desk ou monitoramento de infraestrutura de TI."
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimentos técnicos"
+          },
+          {
+            "tipo": "item",
+            "texto": "Sistemas operacionais Windows (desktop e servidor) e noções de Linux."
+          },
+          {
+            "tipo": "item",
+            "texto": "Fundamentos de redes: TCP/IP, DNS, DHCP, VLAN, roteamento básico e ferramentas de diagnóstico como ping, traceroute e nslookup."
+          },
+          {
+            "tipo": "item",
+            "texto": "Hardware de microinformática e periféricos."
+          },
+          {
+            "tipo": "item",
+            "texto": "Ferramentas de abertura e gestão de chamados."
+          },
+          {
+            "tipo": "item",
+            "texto": "Noções de Active Directory e gestão de usuários."
+          },
+          {
+            "tipo": "item",
+            "texto": "Pacote Office / Microsoft 365."
+          },
+          {
+            "tipo": "item",
+            "texto": "Disponibilidade"
+          },
+          {
+            "tipo": "item",
+            "texto": "Trabalhar em escala de revezamento, incluindo noites, fins de semana e feriados."
+          },
+          {
+            "tipo": "item",
+            "texto": "Fazer deslocamentos eventuais a instalações operacionais."
+          },
+          {
+            "tipo": "item",
+            "texto": "Qualificações desejáveis"
+          },
+          {
+            "tipo": "item",
+            "texto": "Experiência anterior em ambientes 24x7 ou de missão crítica, como ferrovias, metrôs, energia, telecom, mineração ou centros de operação."
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimento de sistemas de tecnologia operacional (OT): SCADA, CLPs, supervisórios, sinalização ferroviária, CBTC ou licenciamento de trens."
+          },
+          {
+            "tipo": "item",
+            "texto": "Noções de rádio digital (TETRA ou DMR), telefonia IP e CFTV."
+          },
+          {
+            "tipo": "item",
+            "texto": "Certificação ITIL 4 Foundation."
+          },
+          {
+            "tipo": "item",
+            "texto": "Certificações de redes ou sistemas, como CCNA, CompTIA A+, Network+ ou LPI."
+          },
+          {
+            "tipo": "item",
+            "texto": "Noções de virtualização (VMware ou Hyper-V) e de scripts (PowerShell, Bash ou Python)."
+          },
+          {
+            "tipo": "item",
+            "texto": "Inglês técnico para leitura de manuais."
+          },
+          {
+            "tipo": "item",
+            "texto": "Competências comportamentais"
+          },
+          {
+            "tipo": "item",
+            "texto": "Calma e tomada de decisão sob pressão."
+          },
+          {
+            "tipo": "item",
+            "texto": "Senso de urgência e foco na continuidade da operação."
+          },
+          {
+            "tipo": "item",
+            "texto": "Comunicação clara e objetiva, sobretudo com o CCO e nas passagens de turno."
+          },
+          {
+            "tipo": "item",
+            "texto": "Disciplina para seguir procedimentos e normas de segurança."
+          },
+          {
+            "tipo": "item",
+            "texto": "Organização e cuidado no registro das informações."
+          },
+          {
+            "tipo": "item",
+            "texto": "Trabalho em equipe e colaboração entre turnos."
+          },
+          {
+            "tipo": "item",
+            "texto": "Raciocínio lógico e capacidade analítica para diagnosticar problemas."
+          },
+          {
+            "tipo": "item",
+            "texto": "Proatividade e vontade de aprender sobre os sistemas ferroviários."
+          },
+          {
+            "tipo": "item",
+            "texto": "Condições e observações"
+          },
+          {
+            "tipo": "item",
+            "texto": "Treinamento inicial nos sistemas operacionais, nos procedimentos do CCO e nas normas de segurança ferroviária antes de assumir o turno sozinho."
+          },
+          {
+            "tipo": "item",
+            "texto": "Adicional noturno e demais benefícios conforme a legislação, o acordo coletivo e a política interna."
+          },
+          {
+            "tipo": "item",
+            "texto": "Admissão condicionada a exames médicos ocupacionais e às exigências de segurança da função."
+          }
+        ]
+      },
+      {
+        "titulo": "Informações adicionais",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Atuação no Cliente: PresencialHorário de Atuação: Escala de TurnoLocalidade: Belo Horizonte - MG"
+          }
+        ]
+      }
+    ]
+  },
+  "13036558": {
+    "fonte": "texto",
+    "secoes": [
+      {
+        "titulo": "Responsabilidades",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Responsabilidades e atribuições"
+          },
+          {
+            "tipo": "item",
+            "texto": "Monitoramento e disponibilidade"
+          },
+          {
+            "tipo": "item",
+            "texto": "Monitorar em tempo real os sistemas críticos da operação: controle de tráfego, sinalização, telecomunicações, rádio, CFTV, SCADA e as redes de dados."
+          },
+          {
+            "tipo": "item",
+            "texto": "Acompanhar alarmes, painéis e ferramentas de monitoramento, como Zabbix e PRTG, identificando desvios antes que afetem a circulação."
+          },
+          {
+            "tipo": "item",
+            "texto": "Fazer as verificações de rotina (health checks) no início e ao longo de cada turno."
+          },
+          {
+            "tipo": "item",
+            "texto": "Atendimento e gestão de incidentes"
+          },
+          {
+            "tipo": "item",
+            "texto": "Atender chamados de nível 1 e 2 vindos de controladores, maquinistas, equipes de manutenção e áreas administrativas."
+          },
+          {
+            "tipo": "item",
+            "texto": "Registrar, classificar e priorizar incidentes conforme o impacto na operação e os acordos de nível de serviço (SLA)."
+          },
+          {
+            "tipo": "item",
+            "texto": "Fazer o diagnóstico inicial e aplicar as soluções de contorno previstas em procedimento."
+          },
+          {
+            "tipo": "item",
+            "texto": "Escalar para o nível 3, fornecedores ou plantonistas quando necessário, seguindo a matriz de escalonamento."
+          },
+          {
+            "tipo": "item",
+            "texto": "Acompanhar os incidentes até o encerramento e informar o CCO e CCM sobre o status."
+          },
+          {
+            "tipo": "item",
+            "texto": "Suporte técnico"
+          },
+          {
+            "tipo": "item",
+            "texto": "Dar suporte a estações de trabalho, consoles do CCO e CCM, servidores, impressoras, telefonia e dispositivos móveis da operação."
+          },
+          {
+            "tipo": "item",
+            "texto": "Administrar contas de usuários, perfis de acesso e senhas conforme a política de segurança."
+          },
+          {
+            "tipo": "item",
+            "texto": "Fazer testes básicos de conectividade de rede, como LAN/WAN, VPN e links de comunicação com a via."
+          },
+          {
+            "tipo": "item",
+            "texto": "Apoiar mudanças programadas, janelas de manutenção e a implantação de novas versões de sistemas."
+          },
+          {
+            "tipo": "item",
+            "texto": "Continuidade operacional"
+          },
+          {
+            "tipo": "item",
+            "texto": "Executar os procedimentos de contingência e de recuperação em caso de falha de sistemas críticos."
+          },
+          {
+            "tipo": "item",
+            "texto": "Verificar rotinas de backup e a integridade dos ambientes."
+          },
+          {
+            "tipo": "item",
+            "texto": "Participar de simulados de contingência e de testes de redundância."
+          },
+          {
+            "tipo": "item",
+            "texto": "Documentação e comunicação"
+          },
+          {
+            "tipo": "item",
+            "texto": "Registrar ocorrências, ações tomadas e pendências no livro de turno ou na ferramenta de ITSM, como GLPI, ServiceNow ou Jira Service Management."
+          },
+          {
+            "tipo": "item",
+            "texto": "Fazer a passagem de turno de forma estruturada, garantindo a continuidade dos atendimentos."
+          },
+          {
+            "tipo": "item",
+            "texto": "Atualizar a base de conhecimento, os procedimentos operacionais e os inventários de ativos."
+          },
+          {
+            "tipo": "item",
+            "texto": "Emitir relatórios de disponibilidade e de incidentes do turno."
+          },
+          {
+            "tipo": "item",
+            "texto": "Segurança"
+          },
+          {
+            "tipo": "item",
+            "texto": "Cumprir as normas de segurança da informação, de segurança operacional ferroviária e de saúde e segurança do trabalho."
+          },
+          {
+            "tipo": "item",
+            "texto": "Reportar vulnerabilidades, acessos indevidos e comportamentos suspeitos."
+          },
+          {
+            "tipo": "item",
+            "texto": "Seguir as regras de acesso a áreas restritas, como CCO e CCM, salas técnicas e faixa de domínio."
+          }
+        ]
+      },
+      {
+        "titulo": "Requisitos",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Requisitos obrigatórios"
+          },
+          {
+            "tipo": "item",
+            "texto": "Formação"
+          },
+          {
+            "tipo": "item",
+            "texto": "Ensino superior completo ou em andamento em Ciência da Computação, Sistemas de Informação, Engenharia (Computação, Telecomunicações, Elétrica ou Controle e Automação), Redes de Computadores ou área afim."
+          },
+          {
+            "tipo": "item",
+            "texto": "Também é aceito curso técnico completo em Informática, Redes ou Telecomunicações, com experiência compatível."
+          },
+          {
+            "tipo": "item",
+            "texto": "Experiência"
+          },
+          {
+            "tipo": "item",
+            "texto": "De 6 meses a 2 anos em suporte técnico, service desk ou monitoramento de infraestrutura de TI."
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimentos técnicos"
+          },
+          {
+            "tipo": "item",
+            "texto": "Sistemas operacionais Windows (desktop e servidor) e noções de Linux."
+          },
+          {
+            "tipo": "item",
+            "texto": "Fundamentos de redes: TCP/IP, DNS, DHCP, VLAN, roteamento básico e ferramentas de diagnóstico como ping, traceroute e nslookup."
+          },
+          {
+            "tipo": "item",
+            "texto": "Hardware de microinformática e periféricos."
+          },
+          {
+            "tipo": "item",
+            "texto": "Ferramentas de abertura e gestão de chamados."
+          },
+          {
+            "tipo": "item",
+            "texto": "Noções de Active Directory e gestão de usuários."
+          },
+          {
+            "tipo": "item",
+            "texto": "Pacote Office / Microsoft 365."
+          },
+          {
+            "tipo": "item",
+            "texto": "Disponibilidade"
+          },
+          {
+            "tipo": "item",
+            "texto": "Trabalhar em escala de revezamento, incluindo noites, fins de semana e feriados."
+          },
+          {
+            "tipo": "item",
+            "texto": "Fazer deslocamentos eventuais a instalações operacionais."
+          },
+          {
+            "tipo": "item",
+            "texto": "Qualificações desejáveis"
+          },
+          {
+            "tipo": "item",
+            "texto": "Experiência anterior em ambientes 24x7 ou de missão crítica, como ferrovias, metrôs, energia, telecom, mineração ou centros de operação."
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimento de sistemas de tecnologia operacional (OT): SCADA, CLPs, supervisórios, sinalização ferroviária, CBTC ou licenciamento de trens."
+          },
+          {
+            "tipo": "item",
+            "texto": "Noções de rádio digital (TETRA ou DMR), telefonia IP e CFTV."
+          },
+          {
+            "tipo": "item",
+            "texto": "Certificação ITIL 4 Foundation."
+          },
+          {
+            "tipo": "item",
+            "texto": "Certificações de redes ou sistemas, como CCNA, CompTIA A+, Network+ ou LPI."
+          },
+          {
+            "tipo": "item",
+            "texto": "Noções de virtualização (VMware ou Hyper-V) e de scripts (PowerShell, Bash ou Python)."
+          },
+          {
+            "tipo": "item",
+            "texto": "Inglês técnico para leitura de manuais."
+          },
+          {
+            "tipo": "item",
+            "texto": "Competências comportamentais"
+          },
+          {
+            "tipo": "item",
+            "texto": "Calma e tomada de decisão sob pressão."
+          },
+          {
+            "tipo": "item",
+            "texto": "Senso de urgência e foco na continuidade da operação."
+          },
+          {
+            "tipo": "item",
+            "texto": "Comunicação clara e objetiva, sobretudo com o CCO e nas passagens de turno."
+          },
+          {
+            "tipo": "item",
+            "texto": "Disciplina para seguir procedimentos e normas de segurança."
+          },
+          {
+            "tipo": "item",
+            "texto": "Organização e cuidado no registro das informações."
+          },
+          {
+            "tipo": "item",
+            "texto": "Trabalho em equipe e colaboração entre turnos."
+          },
+          {
+            "tipo": "item",
+            "texto": "Raciocínio lógico e capacidade analítica para diagnosticar problemas."
+          },
+          {
+            "tipo": "item",
+            "texto": "Proatividade e vontade de aprender sobre os sistemas ferroviários."
+          },
+          {
+            "tipo": "item",
+            "texto": "Condições e observações"
+          },
+          {
+            "tipo": "item",
+            "texto": "Treinamento inicial nos sistemas operacionais, nos procedimentos do CCO e nas normas de segurança ferroviária antes de assumir o turno sozinho."
+          },
+          {
+            "tipo": "item",
+            "texto": "Adicional noturno e demais benefícios conforme a legislação, o acordo coletivo e a política interna."
+          },
+          {
+            "tipo": "item",
+            "texto": "Admissão condicionada a exames médicos ocupacionais e às exigências de segurança da função."
+          }
+        ]
+      },
+      {
+        "titulo": "Informações adicionais",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Atuação no Cliente: PresencialHorário de Atuação: Escala de TurnoLocalidade: Belo Horizonte - MG"
+          }
+        ]
+      }
+    ]
+  },
+  "13036578": {
+    "fonte": "texto",
+    "secoes": [
+      {
+        "titulo": "Responsabilidades",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Responsabilidades e atribuições"
+          },
+          {
+            "tipo": "item",
+            "texto": "Monitoramento e disponibilidade"
+          },
+          {
+            "tipo": "item",
+            "texto": "Monitorar em tempo real os sistemas críticos da operação: controle de tráfego, sinalização, telecomunicações, rádio, CFTV, SCADA e as redes de dados."
+          },
+          {
+            "tipo": "item",
+            "texto": "Acompanhar alarmes, painéis e ferramentas de monitoramento, como Zabbix e PRTG, identificando desvios antes que afetem a circulação."
+          },
+          {
+            "tipo": "item",
+            "texto": "Fazer as verificações de rotina (health checks) no início e ao longo de cada turno."
+          },
+          {
+            "tipo": "item",
+            "texto": "Atendimento e gestão de incidentes"
+          },
+          {
+            "tipo": "item",
+            "texto": "Atender chamados de nível 1 e 2 vindos de controladores, maquinistas, equipes de manutenção e áreas administrativas."
+          },
+          {
+            "tipo": "item",
+            "texto": "Registrar, classificar e priorizar incidentes conforme o impacto na operação e os acordos de nível de serviço (SLA)."
+          },
+          {
+            "tipo": "item",
+            "texto": "Fazer o diagnóstico inicial e aplicar as soluções de contorno previstas em procedimento."
+          },
+          {
+            "tipo": "item",
+            "texto": "Escalar para o nível 3, fornecedores ou plantonistas quando necessário, seguindo a matriz de escalonamento."
+          },
+          {
+            "tipo": "item",
+            "texto": "Acompanhar os incidentes até o encerramento e informar o CCO e CCM sobre o status."
+          },
+          {
+            "tipo": "item",
+            "texto": "Suporte técnico"
+          },
+          {
+            "tipo": "item",
+            "texto": "Dar suporte a estações de trabalho, consoles do CCO e CCM, servidores, impressoras, telefonia e dispositivos móveis da operação."
+          },
+          {
+            "tipo": "item",
+            "texto": "Administrar contas de usuários, perfis de acesso e senhas conforme a política de segurança."
+          },
+          {
+            "tipo": "item",
+            "texto": "Fazer testes básicos de conectividade de rede, como LAN/WAN, VPN e links de comunicação com a via."
+          },
+          {
+            "tipo": "item",
+            "texto": "Apoiar mudanças programadas, janelas de manutenção e a implantação de novas versões de sistemas."
+          },
+          {
+            "tipo": "item",
+            "texto": "Continuidade operacional"
+          },
+          {
+            "tipo": "item",
+            "texto": "Executar os procedimentos de contingência e de recuperação em caso de falha de sistemas críticos."
+          },
+          {
+            "tipo": "item",
+            "texto": "Verificar rotinas de backup e a integridade dos ambientes."
+          },
+          {
+            "tipo": "item",
+            "texto": "Participar de simulados de contingência e de testes de redundância."
+          },
+          {
+            "tipo": "item",
+            "texto": "Documentação e comunicação"
+          },
+          {
+            "tipo": "item",
+            "texto": "Registrar ocorrências, ações tomadas e pendências no livro de turno ou na ferramenta de ITSM, como GLPI, ServiceNow ou Jira Service Management."
+          },
+          {
+            "tipo": "item",
+            "texto": "Fazer a passagem de turno de forma estruturada, garantindo a continuidade dos atendimentos."
+          },
+          {
+            "tipo": "item",
+            "texto": "Atualizar a base de conhecimento, os procedimentos operacionais e os inventários de ativos."
+          },
+          {
+            "tipo": "item",
+            "texto": "Emitir relatórios de disponibilidade e de incidentes do turno."
+          },
+          {
+            "tipo": "item",
+            "texto": "Segurança"
+          },
+          {
+            "tipo": "item",
+            "texto": "Cumprir as normas de segurança da informação, de segurança operacional ferroviária e de saúde e segurança do trabalho."
+          },
+          {
+            "tipo": "item",
+            "texto": "Reportar vulnerabilidades, acessos indevidos e comportamentos suspeitos."
+          },
+          {
+            "tipo": "item",
+            "texto": "Seguir as regras de acesso a áreas restritas, como CCO e CCM, salas técnicas e faixa de domínio."
+          }
+        ]
+      },
+      {
+        "titulo": "Requisitos",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Requisitos obrigatórios"
+          },
+          {
+            "tipo": "item",
+            "texto": "Formação"
+          },
+          {
+            "tipo": "item",
+            "texto": "Ensino superior completo ou em andamento em Ciência da Computação, Sistemas de Informação, Engenharia (Computação, Telecomunicações, Elétrica ou Controle e Automação), Redes de Computadores ou área afim."
+          },
+          {
+            "tipo": "item",
+            "texto": "Também é aceito curso técnico completo em Informática, Redes ou Telecomunicações, com experiência compatível."
+          },
+          {
+            "tipo": "item",
+            "texto": "Experiência"
+          },
+          {
+            "tipo": "item",
+            "texto": "De 6 meses a 2 anos em suporte técnico, service desk ou monitoramento de infraestrutura de TI."
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimentos técnicos"
+          },
+          {
+            "tipo": "item",
+            "texto": "Sistemas operacionais Windows (desktop e servidor) e noções de Linux."
+          },
+          {
+            "tipo": "item",
+            "texto": "Fundamentos de redes: TCP/IP, DNS, DHCP, VLAN, roteamento básico e ferramentas de diagnóstico como ping, traceroute e nslookup."
+          },
+          {
+            "tipo": "item",
+            "texto": "Hardware de microinformática e periféricos."
+          },
+          {
+            "tipo": "item",
+            "texto": "Ferramentas de abertura e gestão de chamados."
+          },
+          {
+            "tipo": "item",
+            "texto": "Noções de Active Directory e gestão de usuários."
+          },
+          {
+            "tipo": "item",
+            "texto": "Pacote Office / Microsoft 365."
+          },
+          {
+            "tipo": "item",
+            "texto": "Disponibilidade"
+          },
+          {
+            "tipo": "item",
+            "texto": "Trabalhar em escala de revezamento, incluindo noites, fins de semana e feriados."
+          },
+          {
+            "tipo": "item",
+            "texto": "Fazer deslocamentos eventuais a instalações operacionais."
+          },
+          {
+            "tipo": "item",
+            "texto": "Qualificações desejáveis"
+          },
+          {
+            "tipo": "item",
+            "texto": "Experiência anterior em ambientes 24x7 ou de missão crítica, como ferrovias, metrôs, energia, telecom, mineração ou centros de operação."
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimento de sistemas de tecnologia operacional (OT): SCADA, CLPs, supervisórios, sinalização ferroviária, CBTC ou licenciamento de trens."
+          },
+          {
+            "tipo": "item",
+            "texto": "Noções de rádio digital (TETRA ou DMR), telefonia IP e CFTV."
+          },
+          {
+            "tipo": "item",
+            "texto": "Certificação ITIL 4 Foundation."
+          },
+          {
+            "tipo": "item",
+            "texto": "Certificações de redes ou sistemas, como CCNA, CompTIA A+, Network+ ou LPI."
+          },
+          {
+            "tipo": "item",
+            "texto": "Noções de virtualização (VMware ou Hyper-V) e de scripts (PowerShell, Bash ou Python)."
+          },
+          {
+            "tipo": "item",
+            "texto": "Inglês técnico para leitura de manuais."
+          },
+          {
+            "tipo": "item",
+            "texto": "Competências comportamentais"
+          },
+          {
+            "tipo": "item",
+            "texto": "Calma e tomada de decisão sob pressão."
+          },
+          {
+            "tipo": "item",
+            "texto": "Senso de urgência e foco na continuidade da operação."
+          },
+          {
+            "tipo": "item",
+            "texto": "Comunicação clara e objetiva, sobretudo com o CCO e nas passagens de turno."
+          },
+          {
+            "tipo": "item",
+            "texto": "Disciplina para seguir procedimentos e normas de segurança."
+          },
+          {
+            "tipo": "item",
+            "texto": "Organização e cuidado no registro das informações."
+          },
+          {
+            "tipo": "item",
+            "texto": "Trabalho em equipe e colaboração entre turnos."
+          },
+          {
+            "tipo": "item",
+            "texto": "Raciocínio lógico e capacidade analítica para diagnosticar problemas."
+          },
+          {
+            "tipo": "item",
+            "texto": "Proatividade e vontade de aprender sobre os sistemas ferroviários."
+          },
+          {
+            "tipo": "item",
+            "texto": "Condições e observações"
+          },
+          {
+            "tipo": "item",
+            "texto": "Treinamento inicial nos sistemas operacionais, nos procedimentos do CCO e nas normas de segurança ferroviária antes de assumir o turno sozinho."
+          },
+          {
+            "tipo": "item",
+            "texto": "Adicional noturno e demais benefícios conforme a legislação, o acordo coletivo e a política interna."
+          },
+          {
+            "tipo": "item",
+            "texto": "Admissão condicionada a exames médicos ocupacionais e às exigências de segurança da função."
+          }
+        ]
+      },
+      {
+        "titulo": "Informações adicionais",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Atuação no Cliente: PresencialHorário de Atuação: Escala de TurnoLocalidade: Belo Horizonte - MG"
+          }
+        ]
+      }
+    ]
+  },
+  "13036588": {
+    "fonte": "texto",
+    "secoes": [
+      {
+        "titulo": "Responsabilidades",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Responsabilidades e atribuições"
+          },
+          {
+            "tipo": "item",
+            "texto": "Monitoramento e disponibilidade"
+          },
+          {
+            "tipo": "item",
+            "texto": "Monitorar em tempo real os sistemas críticos da operação: controle de tráfego, sinalização, telecomunicações, rádio, CFTV, SCADA e as redes de dados."
+          },
+          {
+            "tipo": "item",
+            "texto": "Acompanhar alarmes, painéis e ferramentas de monitoramento, como Zabbix e PRTG, identificando desvios antes que afetem a circulação."
+          },
+          {
+            "tipo": "item",
+            "texto": "Fazer as verificações de rotina (health checks) no início e ao longo de cada turno."
+          },
+          {
+            "tipo": "item",
+            "texto": "Atendimento e gestão de incidentes"
+          },
+          {
+            "tipo": "item",
+            "texto": "Atender chamados de nível 1 e 2 vindos de controladores, maquinistas, equipes de manutenção e áreas administrativas."
+          },
+          {
+            "tipo": "item",
+            "texto": "Registrar, classificar e priorizar incidentes conforme o impacto na operação e os acordos de nível de serviço (SLA)."
+          },
+          {
+            "tipo": "item",
+            "texto": "Fazer o diagnóstico inicial e aplicar as soluções de contorno previstas em procedimento."
+          },
+          {
+            "tipo": "item",
+            "texto": "Escalar para o nível 3, fornecedores ou plantonistas quando necessário, seguindo a matriz de escalonamento."
+          },
+          {
+            "tipo": "item",
+            "texto": "Acompanhar os incidentes até o encerramento e informar o CCO e CCM sobre o status."
+          },
+          {
+            "tipo": "item",
+            "texto": "Suporte técnico"
+          },
+          {
+            "tipo": "item",
+            "texto": "Dar suporte a estações de trabalho, consoles do CCO e CCM, servidores, impressoras, telefonia e dispositivos móveis da operação."
+          },
+          {
+            "tipo": "item",
+            "texto": "Administrar contas de usuários, perfis de acesso e senhas conforme a política de segurança."
+          },
+          {
+            "tipo": "item",
+            "texto": "Fazer testes básicos de conectividade de rede, como LAN/WAN, VPN e links de comunicação com a via."
+          },
+          {
+            "tipo": "item",
+            "texto": "Apoiar mudanças programadas, janelas de manutenção e a implantação de novas versões de sistemas."
+          },
+          {
+            "tipo": "item",
+            "texto": "Continuidade operacional"
+          },
+          {
+            "tipo": "item",
+            "texto": "Executar os procedimentos de contingência e de recuperação em caso de falha de sistemas críticos."
+          },
+          {
+            "tipo": "item",
+            "texto": "Verificar rotinas de backup e a integridade dos ambientes."
+          },
+          {
+            "tipo": "item",
+            "texto": "Participar de simulados de contingência e de testes de redundância."
+          },
+          {
+            "tipo": "item",
+            "texto": "Documentação e comunicação"
+          },
+          {
+            "tipo": "item",
+            "texto": "Registrar ocorrências, ações tomadas e pendências no livro de turno ou na ferramenta de ITSM, como GLPI, ServiceNow ou Jira Service Management."
+          },
+          {
+            "tipo": "item",
+            "texto": "Fazer a passagem de turno de forma estruturada, garantindo a continuidade dos atendimentos."
+          },
+          {
+            "tipo": "item",
+            "texto": "Atualizar a base de conhecimento, os procedimentos operacionais e os inventários de ativos."
+          },
+          {
+            "tipo": "item",
+            "texto": "Emitir relatórios de disponibilidade e de incidentes do turno."
+          },
+          {
+            "tipo": "item",
+            "texto": "Segurança"
+          },
+          {
+            "tipo": "item",
+            "texto": "Cumprir as normas de segurança da informação, de segurança operacional ferroviária e de saúde e segurança do trabalho."
+          },
+          {
+            "tipo": "item",
+            "texto": "Reportar vulnerabilidades, acessos indevidos e comportamentos suspeitos."
+          },
+          {
+            "tipo": "item",
+            "texto": "Seguir as regras de acesso a áreas restritas, como CCO e CCM, salas técnicas e faixa de domínio."
+          }
+        ]
+      },
+      {
+        "titulo": "Requisitos",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Requisitos obrigatórios"
+          },
+          {
+            "tipo": "item",
+            "texto": "Formação"
+          },
+          {
+            "tipo": "item",
+            "texto": "Ensino superior completo ou em andamento em Ciência da Computação, Sistemas de Informação, Engenharia (Computação, Telecomunicações, Elétrica ou Controle e Automação), Redes de Computadores ou área afim."
+          },
+          {
+            "tipo": "item",
+            "texto": "Também é aceito curso técnico completo em Informática, Redes ou Telecomunicações, com experiência compatível."
+          },
+          {
+            "tipo": "item",
+            "texto": "Experiência"
+          },
+          {
+            "tipo": "item",
+            "texto": "De 6 meses a 2 anos em suporte técnico, service desk ou monitoramento de infraestrutura de TI."
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimentos técnicos"
+          },
+          {
+            "tipo": "item",
+            "texto": "Sistemas operacionais Windows (desktop e servidor) e noções de Linux."
+          },
+          {
+            "tipo": "item",
+            "texto": "Fundamentos de redes: TCP/IP, DNS, DHCP, VLAN, roteamento básico e ferramentas de diagnóstico como ping, traceroute e nslookup."
+          },
+          {
+            "tipo": "item",
+            "texto": "Hardware de microinformática e periféricos."
+          },
+          {
+            "tipo": "item",
+            "texto": "Ferramentas de abertura e gestão de chamados."
+          },
+          {
+            "tipo": "item",
+            "texto": "Noções de Active Directory e gestão de usuários."
+          },
+          {
+            "tipo": "item",
+            "texto": "Pacote Office / Microsoft 365."
+          },
+          {
+            "tipo": "item",
+            "texto": "Disponibilidade"
+          },
+          {
+            "tipo": "item",
+            "texto": "Trabalhar em escala de revezamento, incluindo noites, fins de semana e feriados."
+          },
+          {
+            "tipo": "item",
+            "texto": "Fazer deslocamentos eventuais a instalações operacionais."
+          },
+          {
+            "tipo": "item",
+            "texto": "Qualificações desejáveis"
+          },
+          {
+            "tipo": "item",
+            "texto": "Experiência anterior em ambientes 24x7 ou de missão crítica, como ferrovias, metrôs, energia, telecom, mineração ou centros de operação."
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimento de sistemas de tecnologia operacional (OT): SCADA, CLPs, supervisórios, sinalização ferroviária, CBTC ou licenciamento de trens."
+          },
+          {
+            "tipo": "item",
+            "texto": "Noções de rádio digital (TETRA ou DMR), telefonia IP e CFTV."
+          },
+          {
+            "tipo": "item",
+            "texto": "Certificação ITIL 4 Foundation."
+          },
+          {
+            "tipo": "item",
+            "texto": "Certificações de redes ou sistemas, como CCNA, CompTIA A+, Network+ ou LPI."
+          },
+          {
+            "tipo": "item",
+            "texto": "Noções de virtualização (VMware ou Hyper-V) e de scripts (PowerShell, Bash ou Python)."
+          },
+          {
+            "tipo": "item",
+            "texto": "Inglês técnico para leitura de manuais."
+          },
+          {
+            "tipo": "item",
+            "texto": "Competências comportamentais"
+          },
+          {
+            "tipo": "item",
+            "texto": "Calma e tomada de decisão sob pressão."
+          },
+          {
+            "tipo": "item",
+            "texto": "Senso de urgência e foco na continuidade da operação."
+          },
+          {
+            "tipo": "item",
+            "texto": "Comunicação clara e objetiva, sobretudo com o CCO e nas passagens de turno."
+          },
+          {
+            "tipo": "item",
+            "texto": "Disciplina para seguir procedimentos e normas de segurança."
+          },
+          {
+            "tipo": "item",
+            "texto": "Organização e cuidado no registro das informações."
+          },
+          {
+            "tipo": "item",
+            "texto": "Trabalho em equipe e colaboração entre turnos."
+          },
+          {
+            "tipo": "item",
+            "texto": "Raciocínio lógico e capacidade analítica para diagnosticar problemas."
+          },
+          {
+            "tipo": "item",
+            "texto": "Proatividade e vontade de aprender sobre os sistemas ferroviários."
+          },
+          {
+            "tipo": "item",
+            "texto": "Condições e observações"
+          },
+          {
+            "tipo": "item",
+            "texto": "Treinamento inicial nos sistemas operacionais, nos procedimentos do CCO e nas normas de segurança ferroviária antes de assumir o turno sozinho."
+          },
+          {
+            "tipo": "item",
+            "texto": "Adicional noturno e demais benefícios conforme a legislação, o acordo coletivo e a política interna."
+          },
+          {
+            "tipo": "item",
+            "texto": "Admissão condicionada a exames médicos ocupacionais e às exigências de segurança da função."
+          }
+        ]
+      },
+      {
+        "titulo": "Informações adicionais",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Atuação no Cliente: PresencialHorário de Atuação: Escala de TurnoLocalidade: Belo Horizonte - MG"
+          }
+        ]
+      }
+    ]
+  },
+  "13036603": {
+    "fonte": "texto",
+    "secoes": [
+      {
+        "titulo": "Responsabilidades",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Responsabilidades e atribuições"
+          },
+          {
+            "tipo": "item",
+            "texto": "Monitoramento e disponibilidade"
+          },
+          {
+            "tipo": "item",
+            "texto": "Monitorar em tempo real os sistemas críticos da operação: controle de tráfego, sinalização, telecomunicações, rádio, CFTV, SCADA e as redes de dados."
+          },
+          {
+            "tipo": "item",
+            "texto": "Acompanhar alarmes, painéis e ferramentas de monitoramento, como Zabbix e PRTG, identificando desvios antes que afetem a circulação."
+          },
+          {
+            "tipo": "item",
+            "texto": "Fazer as verificações de rotina (health checks) no início e ao longo de cada turno."
+          },
+          {
+            "tipo": "item",
+            "texto": "Atendimento e gestão de incidentes"
+          },
+          {
+            "tipo": "item",
+            "texto": "Atender chamados de nível 1 e 2 vindos de controladores, maquinistas, equipes de manutenção e áreas administrativas."
+          },
+          {
+            "tipo": "item",
+            "texto": "Registrar, classificar e priorizar incidentes conforme o impacto na operação e os acordos de nível de serviço (SLA)."
+          },
+          {
+            "tipo": "item",
+            "texto": "Fazer o diagnóstico inicial e aplicar as soluções de contorno previstas em procedimento."
+          },
+          {
+            "tipo": "item",
+            "texto": "Escalar para o nível 3, fornecedores ou plantonistas quando necessário, seguindo a matriz de escalonamento."
+          },
+          {
+            "tipo": "item",
+            "texto": "Acompanhar os incidentes até o encerramento e informar o CCO e CCM sobre o status."
+          },
+          {
+            "tipo": "item",
+            "texto": "Suporte técnico"
+          },
+          {
+            "tipo": "item",
+            "texto": "Dar suporte a estações de trabalho, consoles do CCO e CCM, servidores, impressoras, telefonia e dispositivos móveis da operação."
+          },
+          {
+            "tipo": "item",
+            "texto": "Administrar contas de usuários, perfis de acesso e senhas conforme a política de segurança."
+          },
+          {
+            "tipo": "item",
+            "texto": "Fazer testes básicos de conectividade de rede, como LAN/WAN, VPN e links de comunicação com a via."
+          },
+          {
+            "tipo": "item",
+            "texto": "Apoiar mudanças programadas, janelas de manutenção e a implantação de novas versões de sistemas."
+          },
+          {
+            "tipo": "item",
+            "texto": "Continuidade operacional"
+          },
+          {
+            "tipo": "item",
+            "texto": "Executar os procedimentos de contingência e de recuperação em caso de falha de sistemas críticos."
+          },
+          {
+            "tipo": "item",
+            "texto": "Verificar rotinas de backup e a integridade dos ambientes."
+          },
+          {
+            "tipo": "item",
+            "texto": "Participar de simulados de contingência e de testes de redundância."
+          },
+          {
+            "tipo": "item",
+            "texto": "Documentação e comunicação"
+          },
+          {
+            "tipo": "item",
+            "texto": "Registrar ocorrências, ações tomadas e pendências no livro de turno ou na ferramenta de ITSM, como GLPI, ServiceNow ou Jira Service Management."
+          },
+          {
+            "tipo": "item",
+            "texto": "Fazer a passagem de turno de forma estruturada, garantindo a continuidade dos atendimentos."
+          },
+          {
+            "tipo": "item",
+            "texto": "Atualizar a base de conhecimento, os procedimentos operacionais e os inventários de ativos."
+          },
+          {
+            "tipo": "item",
+            "texto": "Emitir relatórios de disponibilidade e de incidentes do turno."
+          },
+          {
+            "tipo": "item",
+            "texto": "Segurança"
+          },
+          {
+            "tipo": "item",
+            "texto": "Cumprir as normas de segurança da informação, de segurança operacional ferroviária e de saúde e segurança do trabalho."
+          },
+          {
+            "tipo": "item",
+            "texto": "Reportar vulnerabilidades, acessos indevidos e comportamentos suspeitos."
+          },
+          {
+            "tipo": "item",
+            "texto": "Seguir as regras de acesso a áreas restritas, como CCO e CCM, salas técnicas e faixa de domínio."
+          }
+        ]
+      },
+      {
+        "titulo": "Requisitos",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Requisitos obrigatórios"
+          },
+          {
+            "tipo": "item",
+            "texto": "Formação"
+          },
+          {
+            "tipo": "item",
+            "texto": "Ensino superior completo ou em andamento em Ciência da Computação, Sistemas de Informação, Engenharia (Computação, Telecomunicações, Elétrica ou Controle e Automação), Redes de Computadores ou área afim."
+          },
+          {
+            "tipo": "item",
+            "texto": "Também é aceito curso técnico completo em Informática, Redes ou Telecomunicações, com experiência compatível."
+          },
+          {
+            "tipo": "item",
+            "texto": "Experiência"
+          },
+          {
+            "tipo": "item",
+            "texto": "De 6 meses a 2 anos em suporte técnico, service desk ou monitoramento de infraestrutura de TI."
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimentos técnicos"
+          },
+          {
+            "tipo": "item",
+            "texto": "Sistemas operacionais Windows (desktop e servidor) e noções de Linux."
+          },
+          {
+            "tipo": "item",
+            "texto": "Fundamentos de redes: TCP/IP, DNS, DHCP, VLAN, roteamento básico e ferramentas de diagnóstico como ping, traceroute e nslookup."
+          },
+          {
+            "tipo": "item",
+            "texto": "Hardware de microinformática e periféricos."
+          },
+          {
+            "tipo": "item",
+            "texto": "Ferramentas de abertura e gestão de chamados."
+          },
+          {
+            "tipo": "item",
+            "texto": "Noções de Active Directory e gestão de usuários."
+          },
+          {
+            "tipo": "item",
+            "texto": "Pacote Office / Microsoft 365."
+          },
+          {
+            "tipo": "item",
+            "texto": "Disponibilidade"
+          },
+          {
+            "tipo": "item",
+            "texto": "Trabalhar em escala de revezamento, incluindo noites, fins de semana e feriados."
+          },
+          {
+            "tipo": "item",
+            "texto": "Fazer deslocamentos eventuais a instalações operacionais."
+          },
+          {
+            "tipo": "item",
+            "texto": "Qualificações desejáveis"
+          },
+          {
+            "tipo": "item",
+            "texto": "Experiência anterior em ambientes 24x7 ou de missão crítica, como ferrovias, metrôs, energia, telecom, mineração ou centros de operação."
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimento de sistemas de tecnologia operacional (OT): SCADA, CLPs, supervisórios, sinalização ferroviária, CBTC ou licenciamento de trens."
+          },
+          {
+            "tipo": "item",
+            "texto": "Noções de rádio digital (TETRA ou DMR), telefonia IP e CFTV."
+          },
+          {
+            "tipo": "item",
+            "texto": "Certificação ITIL 4 Foundation."
+          },
+          {
+            "tipo": "item",
+            "texto": "Certificações de redes ou sistemas, como CCNA, CompTIA A+, Network+ ou LPI."
+          },
+          {
+            "tipo": "item",
+            "texto": "Noções de virtualização (VMware ou Hyper-V) e de scripts (PowerShell, Bash ou Python)."
+          },
+          {
+            "tipo": "item",
+            "texto": "Inglês técnico para leitura de manuais."
+          },
+          {
+            "tipo": "item",
+            "texto": "Competências comportamentais"
+          },
+          {
+            "tipo": "item",
+            "texto": "Calma e tomada de decisão sob pressão."
+          },
+          {
+            "tipo": "item",
+            "texto": "Senso de urgência e foco na continuidade da operação."
+          },
+          {
+            "tipo": "item",
+            "texto": "Comunicação clara e objetiva, sobretudo com o CCO e nas passagens de turno."
+          },
+          {
+            "tipo": "item",
+            "texto": "Disciplina para seguir procedimentos e normas de segurança."
+          },
+          {
+            "tipo": "item",
+            "texto": "Organização e cuidado no registro das informações."
+          },
+          {
+            "tipo": "item",
+            "texto": "Trabalho em equipe e colaboração entre turnos."
+          },
+          {
+            "tipo": "item",
+            "texto": "Raciocínio lógico e capacidade analítica para diagnosticar problemas."
+          },
+          {
+            "tipo": "item",
+            "texto": "Proatividade e vontade de aprender sobre os sistemas ferroviários."
+          },
+          {
+            "tipo": "item",
+            "texto": "Condições e observações"
+          },
+          {
+            "tipo": "item",
+            "texto": "Treinamento inicial nos sistemas operacionais, nos procedimentos do CCO e nas normas de segurança ferroviária antes de assumir o turno sozinho."
+          },
+          {
+            "tipo": "item",
+            "texto": "Adicional noturno e demais benefícios conforme a legislação, o acordo coletivo e a política interna."
+          },
+          {
+            "tipo": "item",
+            "texto": "Admissão condicionada a exames médicos ocupacionais e às exigências de segurança da função."
+          }
+        ]
+      },
+      {
+        "titulo": "Informações adicionais",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Atuação no Cliente: PresencialHorário de Atuação: Escala de TurnoLocalidade: Belo Horizonte - MG"
+          }
+        ]
+      }
+    ]
+  },
+  "13040825": {
+    "fonte": "html",
+    "secoes": [
+      {
+        "titulo": "Responsabilidades",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Gerar relatórios e report para clientes externos e internos."
+          },
+          {
+            "tipo": "item",
+            "texto": "Corrigir ou envolver áreas internas para atuação em problemas encontrados nos serviços prestados ao cliente;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Atender às escaladas das áreas de interface com clientes internos e externos, por telefone ou e-mail, de forma a buscar o entendimento do problema e alternativas de soluções definitivas ou paliativas."
+          }
+        ]
+      },
+      {
+        "titulo": "Requisitos",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Ensino médio técnico completo ou cursando ensino superior na área de Tecnologia da Informação;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimento básico de TCP/IP e pacote Office;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Noções de redes de computadores e conectividade;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Capacidade de interpretar e seguir procedimentos técnicos;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Organização para registro e acompanhamento de demandas;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Disponibilidade para atuação em regime de substituição."
+          }
+        ]
+      },
+      {
+        "titulo": "Informações adicionais",
+        "blocos": [
+          {
+            "tipo": "subtitulo",
+            "texto": "Benefícios de um Vitalent:"
+          },
+          {
+            "tipo": "item",
+            "texto": "Vale refeição (Pluxee Benefícios);"
+          },
+          {
+            "tipo": "item",
+            "texto": "Assistência Médica e Assistência Odontológica (extensível aos dependentes);"
+          },
+          {
+            "tipo": "item",
+            "texto": "Auxílio creche;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Seguro de vida;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Previdência Privada;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Dayoff ( 1 dia de folga dentro do mês de aniversário);"
+          },
+          {
+            "tipo": "item",
+            "texto": "Participação de Lucros;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Oferta colaborador exclusiva da Vivo (50% desconto fatura em seu nome), com desconto especial em linha fixa, banda larga e TV;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Descontos em universidades, cursos e extensão;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Parcerias com Sesc e Senai;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Programas de Bem-estar."
+          }
+        ]
+      }
+    ]
+  },
+  "13041408": {
+    "fonte": "html",
+    "secoes": [
+      {
+        "titulo": "Responsabilidades",
+        "blocos": [
+          {
+            "tipo": "subtitulo",
+            "texto": "Responsabilidades e atribuições:"
+          },
+          {
+            "tipo": "item",
+            "texto": "Desenvolver e customizar soluções em Sales Cloud e Service Cloud, atuando de forma hands-on em todo o ciclo: análise técnica, construção, testes e deploy;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Construir automações declarativas (Flows, Validation Rules, Approval Processes) e programáticas (Apex, Triggers, Batch, Queueable e Schedulable);"
+          },
+          {
+            "tipo": "item",
+            "texto": "Desenvolver componentes em Lightning Web Components (LWC) para melhorar a experiência dos usuários;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Implementar e sustentar integrações com sistemas externos via APIs REST/SOAP, Platform Events e Named Credentials;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Configurar processos de atendimento no Service Cloud: Cases, filas, regras de atribuição e escalonamento, Omni-Channel, Entitlements/SLA e Knowledge;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Configurar processos comerciais no Sales Cloud: Leads, Accounts, Opportunities, Products/Price Books, Quotes e Forecast;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Garantir a qualidade do código com testes unitários, boas práticas de segurança e respeito aos governor limits;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Participar de refinamentos e cerimônias ágeis, estimando atividades e cumprindo os prazos acordados;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Apoiar os times funcional e de testes na análise de bugs, sustentação e evolução das soluções;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Propor melhorias técnicas de forma proativa e documentar as soluções entregues."
+          }
+        ]
+      },
+      {
+        "titulo": "Requisitos",
+        "blocos": [
+          {
+            "tipo": "subtitulo",
+            "texto": "Requisitos e qualificações:"
+          },
+          {
+            "tipo": "item",
+            "texto": "Experiência prática como desenvolvedor(a) Salesforce;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Domínio de Apex, SOQL/SOSL e Lightning Web Components (LWC);"
+          },
+          {
+            "tipo": "item",
+            "texto": "Experiência em projetos de Sales Cloud e Service Cloud;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimento sólido em Flows e no modelo de dados e segurança da plataforma (perfis, permission sets, sharing rules);"
+          },
+          {
+            "tipo": "item",
+            "texto": "Experiência com integrações REST/SOAP;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Vivência com versionamento (Git) e ferramentas de deploy (Salesforce CLI/SFDX, Copado, Gearset ou similares);"
+          },
+          {
+            "tipo": "item",
+            "texto": "Experiência com metodologias ágeis (Scrum/Kanban) e ferramentas como Azure DevOps ou Jira;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Pontualidade e comprometimento com prazos e entregas;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Proatividade, autonomia e boa comunicação com o time e com o cliente."
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Diferenciais:"
+          },
+          {
+            "tipo": "item",
+            "texto": "Certificação Salesforce Platform Developer I (ou II);"
+          },
+          {
+            "tipo": "item",
+            "texto": "Certificações Sales Cloud Consultant e/ou Service Cloud Consultant;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Experiência com Experience Cloud, Marketing Cloud ou Life Sciences Cloud;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Inglês intermediário."
+          }
+        ]
+      },
+      {
+        "titulo": "Informações adicionais",
+        "blocos": [
+          {
+            "tipo": "subtitulo",
+            "texto": "Benefícios:"
+          },
+          {
+            "tipo": "item",
+            "texto": "Vale-alimentação e/ou vale-refeição;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Plano de saúde e plano odontológico;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Plano de saúde para o seu pet;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Auxílio home office (para vagas remotas);"
+          },
+          {
+            "tipo": "item",
+            "texto": "Kit de boas-vindas no onboarding;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Seguro de vida;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Zenklub, com acompanhamento psicológico e nutricional;"
+          },
+          {
+            "tipo": "item",
+            "texto": "TotalPass;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Programa de Certificações e Capacitação Contínua com parceiros (Adobe, Anthropic, AWS, Google, Microsoft, Salesforce);"
+          },
+          {
+            "tipo": "item",
+            "texto": "Parcerias e descontos para o seu desenvolvimento;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Acesso ao conteúdo UOL;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Kit Maternidade;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Licença maternidade e paternidade estendidas;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Programa de indicações."
           }
         ]
       }
