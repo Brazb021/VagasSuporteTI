@@ -1,668 +1,4 @@
 {
-  "12986268": {
-    "fonte": "texto",
-    "secoes": [
-      {
-        "titulo": "Responsabilidades",
-        "blocos": [
-          {
-            "tipo": "item",
-            "texto": "Realizar atendimento presencial aos colaboradores, prestando suporte técnico diretamente na estação de trabalho ou na mesa de atendimento de TI."
-          },
-          {
-            "tipo": "item",
-            "texto": "Identificar, diagnosticar e solucionar problemas relacionados a computadores, notebooks, periféricos, hardware e software."
-          },
-          {
-            "tipo": "item",
-            "texto": "Realizar instalação, configuração e manutenção de equipamentos, incluindo computadores, notebooks, impressoras e demais periféricos."
-          },
-          {
-            "tipo": "item",
-            "texto": "Prestar suporte em situações como lentidão, travamentos, falhas de inicialização, problemas de conexão e indisponibilidade de equipamentos."
-          },
-          {
-            "tipo": "item",
-            "texto": "Realizar instalação, configuração, atualização e suporte a softwares e aplicativos corporativos."
-          },
-          {
-            "tipo": "item",
-            "texto": "Apoiar a administração e o controle de licenças de softwares, acompanhando instalações, atualizações e utilização."
-          },
-          {
-            "tipo": "item",
-            "texto": "Configurar e prestar suporte a impressoras, incluindo instalação de drivers e resolução de problemas de impressão."
-          },
-          {
-            "tipo": "item",
-            "texto": "Apoiar os processos de configuração de máquinas, preparação de equipamentos e disponibilização de recursos tecnológicos para os colaboradores."
-          },
-          {
-            "tipo": "item",
-            "texto": "Realizar o controle e acompanhamento dos chamados técnicos, registrando atendimentos, ocorrências e soluções aplicadas."
-          },
-          {
-            "tipo": "item",
-            "texto": "Apoiar o controle de inventário e a gestão dos ativos de TI."
-          },
-          {
-            "tipo": "item",
-            "texto": "Orientar os usuários sobre a utilização adequada dos recursos tecnológicos e boas práticas de segurança da informação."
-          },
-          {
-            "tipo": "item",
-            "texto": "Escalar incidentes de maior complexidade para os níveis superiores de suporte, acompanhando sua resoluçã"
-          }
-        ]
-      },
-      {
-        "titulo": "Requisitos",
-        "blocos": [
-          {
-            "tipo": "item",
-            "texto": "Formação acadêmica:Ensino superior cursando ou completo em Tecnologia da Informação, Análise e Desenvolvimento de Sistemas, Redes de Computadores, Ciência da Computação ou áreas correlatas."
-          },
-          {
-            "tipo": "item",
-            "texto": "Também serão considerados cursos técnicos na área de Tecnologia da Informação."
-          },
-          {
-            "tipo": "item",
-            "texto": "Conhecimentos técnicos:Conhecimentos em manutenção e configuração de computadores e notebooks."
-          },
-          {
-            "tipo": "item",
-            "texto": "Conhecimento em hardware e software."
-          },
-          {
-            "tipo": "item",
-            "texto": "Experiência com instalação e configuração de impressoras e periféricos."
-          },
-          {
-            "tipo": "item",
-            "texto": "Conhecimento em sistemas operacionais Windows."
-          },
-          {
-            "tipo": "item",
-            "texto": "Noções de redes, conectividade e configuração de dispositivos."
-          },
-          {
-            "tipo": "item",
-            "texto": "Conhecimento em instalação, atualização e configuração de softwares."
-          },
-          {
-            "tipo": "item",
-            "texto": "Noções de controle e gerenciamento de licenças de softwares."
-          },
-          {
-            "tipo": "item",
-            "texto": "Conhecimento em suporte técnico presencial e atendimento ao usuário."
-          }
-        ]
-      },
-      {
-        "titulo": "Informações adicionais",
-        "blocos": [
-          {
-            "tipo": "item",
-            "texto": "Modelo de Contratação: CLT Atuação: 100% Presencial - Jaguaré SP 8:00 às 17h30."
-          },
-          {
-            "tipo": "item",
-            "texto": "Vale-alimentação: R$ 289,52 por mês, disponibilizados no cartão PicPay Benefícios."
-          },
-          {
-            "tipo": "item",
-            "texto": "com desconto simbólico de aproximadamente R$ 1,00 por mês."
-          },
-          {
-            "tipo": "item",
-            "texto": "Restaurante interno: refeição subsidiada, com desconto simbólico de aproximadamente R$ 1,00 por mês."
-          },
-          {
-            "tipo": "item",
-            "texto": "Assistência médica: opções de convênio Unimed CNU ou Bradesco Saúde, com custo 100% custeado pelo colaboradorAssistência odontológica: Odontoprev, com custo de R$ 12,00 por vida e possibilidade de inclusão de dependentes."
-          },
-          {
-            "tipo": "item",
-            "texto": "Seguro de vida: ICATU, com 50% do custo pago pela empresa e 50% pelo colaborador."
-          },
-          {
-            "tipo": "item",
-            "texto": "Wellhub: acesso a academias e serviços de bem-estar."
-          },
-          {
-            "tipo": "item",
-            "texto": "Transporte fretado: transfer gratuito entre a Estação a empresa, sem desconto em folha."
-          },
-          {
-            "tipo": "item",
-            "texto": "Estacionamento: gratuito para os colaboradores."
-          },
-          {
-            "tipo": "item",
-            "texto": "Participação nos Lucros e Resultados (PLR): conforme a política da empresa e o atingimento de metas coletivas e individuais."
-          },
-          {
-            "tipo": "item",
-            "texto": "No primeiro ano, o pagamento é proporcional ao mês de admissão."
-          }
-        ]
-      }
-    ]
-  },
-  "12987506": {
-    "fonte": "html",
-    "secoes": [
-      {
-        "titulo": "Responsabilidades",
-        "blocos": [
-          {
-            "tipo": "texto",
-            "texto": "Atuar na célula de SRE (Site Reliability Engineering) e Monitoramento do cliente, realizando o acompanhamento contínuo da saúde e disponibilidade dos ambientes tecnológicos por meio da ferramenta Dynatrace. Garantir a identificação proativa de incidentes, coordenação das ações de mitigação, acionamento das equipes de infraestrutura e aplicações, além do acompanhamento até a resolução definitiva, contribuindo para a estabilidade e continuidade dos serviços de negócio."
-          },
-          {
-            "tipo": "item",
-            "texto": "Monitorar ambientes, aplicações e serviços críticos através da plataforma Dynatrace;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Analisar alertas, eventos e indicadores de observabilidade para identificação de potenciais falhas e degradações;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Realizar abertura, categorização e acompanhamento de incidentes em ferramentas de ITSM;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Atuar na coordenação e condução de salas de crise (War Room) durante incidentes de alta severidade;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Acionar e acompanhar equipes técnicas de Infraestrutura, Aplicações, Banco de Dados, Redes e demais áreas envolvidas na resolução de incidentes;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Garantir o correto registro e documentação de ocorrências, evidências e ações executadas;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Elaborar relatórios operacionais, indicadores de desempenho e dashboards em Power BI;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Realizar acompanhamento da disponibilidade dos sistemas e cumprimento dos SLAs estabelecidos;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Apoiar processos de melhoria contínua relacionados a monitoramento, observabilidade e gestão de incidentes;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Executar análises iniciais para direcionamento adequado das tratativas e escalonamentos necessários."
-          }
-        ]
-      },
-      {
-        "titulo": "Requisitos",
-        "blocos": [
-          {
-            "tipo": "item",
-            "texto": "Conhecimento em monitoramento e operação de ambientes de TI;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Experiência em gestão e acompanhamento de incidentes;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Conhecimento em processos ITIL (Gestão de Eventos, Incidentes e Problemas);"
-          },
-          {
-            "tipo": "item",
-            "texto": "Capacidade de análise de logs, alertas e indicadores de desempenho;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Conhecimento em sistemas operacionais Windows e Linux;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Familiaridade com conceitos de infraestrutura, redes, servidores, aplicações e serviços corporativos;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Conhecimento na utilização de ferramentas de chamados (ITSM);"
-          },
-          {
-            "tipo": "item",
-            "texto": "Vivência com Dynatrace ou outras ferramentas de observabilidade e Application Performance Monitoring (APM);"
-          },
-          {
-            "tipo": "item",
-            "texto": "Noções de automação e scripting (PowerShell, Bash ou Python);"
-          },
-          {
-            "tipo": "item",
-            "texto": "Conhecimento em ferramentas de monitoramento como Zabbix, AppDynamics, Datadog, Grafana ou Splunk;"
-          }
-        ]
-      },
-      {
-        "titulo": "Informações adicionais",
-        "blocos": [
-          {
-            "tipo": "subtitulo",
-            "texto": "Benefícios de um Vitalent:"
-          },
-          {
-            "tipo": "item",
-            "texto": "Vale refeição (Pluxee Benefícios);"
-          },
-          {
-            "tipo": "item",
-            "texto": "Assistência Médica e Assistência Odontológica (extensível aos dependentes);"
-          },
-          {
-            "tipo": "item",
-            "texto": "Auxílio creche;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Seguro de vida;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Previdência Privada;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Dayoff ( 1 dia de folga dentro do mês de aniversário);"
-          },
-          {
-            "tipo": "item",
-            "texto": "Participação de Lucros;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Oferta colaborador exclusiva da Vivo (50% desconto fatura em seu nome), com desconto especial em linha fixa, banda larga e TV;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Descontos em universidades, cursos e extensão;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Parcerias com Sesc e Senai;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Programas de Bem-estar."
-          }
-        ]
-      }
-    ]
-  },
-  "12991634": {
-    "fonte": "html",
-    "secoes": [
-      {
-        "titulo": "Responsabilidades",
-        "blocos": [
-          {
-            "tipo": "texto",
-            "texto": "Geração de"
-          },
-          {
-            "tipo": "texto",
-            "texto": "boletos para demandas escaladas pelo Contact Center;"
-          },
-          {
-            "tipo": "texto",
-            "texto": "Envio de"
-          },
-          {
-            "tipo": "texto",
-            "texto": "documentos e correspondências aos segurados;"
-          },
-          {
-            "tipo": "texto",
-            "texto": "Encaminhamento"
-          },
-          {
-            "tipo": "texto",
-            "texto": "de casos para cobrança quando necessário;"
-          },
-          {
-            "tipo": "texto",
-            "texto": "Suporte no"
-          },
-          {
-            "tipo": "texto",
-            "texto": "envio de apólices via correio;"
-          },
-          {
-            "tipo": "texto",
-            "texto": "Atendimento às"
-          },
-          {
-            "tipo": "texto",
-            "texto": "demandas dos parceiros de afinidades;"
-          },
-          {
-            "tipo": "texto",
-            "texto": "Emissão e"
-          },
-          {
-            "tipo": "texto",
-            "texto": "envio de certificados;"
-          },
-          {
-            "tipo": "texto",
-            "texto": "Tratativa de"
-          },
-          {
-            "tipo": "texto",
-            "texto": "reclamações oriundas dos parceiros de afinidades;"
-          },
-          {
-            "tipo": "texto",
-            "texto": "Apoio às"
-          },
-          {
-            "tipo": "texto",
-            "texto": "atividades administrativas do Backoffice Vida."
-          },
-          {
-            "tipo": "texto",
-            "texto": "Atuação em processos de cancelamento de seguros de vida."
-          }
-        ]
-      },
-      {
-        "titulo": "Requisitos",
-        "blocos": [
-          {
-            "tipo": "item",
-            "texto": "Graduação completa ou em andamento;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Vivência no setor de seguros será um diferencial;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Experiência em atendimento digital (WhatsApp, chat e e-mail);"
-          },
-          {
-            "tipo": "item",
-            "texto": "Conhecimento em Pacote Office;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Disponibilidade em trabalhar no modelo híbrido (3x no escritório e 2x Home office)."
-          }
-        ]
-      },
-      {
-        "titulo": "Informações adicionais",
-        "blocos": [
-          {
-            "tipo": "texto",
-            "texto": "O nosso Jeito Tokio de Ser reforça uma Cultura que valoriza quem você realmente é! Aqui os nossos Resolvedores são Protagonistas de suas carreiras, e para dar aquela \"mãozinha\" no dia a dia, compartilhamos os nossos benefícios:"
-          },
-          {
-            "tipo": "texto",
-            "texto": "🩺 Cuidado com a saúde e bem-estar a gente vê por aqui:"
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "Assistência Médica"
-          },
-          {
-            "tipo": "texto",
-            "texto": ","
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "Assistência Odontológica, Auxílio Farmácia"
-          },
-          {
-            "tipo": "texto",
-            "texto": "e o nosso queridinho"
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "Espaço Saúde"
-          },
-          {
-            "tipo": "texto",
-            "texto": "que conta com uma equipe multidisciplinar de Médicos, Fisioterapeutas, Fonoaudiólogo e Enfermeiros à sua inteira disposição;"
-          },
-          {
-            "tipo": "texto",
-            "texto": "🏋️‍♂️E para o autocuidado ficar em dia, nada melhor do que contar com"
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "Gympass, Ginástica Laboral"
-          },
-          {
-            "tipo": "texto",
-            "texto": "e"
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "Quick Massage"
-          },
-          {
-            "tipo": "texto",
-            "texto": "!"
-          },
-          {
-            "tipo": "texto",
-            "texto": "🛒🍕Ah! Tem"
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "Vale Refeição"
-          },
-          {
-            "tipo": "texto",
-            "texto": "e"
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "Vale Alimentação"
-          },
-          {
-            "tipo": "texto",
-            "texto": ", e o melhor:"
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "13º Cesta Alimentação"
-          },
-          {
-            "tipo": "texto",
-            "texto": "todo ano!"
-          },
-          {
-            "tipo": "texto",
-            "texto": "👨‍👩‍👧‍👧 Aqui, sua família também é muito importante pra gente, por isso, oferecemos um"
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "Programa de Gestante"
-          },
-          {
-            "tipo": "texto",
-            "texto": "para as mamães e esposas dos nossos Resolvedores, entrega de"
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "Kit Bebê"
-          },
-          {
-            "tipo": "texto",
-            "texto": ","
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "Licença Maternidade"
-          },
-          {
-            "tipo": "texto",
-            "texto": "e"
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "Paternidade estendida,"
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "Auxílio Creche/Babá, Assistente Social, Seguro de Vida"
-          },
-          {
-            "tipo": "texto",
-            "texto": "e"
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "Assistência Funeral"
-          },
-          {
-            "tipo": "texto",
-            "texto": ";"
-          },
-          {
-            "tipo": "texto",
-            "texto": "🚌 Sua ida e vinda está garantida com o nosso"
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "Vale Transporte"
-          },
-          {
-            "tipo": "texto",
-            "texto": "com desconto diferenciado;"
-          },
-          {
-            "tipo": "texto",
-            "texto": "💰 E o seu futuro ficará mais tranquilo com a nossa"
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "Previdência Privada"
-          },
-          {
-            "tipo": "texto",
-            "texto": "!"
-          },
-          {
-            "tipo": "texto",
-            "texto": "🚙 Já para aproveitar o momento presente, que tal usufruir"
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "dos nossos seguros"
-          },
-          {
-            "tipo": "texto",
-            "texto": ", com preço especial para os Resolvedores, e da nossa plataforma de descontos, o"
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "Tokio Indica"
-          },
-          {
-            "tipo": "texto",
-            "texto": "."
-          },
-          {
-            "tipo": "texto",
-            "texto": "🎁 E para curtir e comemorar, temos o"
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "Day off de Aniversário"
-          },
-          {
-            "tipo": "texto",
-            "texto": "e folgas por"
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "Tempo de Casa"
-          },
-          {
-            "tipo": "texto",
-            "texto": ", a partir de 5 anos!"
-          },
-          {
-            "tipo": "texto",
-            "texto": "📚 Agora se você quer dar um \"up\" no seu desenvolvimento profissional e pessoal, aproveite o"
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "Incentivo Educacional"
-          },
-          {
-            "tipo": "texto",
-            "texto": "e todo o conteúdo oferecido pela nossa"
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "Universidade Corporativa"
-          },
-          {
-            "tipo": "texto",
-            "texto": "."
-          },
-          {
-            "tipo": "texto",
-            "texto": "🥇A valorização dos nossos Resolvedores também é incentivada por nossos"
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "Programas de Reconhecimento"
-          },
-          {
-            "tipo": "texto",
-            "texto": ","
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "Recrutamento Interno"
-          },
-          {
-            "tipo": "texto",
-            "texto": "e uma"
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "PLR mega atrativa!🤑"
-          },
-          {
-            "tipo": "texto",
-            "texto": "Acreditamos na diversidade como motor da"
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "#Inovação"
-          },
-          {
-            "tipo": "texto",
-            "texto": "! Por isso, não fazemos distinção de cor, nacionalidade, idade, identidade de gênero, se há algum tipo de deficiência ou não. O que realmente importa é ter gente apaixonada pelo que faz e que \"joga junto\". O nosso Jeito Tokio de Ser é plural e a contribuição de cada um fortalece o nosso Clima de trabalho e nos faz ser uma das Melhores Empresas para Trabalhar no Brasil!"
-          },
-          {
-            "tipo": "texto",
-            "texto": "Venha fazer parte do nosso time!"
-          }
-        ]
-      }
-    ]
-  },
   "12998094": {
     "fonte": "html",
     "secoes": [
@@ -2523,197 +1859,6 @@
           {
             "tipo": "texto",
             "texto": "Atenção: Não respondemos a mensagens via LinkedIn ou recebemos currículos por outros canais de comunicação, centralizamos todas as comunicações na Gupy para garantir um contato mais eficiente e um melhor gerenciamento."
-          }
-        ]
-      }
-    ]
-  },
-  "12765265": {
-    "fonte": "html",
-    "secoes": [
-      {
-        "titulo": "Responsabilidades",
-        "blocos": [
-          {
-            "tipo": "item",
-            "texto": "Atuar em procedimentos"
-          },
-          {
-            "tipo": "texto",
-            "texto": "licitatórios para o fornecimento de bens e serviços, bem como para a outorga de"
-          },
-          {
-            "tipo": "texto",
-            "texto": "concessões sob as diversas formas de contratação;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Atuar na modelagem e na"
-          },
-          {
-            "tipo": "texto",
-            "texto": "elaboração dos estudos da viabilidade de delegação de projetos de"
-          },
-          {
-            "tipo": "texto",
-            "texto": "Infraestrutura;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Auxiliar na gestão de"
-          },
-          {
-            "tipo": "texto",
-            "texto": "concessões de bens e serviços públicos, incluindo saneamento, estacionamentos"
-          },
-          {
-            "tipo": "texto",
-            "texto": "públicos, parques, iluminação pública, transportes (metroferroviário,"
-          },
-          {
-            "tipo": "texto",
-            "texto": "ferroviário, rodoviário, aéreo e portos) e gás;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Apoio em projetos de"
-          },
-          {
-            "tipo": "texto",
-            "texto": "energia elétrica, bem como de geração distribuída."
-          }
-        ]
-      },
-      {
-        "titulo": "Requisitos",
-        "blocos": [
-          {
-            "tipo": "item",
-            "texto": "Graduação superior completa em Direito;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Experiência profissional (preferencialmente em escritório) em projetos de Infraestrutura sob a ótica de direito público;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Inglês avançado/ fluente."
-          }
-        ]
-      },
-      {
-        "titulo": "Informações adicionais",
-        "blocos": [
-          {
-            "tipo": "item",
-            "texto": "Variável anual;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Assistência médica e odontológica;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Wellhub;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Zenklub;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Estacionamento;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Iniciativas de desenvolvimento e treinamento."
-          }
-        ]
-      }
-    ]
-  },
-  "13021356": {
-    "fonte": "texto",
-    "secoes": [
-      {
-        "titulo": "Responsabilidades",
-        "blocos": [
-          {
-            "tipo": "item",
-            "texto": "📝 Como vai ser o seu dia a dia?"
-          },
-          {
-            "tipo": "item",
-            "texto": "Desenvolvimento de interfaces: Criar e manter telas e componentes reutilizáveis utilizando React."
-          },
-          {
-            "tipo": "item",
-            "texto": "Integração com APIs: Consumir APIs REST para conectar o front-end aos serviços de back-end."
-          },
-          {
-            "tipo": "item",
-            "texto": "Fidelidade visual: Implementar layouts responsivos a partir de protótipos criados pelo time de UX e Design."
-          },
-          {
-            "tipo": "item",
-            "texto": "Manutenção e qualidade: Investigar e corrigir bugs, além de apoiar em melhorias de usabilidade e performance."
-          },
-          {
-            "tipo": "item",
-            "texto": "Colaboração: Participar de code reviews (recebendo e dando feedbacks) e das cerimônias ágeis da equipe."
-          },
-          {
-            "tipo": "item",
-            "texto": "Requisitos e qualificações💡 Se liga no que precisa ter/saber"
-          },
-          {
-            "tipo": "item",
-            "texto": "Base sólida em HTML5, CSS3 e JavaScript (ES6+)."
-          },
-          {
-            "tipo": "item",
-            "texto": "Experiência prática com React (seja em empregos anteriores, estágios, projetos acadêmicos ou portfólio)."
-          },
-          {
-            "tipo": "item",
-            "texto": "Conhecimento em consumo de APIs REST e manipulação de dados em JSON."
-          },
-          {
-            "tipo": "item",
-            "texto": "Familiaridade com versionamento de código utilizando Git (GitHub/GitLab)."
-          },
-          {
-            "tipo": "item",
-            "texto": "Boa comunicação, proatividade e vontade de aprender em equipe."
-          },
-          {
-            "tipo": "item",
-            "texto": "DiferenciaisConhecimento em back-end com Ruby e Ruby on Rails, incluindo desenvolvimento de APIs RESTful, SQL e bancos de dados relacionais."
-          },
-          {
-            "tipo": "item",
-            "texto": "Conhecimento em TypeScript."
-          },
-          {
-            "tipo": "item",
-            "texto": "Noções de testes automatizados (Jest, React Testing Library) e TDD."
-          },
-          {
-            "tipo": "item",
-            "texto": "Familiaridade com GraphQL ou frameworks como Next.js."
-          },
-          {
-            "tipo": "item",
-            "texto": "Vivência com ferramentas de prototipação (como Figma)."
-          }
-        ]
-      },
-      {
-        "titulo": "Informações adicionais",
-        "blocos": [
-          {
-            "tipo": "item",
-            "texto": "Informações adicionais:Modelo de Trabalho: Híbrido (2x Presencial e 3x remoto)Jornada: 7h30/diaRegime de Contratação: CLTLocal: Pinheiros/SP"
           }
         ]
       }
@@ -8105,6 +7250,442 @@
           {
             "tipo": "item",
             "texto": "Informações adicionais"
+          }
+        ]
+      }
+    ]
+  },
+  "13028965": {
+    "fonte": "html",
+    "secoes": [
+      {
+        "titulo": "Responsabilidades",
+        "blocos": [
+          {
+            "tipo": "subtitulo",
+            "texto": "Responsabilidades e atribuições"
+          },
+          {
+            "tipo": "texto",
+            "texto": "💻 O que você vai fazer por aqui?"
+          },
+          {
+            "tipo": "item",
+            "texto": "Prestar suporte técnico presencial aos usuários, identificando e solucionando incidentes;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Administrar e prestar suporte a ambientes Windows Server e Linux;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Realizar debugging e troubleshooting de sistemas, processos e serviços;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Administrar serviços de infraestrutura Microsoft, como AD, DHCP, DNS, GPO, WDS e WSUS;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Gerenciar permissões de acesso, recursos NTFS e Shadow Copy;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Atuar na administração e manutenção de ambientes virtualizados;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Realizar atividades de instalação, configuração e manutenção de redes;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Diagnosticar problemas relacionados à conectividade, firewalls, VPNs, roteadores e switches;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Acompanhar rotinas de backup e realizar procedimentos de restauração;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Prestar suporte a ambientes de armazenamento, RAID e Storage;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Atuar na resolução de problemas relacionados a serviços de mensageria e DNS;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Identificar oportunidades de melhorias no ambiente tecnológico do cliente;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Buscar soluções preventivas e definitivas, contribuindo para a redução de incidentes recorrentes."
+          },
+          {
+            "tipo": "texto",
+            "texto": "Requisitos e qualificações"
+          },
+          {
+            "tipo": "texto",
+            "texto": "🔎 O que buscamos em você?"
+          },
+          {
+            "tipo": "item",
+            "texto": "Formação técnica, tecnólogo ou graduação, cursando ou concluída, em Redes de Computadores, Tecnologia da Informação ou áreas correlatas;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Experiência com suporte técnico ao usuário final;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimentos avançados em infraestrutura de TI;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimento em administração de sistemas operacionais Windows Client, Windows Server e Linux;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Experiência em debugging e troubleshooting;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimento em Active Directory, DHCP, DNS, GPO, WDS, WSUS, Shadow Copy e permissões NTFS;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimento em Cluster e NLB;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Experiência com ferramentas de virtualização, como VMware, Hyper-V e Proxmox;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimento em instalação, configuração e manutenção de redes;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimento em firewalls, como SonicWall e FortiGate, incluindo regras de acesso, VPN SSL e IPSec;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimento em roteadores e switches;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimento em ferramentas de backup, como Windows Server Backup, Backup Exec, Arcserve e Cobian, incluindo rotinas e restauração;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimento em tecnologias de armazenamento, RAID e Storage;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimento em serviços de mensageria e DNS aplicados a e-mail e internet."
+          }
+        ]
+      },
+      {
+        "titulo": "Requisitos",
+        "blocos": [
+          {
+            "tipo": "texto",
+            "texto": "🧠"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Para dar match com a gente, é importante que você tenha:"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Comunicação assertiva:"
+          },
+          {
+            "tipo": "texto",
+            "texto": "facilidade para se comunicar de forma clara, profissional e objetiva, tanto verbalmente quanto por escrito;"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Proatividade:"
+          },
+          {
+            "tipo": "texto",
+            "texto": "capacidade de antecipar necessidades e identificar oportunidades de melhoria;"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Senso de urgência:"
+          },
+          {
+            "tipo": "texto",
+            "texto": "agilidade na resolução de incidentes, considerando a criticidade do ambiente hospitalar;"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Organização e responsabilidade:"
+          },
+          {
+            "tipo": "texto",
+            "texto": "comprometimento com demandas, prioridades e prazos;"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Raciocínio lógico e capacidade analítica:"
+          },
+          {
+            "tipo": "texto",
+            "texto": "habilidade para investigar problemas e identificar suas causas;"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Curiosidade e aprendizado contínuo:"
+          },
+          {
+            "tipo": "texto",
+            "texto": "interesse em novas tecnologias e soluções que vão além do óbvio;"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Resiliência:"
+          },
+          {
+            "tipo": "texto",
+            "texto": "capacidade de atuar diante de situações desafiadoras e demandas críticas;"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Foco no cliente:"
+          },
+          {
+            "tipo": "texto",
+            "texto": "postura consultiva, empatia e compromisso com a qualidade do atendimento."
+          }
+        ]
+      },
+      {
+        "titulo": "Informações adicionais",
+        "blocos": [
+          {
+            "tipo": "subtitulo",
+            "texto": "Informações adicionais"
+          },
+          {
+            "tipo": "texto",
+            "texto": "📍 Local de trabalho"
+          },
+          {
+            "tipo": "item",
+            "texto": "Região do Cambuci e Vila Mariana, São Paulo/SP;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Modelo de atuação presencial, alocado em cliente;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Segmento do cliente: hospitalar."
+          }
+        ]
+      }
+    ]
+  },
+  "13030484": {
+    "fonte": "texto",
+    "secoes": [
+      {
+        "titulo": "Responsabilidades",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Apoiar a operação e a sustentação dos ambientes de redes e segurança de redes"
+          },
+          {
+            "tipo": "item",
+            "texto": "Monitorar a disponibilidade, o desempenho e os eventos dos serviços e equipamentos"
+          },
+          {
+            "tipo": "item",
+            "texto": "Realizar análises iniciais de incidentes de conectividade, firewall, VPN, DNS e balanceamento de carga"
+          },
+          {
+            "tipo": "item",
+            "texto": "Executar testes e diagnósticos utilizando logs, métricas e ferramentas de análise de rede"
+          },
+          {
+            "tipo": "item",
+            "texto": "Apoiar configurações de menor complexidade em switches, firewalls, balanceadores e serviços de rede"
+          },
+          {
+            "tipo": "item",
+            "texto": "Auxiliar na criação, revisão e validação de regras de firewall e controles de acesso"
+          },
+          {
+            "tipo": "item",
+            "texto": "Apoiar a administração de endereçamento IP, VLANs, rotas, DNS, DHCP, NTP e IPAM"
+          },
+          {
+            "tipo": "item",
+            "texto": "Participar de atividades relacionadas a links de internet, parceiros, datacenters e nuvens públicas"
+          },
+          {
+            "tipo": "item",
+            "texto": "Atender requisições e participar de mudanças, seguindo os processos e procedimentos estabelecidos"
+          },
+          {
+            "tipo": "item",
+            "texto": "Manter atualizadas as documentações técnicas, topologias e procedimentos operacionais"
+          },
+          {
+            "tipo": "item",
+            "texto": "Trabalhar de forma colaborativa com outros profissionais, fornecedores e áreas de tecnologia"
+          },
+          {
+            "tipo": "item",
+            "texto": "Identificar oportunidades de melhoria e automação das atividades operacionais."
+          }
+        ]
+      },
+      {
+        "titulo": "Requisitos",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Ensino superior cursando ou concluído em Redes de Computadores ou áreas relacionadas"
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimentos básicos de redes TCP/IP e modelo OSI"
+          },
+          {
+            "tipo": "item",
+            "texto": "Noções de endereçamento IP, sub-redes, VLANs, switching e routing"
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimentos básicos de protocolos e serviços como DNS, DHCP, NTP, HTTP/HTTPS, ICMP e SNMP"
+          },
+          {
+            "tipo": "item",
+            "texto": "Noções de firewall, regras de acesso, NAT e VPN"
+          },
+          {
+            "tipo": "item",
+            "texto": "Entendimento básico dos conceitos de segurança e segmentação de redes"
+          },
+          {
+            "tipo": "item",
+            "texto": "Capacidade de utilizar ferramentas como ping, traceroute, nslookup ou equivalentes"
+          },
+          {
+            "tipo": "item",
+            "texto": "Interesse em aprender diferentes tecnologias de conectividade e segurança"
+          },
+          {
+            "tipo": "item",
+            "texto": "Disponibilidade para trabalhar de forma colaborativa em um ambiente dinâmico e de missão crítica."
+          },
+          {
+            "tipo": "item",
+            "texto": "Será um diferencial"
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimento em equipamentos Cisco, incluindo switches e roteadores"
+          },
+          {
+            "tipo": "item",
+            "texto": "Contato com firewalls Check Point ou Palo Alto Networks"
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimento básico em balanceadores F5 BIG-IP"
+          },
+          {
+            "tipo": "item",
+            "texto": "Contato com soluções de DNS e IPAM, como Infoblox"
+          },
+          {
+            "tipo": "item",
+            "texto": "Noções de redes em AWS ou Microsoft Azure"
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimento básico de Wireshark e análise de tráfego"
+          },
+          {
+            "tipo": "item",
+            "texto": "Noções de Linux"
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimento inicial em Python, Ansible, APIs ou infraestrutura como código"
+          },
+          {
+            "tipo": "item",
+            "texto": "Familiaridade com Jira, Confluence, ITIL ou processos de gestão de incidentes e mudanças"
+          },
+          {
+            "tipo": "item",
+            "texto": "Cursos, projetos acadêmicos, laboratórios próprios ou certificações como Cisco CCST Networking, Cisco CCNA ou equivalentes."
+          }
+        ]
+      },
+      {
+        "titulo": "Informações adicionais",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "No Centro Administrativo Sicredi (CAS) para as posições nas áreas de negócio adotamos o formato de trabalho híbrido que se consolidou em 3 dias presenciais, na Sede da empresa, localizada na Av."
+          },
+          {
+            "tipo": "item",
+            "texto": "Assis Brasil, 3940, São Sebastião, Porto Alegre/RS e 2 dias em teletrabalho."
+          },
+          {
+            "tipo": "item",
+            "texto": "Nas posições da área Tech adotamos o formato de teletrabalho.____________________________________________________No Sicredi você vai ter:14º e 15º salários fixos"
+          },
+          {
+            "tipo": "item",
+            "texto": "Participações nos Resultados (conforme a senioridade)"
+          },
+          {
+            "tipo": "item",
+            "texto": "Plano de Saúde e Odontológico sem coparticipação,Programas de bem-estar com Wellhub (antiga Gympass), Nutrição, Psicologia, Laboral, Massagem, Grupo de corrida e academia local"
+          },
+          {
+            "tipo": "item",
+            "texto": "Vale Alimentação e Vale Refeição – com flexibilidade de % nos cartões VA/VR, sem coparticipação"
+          },
+          {
+            "tipo": "item",
+            "texto": "Licença maternidade e paternidade estendida"
+          },
+          {
+            "tipo": "item",
+            "texto": "Auxílio creche ou babá para crianças até 6 anos e 11 meses"
+          },
+          {
+            "tipo": "item",
+            "texto": "Auxílio para filhos com deficiência, sem limite de idade"
+          },
+          {
+            "tipo": "item",
+            "texto": "Seguro de vida,Previdência Privada até 8% do salário"
+          },
+          {
+            "tipo": "item",
+            "texto": "Plataforma de Treinamentos – Sicredi Aprende, com diversos cursos"
+          },
+          {
+            "tipo": "item",
+            "texto": "Carga horária de 40h semanais – Utilizando sistema de banco de horas"
+          },
+          {
+            "tipo": "item",
+            "texto": "Auxílio Teletrabalho (exceto para posições com atuação 100% presenciais)."
           }
         ]
       }
