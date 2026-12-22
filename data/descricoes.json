@@ -1,287 +1,4 @@
 {
-  "12998094": {
-    "fonte": "html",
-    "secoes": [
-      {
-        "titulo": "Responsabilidades",
-        "blocos": [
-          {
-            "tipo": "texto",
-            "texto": "Estamos em busca de um profissional para atuar com suporte técnico de TI, prestando atendimento aos usuários e garantindo o bom funcionamento de equipamentos, sistemas e recursos tecnológicos."
-          },
-          {
-            "tipo": "texto",
-            "texto": "."
-          }
-        ]
-      },
-      {
-        "titulo": "Requisitos",
-        "blocos": [
-          {
-            "tipo": "subtitulo",
-            "texto": "Principais responsabilidades"
-          },
-          {
-            "tipo": "item",
-            "texto": "Prestar suporte técnico aos usuários em demandas de hardware e software;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Realizar instalação, configuração e manutenção de computadores e equipamentos;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Instalar e configurar impressoras e periféricos;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Prestar suporte a ferramentas de navegação na internet, correio eletrônico e aplicativos corporativos;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Apoiar na utilização do pacote Microsoft Office;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Realizar configurações básicas de rede e conectividade;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Instalar, configurar e atualizar softwares, antivírus e sistemas;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Identificar problemas técnicos, realizar diagnósticos e encaminhar chamados quando necessário."
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "Requisitos e qualificações"
-          },
-          {
-            "tipo": "item",
-            "texto": "Ensino Médio completo;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Experiência mínima de 1 ano comprovada em CTPS;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Conhecimento em microinformática e ferramentas de navegação na internet, como Internet Explorer, Mozilla Firefox, Opera e Google Chrome;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Conhecimento no pacote Microsoft Office;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Conhecimento básico em redes de computadores;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Conhecimento em instalação, configuração e utilização de correio eletrônico, antivírus, softwares, aplicativos e sistemas;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Conhecimento em instalação e configuração de impressoras;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Boa comunicação verbal e escrita, com clareza, objetividade e correção gramatical."
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "Perfil desejado"
-          },
-          {
-            "tipo": "texto",
-            "texto": "Profissional organizado, proativo, com boa comunicação, capacidade de resolução de problemas e facilidade para atendimento ao usuário."
-          }
-        ]
-      },
-      {
-        "titulo": "Informações adicionais",
-        "blocos": [
-          {
-            "tipo": "texto",
-            "texto": "🍛 Vale-alimentação ou vale-refeição;"
-          },
-          {
-            "tipo": "texto",
-            "texto": "👨🏼‍🎓 Desconto em cursos, universidades e instituições de idiomas;"
-          },
-          {
-            "tipo": "texto",
-            "texto": "📚 Academia Stefanini — plataforma com cursos on-line, gratuitos, atualizados e com certificado;"
-          },
-          {
-            "tipo": "texto",
-            "texto": "🗣 Mentoring;"
-          },
-          {
-            "tipo": "texto",
-            "texto": "💉 Clube de vantagens para consultas e exames;"
-          },
-          {
-            "tipo": "texto",
-            "texto": "🏥 Assistência médica;"
-          },
-          {
-            "tipo": "texto",
-            "texto": "🦷 Assistência odontológica;"
-          },
-          {
-            "tipo": "texto",
-            "texto": "💰 Clube de vantagens e descontos nos melhores estabelecimentos;"
-          },
-          {
-            "tipo": "texto",
-            "texto": "🛫 Clube de viagens;"
-          },
-          {
-            "tipo": "texto",
-            "texto": "🐶 Convênio para pets."
-          }
-        ]
-      }
-    ]
-  },
-  "12952215": {
-    "fonte": "texto",
-    "secoes": [
-      {
-        "titulo": "Responsabilidades",
-        "blocos": [
-          {
-            "tipo": "item",
-            "texto": "Responder e documentar as solicitações de suporte iniciadas pelos usuários dos clientes no sistema administrativo"
-          },
-          {
-            "tipo": "item",
-            "texto": "Classificar os pedidos de acordo com a urgência baseando-se nas diretrizes do cliente e incluí-los na sequência de atendimento"
-          },
-          {
-            "tipo": "item",
-            "texto": "Comunicar ao cliente caso o pedido não faça parte dos serviços acordados e instruir sobre os próximos passos"
-          },
-          {
-            "tipo": "item",
-            "texto": "Realizar o atendimento telefônico ou via acesso remoto, seguindo os procedimentos estabelecidos, para entregar uma solução completa e satisfatória"
-          },
-          {
-            "tipo": "item",
-            "texto": "Resolver problemas relacionados a acessos não autorizados, malwares e reinstalação de programas"
-          },
-          {
-            "tipo": "item",
-            "texto": "Processar e direcionar pedidos referentes a questões de telecomunicações, falhas de infraestrutura, demandas de serviços, danos em equipamentos, recuperação de dados e outras situações que exijam presença física"
-          },
-          {
-            "tipo": "item",
-            "texto": "Oferecer auxílio aos usuários sobre a utilização dos softwares instalados e registrados no sistema dos clientes"
-          },
-          {
-            "tipo": "item",
-            "texto": "Assegurar o conhecimento e a aderência às métricas contratuais acordadas com os clientes"
-          },
-          {
-            "tipo": "item",
-            "texto": "Concluir os atendimentos resolvidos pelo Service Desk, registrando os detalhes da solução no software de gestão de pedidos"
-          },
-          {
-            "tipo": "item",
-            "texto": "Executar atividades afins ou que tenham relação com as mencionadas."
-          },
-          {
-            "tipo": "item",
-            "texto": "Conhecer os aspectos e impactos ambientais relacionados às suas atividades, bem como aplicar as práticas sustentáveis estabelecidas pela empresa e sugerir, quando possível, ideias visando à melhoria do desempenho do SGI."
-          },
-          {
-            "tipo": "item",
-            "texto": "Identificar e implementar ações no que tange a sustentabilidade, nas atividades advindas da área."
-          }
-        ]
-      },
-      {
-        "titulo": "Requisitos",
-        "blocos": [
-          {
-            "tipo": "item",
-            "texto": "Formação Técnica em Eletrônica, Técnico em Informática, Processamento de Dados e/ou"
-          },
-          {
-            "tipo": "item",
-            "texto": "Indispensável: Sistema de redes Conhecimento de aplicações e dispositivos móveis."
-          },
-          {
-            "tipo": "item",
-            "texto": "Conhecimento de ferramentas de gerenciamento de chamados."
-          },
-          {
-            "tipo": "item",
-            "texto": "Desejável: Inglês avançado 01 a 03 anosInformações adicionaisSimpress para todos: acreditamos que o sucesso do nosso negócio está na diversidade das nossas pessoas, em suas experiências, conhecimentos, culturas, gêneros, etnias, religiões, pessoas com deficiência e todo tipo de pluralidade."
-          },
-          {
-            "tipo": "item",
-            "texto": "Todas as nossas vagas são abertas a todos e todas."
-          },
-          {
-            "tipo": "item",
-            "texto": "Você se conecta com nossa cultura?"
-          },
-          {
-            "tipo": "item",
-            "texto": "Então, vem fazer parte do nosso time de Simlovers!"
-          },
-          {
-            "tipo": "item",
-            "texto": "✨ Confira os benefícios que fazem parte dessa jornada 💰 Participação nos Resultados (PLR): Reconhecimento acima da média do mercado, valorizando as conquistas construídas juntos."
-          },
-          {
-            "tipo": "item",
-            "texto": "💙 Saúde e Bem-estar 🏥 Assistência médica e odontológica para colaboradores e dependentes"
-          },
-          {
-            "tipo": "item",
-            "texto": "📲 Telemedicina sem coparticipação"
-          },
-          {
-            "tipo": "item",
-            "texto": "🧠 Programas de Saúde Mental e Alimentação Saudável"
-          },
-          {
-            "tipo": "item",
-            "texto": "🏋️ Wellhub e TotalPass"
-          },
-          {
-            "tipo": "item",
-            "texto": "🍽️ Vale-refeição ou Alimentação"
-          },
-          {
-            "tipo": "item",
-            "texto": "🎂 Day Off de Aniversário."
-          },
-          {
-            "tipo": "item",
-            "texto": "👨‍👩‍👧 Família: Programa Empresa Cidadã, com licença-maternidade de 180 dias e licença-paternidade de 20 dias."
-          },
-          {
-            "tipo": "item",
-            "texto": "🎓 Desenvolvimento: Sim Universidade, nossa universidade corporativa com cursos e trilhas que estimulam o aprendizado contínuo e o crescimento profissional"
-          },
-          {
-            "tipo": "item",
-            "texto": "Parcerias educacionais com instituições de ensino reconhecidas."
-          },
-          {
-            "tipo": "item",
-            "texto": "🤝 Programa de Indicações: Aqui, boas indicações para trabalhar com a gente são reconhecidas."
-          }
-        ]
-      }
-    ]
-  },
   "12951122": {
     "fonte": "texto",
     "secoes": [
@@ -389,191 +106,6 @@
           {
             "tipo": "item",
             "texto": "Acesse a nossa página:Hitss - Trabalhe Conoscohttps://globalhitss.gupy.io/https://www.hitss.com/br/https://www.hitss.com/politicas/Importante: Todas as nossas vagas são elegíveis para profissionais com deficiência, equidade de gênero e raça/ etnia."
-          }
-        ]
-      }
-    ]
-  },
-  "13000380": {
-    "fonte": "texto",
-    "secoes": [
-      {
-        "titulo": "Responsabilidades",
-        "blocos": [
-          {
-            "tipo": "item",
-            "texto": "Requerimento: Conhecimento em tecnologia e aplicativos da Samsung desenvolvidos para celulares, TV e notebooks."
-          },
-          {
-            "tipo": "item",
-            "texto": "Boa comunicação, saber trabalha em equipe, organização, escrita e postura."
-          },
-          {
-            "tipo": "item",
-            "texto": "Descrição - Nível 2 para tratativa de casos em que a operação esteja em dúvida, realizando interação entre as áreas através de escalonamento pela ferramenta de Apps e Paymobi e/ou por e-mail."
-          },
-          {
-            "tipo": "item",
-            "texto": "Achou interessante?"
-          },
-          {
-            "tipo": "item",
-            "texto": "Venha fazer parte do nosso Time!!"
-          },
-          {
-            "tipo": "item",
-            "texto": "🙌Esperamos por você. ❤️#OneAtento#VemPraAtento #LI-Responsabilidades e atribuições"
-          }
-        ]
-      },
-      {
-        "titulo": "Requisitos",
-        "blocos": [
-          {
-            "tipo": "item",
-            "texto": "Ensino superior cursando ou completo nas áreas de Tecnologia da Informação, Sistemas de Informação, Redes, Ciência da Computação ou afins."
-          },
-          {
-            "tipo": "item",
-            "texto": "Experiência com atendimento ao cliente e suporte técnico."
-          },
-          {
-            "tipo": "item",
-            "texto": "Conhecimento em dispositivos móveis (tablets e smartphones) e conceitos de segurança da informação."
-          },
-          {
-            "tipo": "item",
-            "texto": "DiferenciaisExperiência com suporte a ambientes corporativos."
-          },
-          {
-            "tipo": "item",
-            "texto": "Conhecimento em soluções de segurança para dispositivos móveis."
-          },
-          {
-            "tipo": "item",
-            "texto": "Perfil desejadoBoa comunicação verbal e escrita."
-          },
-          {
-            "tipo": "item",
-            "texto": "Capacidade analítica e resolução de problemas."
-          },
-          {
-            "tipo": "item",
-            "texto": "Organização e foco no cliente."
-          },
-          {
-            "tipo": "item",
-            "texto": "Facilidade para atuar em ambiente dinâmico e multicultural."
-          },
-          {
-            "tipo": "item",
-            "texto": "Ensino superior completo ou cursando"
-          },
-          {
-            "tipo": "item",
-            "texto": "Tempo mínimo de movimentação de Cargo/"
-          }
-        ]
-      },
-      {
-        "titulo": "Salário",
-        "blocos": [
-          {
-            "tipo": "item",
-            "texto": "04 meses"
-          },
-          {
-            "tipo": "item",
-            "texto": "Proatividade e senso de urgência."
-          },
-          {
-            "tipo": "item",
-            "texto": "Organização e atenção aos detalhes."
-          },
-          {
-            "tipo": "item",
-            "texto": "Responsabilidade e comprometimento com a qualidade do atendimento."
-          },
-          {
-            "tipo": "item",
-            "texto": "Capacidade de análise e resolução de problemas."
-          },
-          {
-            "tipo": "item",
-            "texto": "Empatia e foco na experiência do cliente."
-          },
-          {
-            "tipo": "item",
-            "texto": "Resiliência para atuar em situações de pressão."
-          },
-          {
-            "tipo": "item",
-            "texto": "Capacidade de trabalhar em equipe e colaborar com diferentes áreas."
-          },
-          {
-            "tipo": "item",
-            "texto": "Adaptabilidade para lidar com diferentes perfis de clientes e cenários técnicos."
-          },
-          {
-            "tipo": "item",
-            "texto": "Boa comunicação e escrita"
-          },
-          {
-            "tipo": "item",
-            "texto": "Facilidade para análise e resolução de dúvidas operacionais e suporte"
-          },
-          {
-            "tipo": "item",
-            "texto": "Já ter atuado com atendimento (VOZ + CHAT E-MAIL)"
-          },
-          {
-            "tipo": "item",
-            "texto": "Conhecimentos intermediário em Pacote Office"
-          },
-          {
-            "tipo": "item",
-            "texto": "Competência: Igual ou maior que 100 (Good Performer)"
-          },
-          {
-            "tipo": "item",
-            "texto": "Absenteísmo: <"
-          },
-          {
-            "tipo": "item",
-            "texto": "ABS media dos 3 últimos meses igual ou inferior <4%."
-          },
-          {
-            "tipo": "item",
-            "texto": "Nota de Qualidade: >85 (maior que 85)"
-          },
-          {
-            "tipo": "item",
-            "texto": "Sem ocorrência de Medida Disciplinar nos últimos 3 meses"
-          }
-        ]
-      },
-      {
-        "titulo": "Informações adicionais",
-        "blocos": [
-          {
-            "tipo": "item",
-            "texto": "Inscrições até 13/12SalárioR$ 2.100,00Horários de Trabalho﻿09:00 às 18:00Jornada de Trabalho200h mês | Escala 5x2 com folgas aos sábados e domingos."
-          },
-          {
-            "tipo": "item",
-            "texto": "A operação não para de funcionar em feriados e períodos festivos."
-          },
-          {
-            "tipo": "item",
-            "texto": "Local de Trabalho (PRESENCIAL): R."
-          },
-          {
-            "tipo": "item",
-            "texto": "Av."
-          },
-          {
-            "tipo": "item",
-            "texto": "João Carlos da Silva Borges, 1240, lote 19 a 31, Vila Cruzeiro, São Paulo/SP, CEP. 04726-002"
           }
         ]
       }
@@ -2542,171 +2074,6 @@
           {
             "tipo": "item",
             "texto": "Programas de Bem-estar."
-          }
-        ]
-      }
-    ]
-  },
-  "13031533": {
-    "fonte": "texto",
-    "secoes": [
-      {
-        "titulo": "Responsabilidades",
-        "blocos": [
-          {
-            "tipo": "item",
-            "texto": "O que você vai fazer por aqui?"
-          },
-          {
-            "tipo": "item",
-            "texto": "Expandir a rede: mapear, prospectar e atrair fundadores, executivos e especialistas alinhados aos produtos, públicos e propósito do B55."
-          },
-          {
-            "tipo": "item",
-            "texto": "Construir a jornada dos mentores: estruturar os processos de convite, onboarding, comunicação, engajamento e relacionamento contínuo."
-          },
-          {
-            "tipo": "item",
-            "texto": "Manter a comunidade ativa: desenvolver iniciativas que fortaleçam o vínculo dos mentores com o Instituto, promovendo sua participação em eventos, encontros e experiências."
-          },
-          {
-            "tipo": "item",
-            "texto": "Promover conexões estratégicas: conhecer o repertório de cada mentor e identificar os profissionais mais preparados para contribuir com os desafios dos empresários."
-          },
-          {
-            "tipo": "item",
-            "texto": "Equilibrar oferta e demanda: mapear as necessidades dos membros, identificar lacunas de conhecimento na rede e definir prioridades de atração de novos mentores."
-          },
-          {
-            "tipo": "item",
-            "texto": "Mensurar resultados: acompanhar indicadores de satisfação, engajamento, participação e impacto das conexões realizadas."
-          },
-          {
-            "tipo": "item",
-            "texto": "Garantir a governança da rede: manter os cadastros, perfis, especialidades, regras de participação e históricos de relacionamento organizados e atualizados."
-          },
-          {
-            "tipo": "item",
-            "texto": "Articular diferentes áreas atuar em parceria com Customer Success, Produtos Educacionais, Eventos e Comunicação, garantindo qualidade e consistência na experiência dos mentores."
-          },
-          {
-            "tipo": "item",
-            "texto": "Seu desafio será construir uma rede à altura das ambições dos empreendedores do B55, na qual compartilhar conhecimento seja tão valioso quanto recebê-lo."
-          }
-        ]
-      },
-      {
-        "titulo": "Requisitos",
-        "blocos": [
-          {
-            "tipo": "item",
-            "texto": "O que buscamos?"
-          },
-          {
-            "tipo": "item",
-            "texto": "Experiência em gestão de redes de mentores, comunidades empresariais, aceleradoras, venture capital, programas de empreendedorismo ou áreas relacionadas."
-          },
-          {
-            "tipo": "item",
-            "texto": "Repertório de negócios e capacidade de compreender os desafios de empresas em diferentes estágios de crescimento."
-          },
-          {
-            "tipo": "item",
-            "texto": "Excelente comunicação e segurança para se relacionar com fundadores, CEOs e executivos seniores."
-          },
-          {
-            "tipo": "item",
-            "texto": "Capacidade analítica para interpretar indicadores, identificar necessidades e definir prioridades."
-          },
-          {
-            "tipo": "item",
-            "texto": "Autonomia para estruturar processos, jornadas de relacionamento e novas iniciativas."
-          },
-          {
-            "tipo": "item",
-            "texto": "Organização e disciplina para gerenciar múltiplos relacionamentos e projetos simultaneamente."
-          },
-          {
-            "tipo": "item",
-            "texto": "Domínio de planilhas, apresentações e ferramentas de CRM."
-          },
-          {
-            "tipo": "item",
-            "texto": "Interesse genuíno pelo empreendedorismo e pelo ecossistema empresarial brasileiro."
-          },
-          {
-            "tipo": "item",
-            "texto": "Você vai se destacar se tiverNetworking ativo no ecossistema empreendedor."
-          },
-          {
-            "tipo": "item",
-            "texto": "Experiência na construção de comunidades ou programas de mentoria do zero."
-          },
-          {
-            "tipo": "item",
-            "texto": "Vivência com curadoria de especialistas e lideranças empresariais."
-          },
-          {
-            "tipo": "item",
-            "texto": "Experiência com jornadas de relacionamento e réguas de comunicação."
-          },
-          {
-            "tipo": "item",
-            "texto": "Familiaridade com indicadores de comunidade, como NPS, engajamento e retenção."
-          },
-          {
-            "tipo": "item",
-            "texto": "Conhecimento de ferramentas de inteligência artificial aplicadas à pesquisa, ao mapeamento de profissionais e à produtividade."
-          },
-          {
-            "tipo": "item",
-            "texto": "Buscamos alguém que saiba fazer boas conexões, tenha curiosidade intelectual e combine habilidade de relacionamento com disciplina de execução."
-          }
-        ]
-      },
-      {
-        "titulo": "Informações adicionais",
-        "blocos": [
-          {
-            "tipo": "item",
-            "texto": "Informações adicionaisContratação: CLT."
-          }
-        ]
-      },
-      {
-        "titulo": "Salário",
-        "blocos": [
-          {
-            "tipo": "item",
-            "texto": "compatível com a experiência."
-          },
-          {
-            "tipo": "item",
-            "texto": "Vale-refeição e vale-alimentação."
-          },
-          {
-            "tipo": "item",
-            "texto": "Assistência médica e odontológica."
-          },
-          {
-            "tipo": "item",
-            "texto": "Vale-transporte."
-          },
-          {
-            "tipo": "item",
-            "texto": "Modelo híbrido: três dias presenciais e dois dias em home office."
-          },
-          {
-            "tipo": "item",
-            "texto": "Localização: Chácara Santo Antônio, São Paulo/SP."
-          },
-          {
-            "tipo": "item",
-            "texto": "Disponibilidade para acompanhar presencialmente os eventos do Instituto."
-          },
-          {
-            "tipo": "item",
-            "texto": "Uma oportunidade de ampliar seu repertório empresarial, construir relacionamentos com grandes lideranças e participar da formação de uma rede de referência no empreendedorismo brasileiro."
           }
         ]
       }
@@ -7686,6 +7053,897 @@
           {
             "tipo": "item",
             "texto": "Auxílio Teletrabalho (exceto para posições com atuação 100% presenciais)."
+          }
+        ]
+      }
+    ]
+  },
+  "13029910": {
+    "fonte": "html",
+    "secoes": [
+      {
+        "titulo": "Responsabilidades",
+        "blocos": [
+          {
+            "tipo": "subtitulo",
+            "texto": "O que buscamos?"
+          },
+          {
+            "tipo": "texto",
+            "texto": "Uma pessoa proativa, comprometida e com bom relacionamento interpessoal."
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Como será o seu dia a dia:"
+          },
+          {
+            "tipo": "item",
+            "texto": "Registrar e gerenciar chamados, deparando-se com demandas de 1º e 2º nível;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Prestar suporte a sistemas operacionais e instalação de softwares, Pacote Office, Redes, Impressoras e Periféricos, bem como manutenção em desktops e notebooks;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Realizar mapeamento diretório, configuração de e-mail POP/ Exchange, Lotus Notes, configurar perfil, instalar VPN, Configuração de IP;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Acompanhar, atender e atualizar os chamados da Base, evitando filas que possam comprometer o SLA do projeto, assim como diminuir ao máximo o número de backlog de chamados;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Criar e atualizar base de conhecimento, procedimentos, script de atendimento e resolução de problemas no portal KCS."
+          }
+        ]
+      },
+      {
+        "titulo": "Requisitos",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Ensino médio completo"
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimento em Troubleshooting de Redes, Microinformática, Software e Hardware, ferramentas de Service Desk, Sistemas Operacionais e Pacote Office."
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Serão diferenciais"
+          },
+          {
+            "tipo": "item",
+            "texto": "Cursando superior na área de Tecnologia."
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Horário de Atuação"
+          },
+          {
+            "tipo": "item",
+            "texto": "﻿Das 08:00 as 17:00"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "OBS.:"
+          },
+          {
+            "tipo": "texto",
+            "texto": "Hey! Caso você não preencha todos os requisitos da vaga, te convidamos a se candidatar mesmo assim, ok? Faremos uma análise cuidadosa do seu perfil considerando todas as suas qualificações 😉"
+          }
+        ]
+      },
+      {
+        "titulo": "Informações adicionais",
+        "blocos": [
+          {
+            "tipo": "subtitulo",
+            "texto": "O que você vai encontrar aqui:"
+          },
+          {
+            "tipo": "item",
+            "texto": "Um ambiente propício para"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "aprendizado"
+          },
+          {
+            "tipo": "texto",
+            "texto": "e"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "crescimento profissional 🎯"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Avaliação de desempenho"
+          },
+          {
+            "tipo": "texto",
+            "texto": "e"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "feedbacks"
+          },
+          {
+            "tipo": "texto",
+            "texto": ", visando o desenvolvimento contínuo das nossas pessoas"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "📊"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Vale alimentação e/ou refeição"
+          },
+          {
+            "tipo": "texto",
+            "texto": "para suas compras de mercado e refeições 🍴"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Assistência médica e odontológica"
+          },
+          {
+            "tipo": "texto",
+            "texto": "para que você e sua família estejam com a saúde em dia"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "💙"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Convênio com farmácias"
+          },
+          {
+            "tipo": "texto",
+            "texto": "para descontos em medicamentos"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "💊"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Auxílio creche"
+          },
+          {
+            "tipo": "texto",
+            "texto": "de acordo com política vigente"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "🍼"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Parceria com o SESC"
+          },
+          {
+            "tipo": "texto",
+            "texto": "para programações variadas de cultura e lazer"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "✈"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Parcerias para seus estudos"
+          },
+          {
+            "tipo": "texto",
+            "texto": "de idiomas, tecnologia e plataforma de cursos"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "📚"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Empréstimo consignado"
+          },
+          {
+            "tipo": "texto",
+            "texto": "com taxas atrativas + programa de educação financeira 💰"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Universidade Corporativa e trilhas de conhecimento"
+          },
+          {
+            "tipo": "texto",
+            "texto": "com conteúdos diversos de tecnologia, soft skills, tendências de mercado e muito mais 👨‍💻"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Programa de Indicações"
+          },
+          {
+            "tipo": "texto",
+            "texto": "com possibilidade de prêmios e bonificações 🎁"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Seguro de vida"
+          },
+          {
+            "tipo": "texto",
+            "texto": "coletivo ⛑"
+          }
+        ]
+      }
+    ]
+  },
+  "13059276": {
+    "fonte": "html",
+    "secoes": [
+      {
+        "titulo": "Responsabilidades",
+        "blocos": [
+          {
+            "tipo": "subtitulo",
+            "texto": "Desenvolvimento de Software:"
+          },
+          {
+            "tipo": "texto",
+            "texto": "* Projetar, desenvolver e manter aplicações escaláveis utilizando TypeScript, Node.js e ReactJS."
+          },
+          {
+            "tipo": "texto",
+            "texto": "* Participar ativamente de todo o ciclo de vida do software, desde a concepção até a entrega e manutenção."
+          },
+          {
+            "tipo": "texto",
+            "texto": "* Escrever código limpo, testável, reutilizável e eficiente, seguindo as melhores práticas de engenharia."
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Colaboração em Equipe:"
+          },
+          {
+            "tipo": "texto",
+            "texto": "* Trabalhar em parceria com times de engenharia, design e produto para garantir soluções que atendam às necessidades dos usuários."
+          },
+          {
+            "tipo": "texto",
+            "texto": "* Realizar revisões de código e oferecer feedback construtivo que promova o crescimento técnico do time."
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Inovação e Melhoria Contínua:"
+          },
+          {
+            "tipo": "texto",
+            "texto": "* Contribuir com ideias, soluções técnicas e propostas de melhorias contínuas nos produtos e processos."
+          },
+          {
+            "tipo": "texto",
+            "texto": "* Manter-se atualizado(a) com as últimas tendências em desenvolvimento de software e tecnologias emergentes."
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Desempenho e Escalabilidade:"
+          },
+          {
+            "tipo": "texto",
+            "texto": "* Garantir alta performance, segurança e escalabilidade das aplicações desenvolvidas."
+          },
+          {
+            "tipo": "texto",
+            "texto": "* Atuar na resolução de problemas técnicos e na otimização de sistemas em produção."
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Documentação e Boas Práticas:"
+          },
+          {
+            "tipo": "texto",
+            "texto": "* Documentar arquiteturas, processos e decisões técnicas de forma clara e acessível."
+          },
+          {
+            "tipo": "texto",
+            "texto": "* Promover e seguir boas práticas de desenvolvimento e padrões de codificação."
+          }
+        ]
+      },
+      {
+        "titulo": "Requisitos",
+        "blocos": [
+          {
+            "tipo": "texto",
+            "texto": "* Experiência comprovada como desenvolvedor(a) fullstack com foco em TypeScript, Node.js e ReactJS."
+          },
+          {
+            "tipo": "texto",
+            "texto": "* Conhecimento sólido em arquitetura de software, design patterns e práticas de desenvolvimento ágil (Scrum, Kanban)."
+          },
+          {
+            "tipo": "texto",
+            "texto": "* Experiência com cloud computing, especialmente AWS (incluindo serviços como Lambda e arquitetura serverless)."
+          },
+          {
+            "tipo": "texto",
+            "texto": "* Habilidades de resolução de problemas, pensamento lógico e espírito analítico."
+          },
+          {
+            "tipo": "texto",
+            "texto": "* Boa comunicação interpessoal e experiência colaborando com equipes multifuncionais."
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Diferenciais:"
+          },
+          {
+            "tipo": "texto",
+            "texto": "* Experiência com aplicações distribuídas e mensageria (Kafka, SNS, SQS)."
+          },
+          {
+            "tipo": "texto",
+            "texto": "* Conhecimento em DevOps, CI/CD e infraestrutura como código (Terraform)."
+          },
+          {
+            "tipo": "texto",
+            "texto": "* Práticas de desenvolvimento seguro e conhecimentos em segurança de software."
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Perfil Comportamental Esperado:"
+          },
+          {
+            "tipo": "texto",
+            "texto": "* Proatividade e Iniciativa: Capacidade de identificar oportunidades e agir com autonomia para melhorar processos e produtos."
+          },
+          {
+            "tipo": "texto",
+            "texto": "* Orientação para Resultados: Compromisso com entregas de qualidade, dentro dos prazos estabelecidos."
+          },
+          {
+            "tipo": "texto",
+            "texto": "* Pensamento Analítico: Habilidade para investigar e resolver problemas de forma lógica e eficaz."
+          },
+          {
+            "tipo": "texto",
+            "texto": "* Comunicação Clara: Facilidade para explicar ideias técnicas a públicos técnicos e não técnicos."
+          },
+          {
+            "tipo": "texto",
+            "texto": "* Foco no Cliente: Visão centrada na experiência do usuário e na entrega de valor contínuo."
+          },
+          {
+            "tipo": "texto",
+            "texto": "* Colaboração e Trabalho em Equipe: Espírito de equipe, compartilhamento de conhecimento e incentivo ao desenvolvimento coletivo."
+          },
+          {
+            "tipo": "texto",
+            "texto": "* Inovação e Criatividade: Disposição para experimentar novas abordagens e propor soluções disruptivas."
+          }
+        ]
+      }
+    ]
+  },
+  "13054574": {
+    "fonte": "texto",
+    "secoes": [
+      {
+        "titulo": "Responsabilidades",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Desenvolver e dar manutenção em funcionalidades de sistemas web em Java"
+          },
+          {
+            "tipo": "item",
+            "texto": "Escrever e ajustar consultas SQL e trabalhar com bancos de dados relacionais"
+          },
+          {
+            "tipo": "item",
+            "texto": "Participar das cerimônias ágeis (daily, planning, review e retrospectiva)"
+          },
+          {
+            "tipo": "item",
+            "texto": "Corrigir bugs, fazer testes e documentar o que entregar"
+          },
+          {
+            "tipo": "item",
+            "texto": "Aprender as boas práticas, as ferramentas e os padrões de qualidade da fábrica."
+          }
+        ]
+      },
+      {
+        "titulo": "Requisitos",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Formação em TI (Sistemas de Informação, Ciência da Computação, Análise e Desenvolvimento de Sistemas, Engenharia de Software ou áreas afins) ou estar cursando, com pelo menos 60% do curso concluído"
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimento básico de lógica de programação e orientação a objetos"
+          },
+          {
+            "tipo": "item",
+            "texto": "Noções de banco de dados e SQL"
+          },
+          {
+            "tipo": "item",
+            "texto": "Experiência, mesmo acadêmica, em projetos pessoais ou estágio, com Java (Spring Boot é um plus)"
+          },
+          {
+            "tipo": "item",
+            "texto": "Experiência com bancos de dados relacionais (Oracle, SQL Server, PostgreSQL ou MySQL)"
+          },
+          {
+            "tipo": "item",
+            "texto": "Noções de Git e de metodologias ágeis."
+          }
+        ]
+      },
+      {
+        "titulo": "Informações adicionais",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Benefícios e vantagensVale alimentação ou refeição"
+          },
+          {
+            "tipo": "item",
+            "texto": "Clube de Vantagens"
+          },
+          {
+            "tipo": "item",
+            "texto": "Seguro de vida"
+          },
+          {
+            "tipo": "item",
+            "texto": "Plano de saúde"
+          },
+          {
+            "tipo": "item",
+            "texto": "Plano odontológico"
+          },
+          {
+            "tipo": "item",
+            "texto": "Montreal Academy (trilhas e certificações)."
+          }
+        ]
+      }
+    ]
+  },
+  "13062036": {
+    "fonte": "texto",
+    "secoes": [
+      {
+        "titulo": "Responsabilidades",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Atuar no desenvolvimento, manutenção e evolução de aplicações BackEnd utilizando C# e ."
+          },
+          {
+            "tipo": "item",
+            "texto": "NET Core."
+          },
+          {
+            "tipo": "item",
+            "texto": "Desenvolver novas funcionalidades, seguindo os padrões técnicos e arquiteturais estabelecidos pela equipe."
+          },
+          {
+            "tipo": "item",
+            "texto": "Desenvolver e realizar manutenção de APIs e serviços BackEnd."
+          },
+          {
+            "tipo": "item",
+            "texto": "Realizar consultas e manipulação de dados em bancos de dados relacionais."
+          },
+          {
+            "tipo": "item",
+            "texto": "Apoiar a execução de testes unitários e integrados, contribuindo para a qualidade das entregas."
+          },
+          {
+            "tipo": "item",
+            "texto": "Participar de revisões de código, documentação técnica e atividades de melhoria contínua."
+          },
+          {
+            "tipo": "item",
+            "texto": "Colaborar com a equipe de desenvolvimento na análise de requisitos e implementação de soluções técnicas."
+          }
+        ]
+      },
+      {
+        "titulo": "Requisitos",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Ensino superior cursando ou completo em Ciências da Computação, Engenharia da Computação, Análise e Desenvolvimento de Sistemas ou áreas correlatas."
+          },
+          {
+            "tipo": "item",
+            "texto": "Experiência de 1 a 3 anos em desenvolvimento de softwareConhecimentos em desenvolvimento de sistemas utilizando C# e ."
+          },
+          {
+            "tipo": "item",
+            "texto": "NET Core."
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimentos em Visual Studio ou Visual Studio Code."
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimentos em lógica de programação e programação orientada a objetos (POO)."
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimentos em bancos de dados relacionais e linguagem SQL."
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimentos básicos em desenvolvimento e consumo de APIs REST."
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimentos básicos sobre o protocolo HTTP e seus principais métodos (GET, POST, PUT e DELETE)."
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimentos em versionamento de código utilizando Git."
+          },
+          {
+            "tipo": "item",
+            "texto": "Desejáveis:Conhecimentos básicos em Clean Architecture, SOLID e conceitos de DDD."
+          }
+        ]
+      },
+      {
+        "titulo": "Informações adicionais",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Modelo de atuação: HíbridoContratação: CLTBenefícios:Plano de saúdePlano odontológicoVale-refeiçãoVale-mobilidadeVale-culturaVale-educaçãoSeguro de vidaPrograma de saúde mental e bem-estarAuxílio-crecheDescontos com parceirosA MTP Brasil poderá utilizar inteligência artificial como apoio à organização e análise de candidaturas, à verificação de compatibilidade entre o perfil profissional e os requisitos da vaga e à elaboração de análises, indicadores e relatórios do processo seletivo."
+          },
+          {
+            "tipo": "item",
+            "texto": "O uso da IA contará com supervisão humana e seguirá a Política de Inteligência Artificial da MTP Brasil, disponível em https://mtp.com.br/politica-de-inteligencia-artificial/."
+          },
+          {
+            "tipo": "item",
+            "texto": "Ao selecionar \"sim\" ao responder ao questionário da vaga, declaro que recebi informações claras sobre essas finalidades e, de forma livre, informada e inequívoca, autorizo o tratamento dos dados fornecidos em minha candidatura com o apoio de sistemas de inteligência artificial."
+          },
+          {
+            "tipo": "item",
+            "texto": "Para exercer meus direitos ou, quando aplicável, revogar o consentimento, poderei entrar em contato pelo e-mail dpo@mtp.com.br."
+          }
+        ]
+      }
+    ]
+  },
+  "13061983": {
+    "fonte": "texto",
+    "secoes": [
+      {
+        "titulo": "Responsabilidades",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Atuar no desenvolvimento, manutenção e evolução de aplicações BackEnd utilizando C# e ."
+          },
+          {
+            "tipo": "item",
+            "texto": "NET Core."
+          },
+          {
+            "tipo": "item",
+            "texto": "Desenvolver novas funcionalidades, seguindo os padrões técnicos e arquiteturais estabelecidos pela equipe."
+          },
+          {
+            "tipo": "item",
+            "texto": "Desenvolver e realizar manutenção de APIs e serviços BackEnd."
+          },
+          {
+            "tipo": "item",
+            "texto": "Realizar consultas e manipulação de dados em bancos de dados relacionais."
+          },
+          {
+            "tipo": "item",
+            "texto": "Apoiar a execução de testes unitários e integrados, contribuindo para a qualidade das entregas."
+          },
+          {
+            "tipo": "item",
+            "texto": "Participar de revisões de código, documentação técnica e atividades de melhoria contínua."
+          },
+          {
+            "tipo": "item",
+            "texto": "Colaborar com a equipe de desenvolvimento na análise de requisitos e implementação de soluções técnicas."
+          }
+        ]
+      },
+      {
+        "titulo": "Requisitos",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Ensino superior cursando ou completo em Ciências da Computação, Engenharia da Computação, Análise e Desenvolvimento de Sistemas ou áreas correlatas."
+          },
+          {
+            "tipo": "item",
+            "texto": "Experiência de 1 a 3 anos em desenvolvimento de softwareConhecimentos em desenvolvimento de sistemas utilizando C# e ."
+          },
+          {
+            "tipo": "item",
+            "texto": "NET Core."
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimentos em Visual Studio ou Visual Studio Code."
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimentos em lógica de programação e programação orientada a objetos (POO)."
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimentos em bancos de dados relacionais e linguagem SQL."
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimentos básicos em desenvolvimento e consumo de APIs REST."
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimentos básicos sobre o protocolo HTTP e seus principais métodos (GET, POST, PUT e DELETE)."
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimentos em versionamento de código utilizando Git."
+          },
+          {
+            "tipo": "item",
+            "texto": "Desejáveis:Conhecimentos básicos em Clean Architecture, SOLID e conceitos de DDD."
+          }
+        ]
+      },
+      {
+        "titulo": "Informações adicionais",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Modelo de atuação: HíbridoContratação: CLTBenefícios:Plano de saúdePlano odontológicoVale-refeiçãoVale-mobilidadeVale-culturaVale-educaçãoSeguro de vidaPrograma de saúde mental e bem-estarAuxílio-crecheDescontos com parceirosA MTP Brasil poderá utilizar inteligência artificial como apoio à organização e análise de candidaturas, à verificação de compatibilidade entre o perfil profissional e os requisitos da vaga e à elaboração de análises, indicadores e relatórios do processo seletivo."
+          },
+          {
+            "tipo": "item",
+            "texto": "O uso da IA contará com supervisão humana e seguirá a Política de Inteligência Artificial da MTP Brasil, disponível em https://mtp.com.br/politica-de-inteligencia-artificial/."
+          },
+          {
+            "tipo": "item",
+            "texto": "Ao selecionar \"sim\" ao responder ao questionário da vaga, declaro que recebi informações claras sobre essas finalidades e, de forma livre, informada e inequívoca, autorizo o tratamento dos dados fornecidos em minha candidatura com o apoio de sistemas de inteligência artificial."
+          },
+          {
+            "tipo": "item",
+            "texto": "Para exercer meus direitos ou, quando aplicável, revogar o consentimento, poderei entrar em contato pelo e-mail dpo@mtp.com.br."
+          }
+        ]
+      }
+    ]
+  },
+  "13061821": {
+    "fonte": "texto",
+    "secoes": [
+      {
+        "titulo": "Responsabilidades",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Atuar no desenvolvimento, manutenção e evolução de aplicações BackEnd utilizando C# e ."
+          },
+          {
+            "tipo": "item",
+            "texto": "NET Core."
+          },
+          {
+            "tipo": "item",
+            "texto": "Desenvolver novas funcionalidades, seguindo os padrões técnicos e arquiteturais estabelecidos pela equipe."
+          },
+          {
+            "tipo": "item",
+            "texto": "Desenvolver e realizar manutenção de APIs e serviços BackEnd."
+          },
+          {
+            "tipo": "item",
+            "texto": "Realizar consultas e manipulação de dados em bancos de dados relacionais."
+          },
+          {
+            "tipo": "item",
+            "texto": "Apoiar a execução de testes unitários e integrados, contribuindo para a qualidade das entregas."
+          },
+          {
+            "tipo": "item",
+            "texto": "Participar de revisões de código, documentação técnica e atividades de melhoria contínua."
+          },
+          {
+            "tipo": "item",
+            "texto": "Colaborar com a equipe de desenvolvimento na análise de requisitos e implementação de soluções técnicas."
+          }
+        ]
+      },
+      {
+        "titulo": "Requisitos",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Ensino superior cursando ou completo em Ciências da Computação, Engenharia da Computação, Análise e Desenvolvimento de Sistemas ou áreas correlatas."
+          },
+          {
+            "tipo": "item",
+            "texto": "Experiência de 1 a 3 anos em desenvolvimento de softwareConhecimentos em desenvolvimento de sistemas utilizando C# e ."
+          },
+          {
+            "tipo": "item",
+            "texto": "NET Core."
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimentos em Visual Studio ou Visual Studio Code."
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimentos em lógica de programação e programação orientada a objetos (POO)."
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimentos em bancos de dados relacionais e linguagem SQL."
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimentos básicos em desenvolvimento e consumo de APIs REST."
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimentos básicos sobre o protocolo HTTP e seus principais métodos (GET, POST, PUT e DELETE)."
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimentos em versionamento de código utilizando Git."
+          },
+          {
+            "tipo": "item",
+            "texto": "Desejáveis:Conhecimentos básicos em Clean Architecture, SOLID e conceitos de DDD."
+          }
+        ]
+      },
+      {
+        "titulo": "Informações adicionais",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Modelo de atuação: HíbridoContratação: CLTBenefícios:Plano de saúdePlano odontológicoVale-refeiçãoVale-mobilidadeVale-culturaVale-educaçãoSeguro de vidaPrograma de saúde mental e bem-estarAuxílio-crecheDescontos com parceirosA MTP Brasil poderá utilizar inteligência artificial como apoio à organização e análise de candidaturas, à verificação de compatibilidade entre o perfil profissional e os requisitos da vaga e à elaboração de análises, indicadores e relatórios do processo seletivo."
+          },
+          {
+            "tipo": "item",
+            "texto": "O uso da IA contará com supervisão humana e seguirá a Política de Inteligência Artificial da MTP Brasil, disponível em https://mtp.com.br/politica-de-inteligencia-artificial/."
+          },
+          {
+            "tipo": "item",
+            "texto": "Ao selecionar \"sim\" ao responder ao questionário da vaga, declaro que recebi informações claras sobre essas finalidades e, de forma livre, informada e inequívoca, autorizo o tratamento dos dados fornecidos em minha candidatura com o apoio de sistemas de inteligência artificial."
+          },
+          {
+            "tipo": "item",
+            "texto": "Para exercer meus direitos ou, quando aplicável, revogar o consentimento, poderei entrar em contato pelo e-mail dpo@mtp.com.br."
+          }
+        ]
+      }
+    ]
+  },
+  "13061729": {
+    "fonte": "texto",
+    "secoes": [
+      {
+        "titulo": "Responsabilidades",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Atuar no desenvolvimento, manutenção e evolução de aplicações BackEnd utilizando C# e ."
+          },
+          {
+            "tipo": "item",
+            "texto": "NET Core."
+          },
+          {
+            "tipo": "item",
+            "texto": "Desenvolver novas funcionalidades, seguindo os padrões técnicos e arquiteturais estabelecidos pela equipe."
+          },
+          {
+            "tipo": "item",
+            "texto": "Desenvolver e realizar manutenção de APIs e serviços BackEnd."
+          },
+          {
+            "tipo": "item",
+            "texto": "Realizar consultas e manipulação de dados em bancos de dados relacionais."
+          },
+          {
+            "tipo": "item",
+            "texto": "Apoiar a execução de testes unitários e integrados, contribuindo para a qualidade das entregas."
+          },
+          {
+            "tipo": "item",
+            "texto": "Participar de revisões de código, documentação técnica e atividades de melhoria contínua."
+          },
+          {
+            "tipo": "item",
+            "texto": "Colaborar com a equipe de desenvolvimento na análise de requisitos e implementação de soluções técnicas."
+          }
+        ]
+      },
+      {
+        "titulo": "Requisitos",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Ensino superior cursando ou completo em Ciências da Computação, Engenharia da Computação, Análise e Desenvolvimento de Sistemas ou áreas correlatas."
+          },
+          {
+            "tipo": "item",
+            "texto": "Experiência de 1 a 3 anos em desenvolvimento de softwareConhecimentos em desenvolvimento de sistemas utilizando C# e ."
+          },
+          {
+            "tipo": "item",
+            "texto": "NET Core."
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimentos em Visual Studio ou Visual Studio Code."
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimentos em lógica de programação e programação orientada a objetos (POO)."
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimentos em bancos de dados relacionais e linguagem SQL."
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimentos básicos em desenvolvimento e consumo de APIs REST."
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimentos básicos sobre o protocolo HTTP e seus principais métodos (GET, POST, PUT e DELETE)."
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimentos em versionamento de código utilizando Git."
+          },
+          {
+            "tipo": "item",
+            "texto": "Desejáveis:Conhecimentos básicos em Clean Architecture, SOLID e conceitos de DDD."
+          }
+        ]
+      },
+      {
+        "titulo": "Informações adicionais",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Modelo de atuação: HíbridoContratação: CLTBenefícios:Plano de saúdePlano odontológicoVale-refeiçãoVale-mobilidadeVale-culturaVale-educaçãoSeguro de vidaPrograma de saúde mental e bem-estarAuxílio-crecheDescontos com parceirosA MTP Brasil poderá utilizar inteligência artificial como apoio à organização e análise de candidaturas, à verificação de compatibilidade entre o perfil profissional e os requisitos da vaga e à elaboração de análises, indicadores e relatórios do processo seletivo."
+          },
+          {
+            "tipo": "item",
+            "texto": "O uso da IA contará com supervisão humana e seguirá a Política de Inteligência Artificial da MTP Brasil, disponível em https://mtp.com.br/politica-de-inteligencia-artificial/."
+          },
+          {
+            "tipo": "item",
+            "texto": "Ao selecionar \"sim\" ao responder ao questionário da vaga, declaro que recebi informações claras sobre essas finalidades e, de forma livre, informada e inequívoca, autorizo o tratamento dos dados fornecidos em minha candidatura com o apoio de sistemas de inteligência artificial."
+          },
+          {
+            "tipo": "item",
+            "texto": "Para exercer meus direitos ou, quando aplicável, revogar o consentimento, poderei entrar em contato pelo e-mail dpo@mtp.com.br."
           }
         ]
       }
