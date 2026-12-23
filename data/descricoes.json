@@ -1,228 +1,4 @@
 {
-  "12951122": {
-    "fonte": "texto",
-    "secoes": [
-      {
-        "titulo": "Responsabilidades",
-        "blocos": [
-          {
-            "tipo": "item",
-            "texto": "Prestar suporte técnico de primeiro nível (N1) aos usuários, realizando o atendimento de incidentes e solicitações de serviços."
-          },
-          {
-            "tipo": "item",
-            "texto": "Registrar, classificar e realizar a triagem de chamados em ferramentas de ITSM."
-          },
-          {
-            "tipo": "item",
-            "texto": "Executar diagnósticos iniciais e solucionar problemas técnicos relacionados a hardware, software e acessos."
-          },
-          {
-            "tipo": "item",
-            "texto": "Acompanhar os chamados até sua resolução, garantindo o cumprimento dos SLAs estabelecidos."
-          },
-          {
-            "tipo": "item",
-            "texto": "Atuar como ponto único de contato entre os usuários e as áreas de tecnologia."
-          },
-          {
-            "tipo": "item",
-            "texto": "Escalar incidentes e solicitações para os níveis de suporte responsáveis, quando necessário."
-          },
-          {
-            "tipo": "item",
-            "texto": "Atualizar e manter a base de conhecimento com procedimentos e soluções recorrentes."
-          },
-          {
-            "tipo": "item",
-            "texto": "Aplicar boas práticas de ITIL no gerenciamento de incidentes e solicitações."
-          }
-        ]
-      },
-      {
-        "titulo": "Requisitos",
-        "blocos": [
-          {
-            "tipo": "item",
-            "texto": "Requisitos necessáriosEnsino médio completo."
-          },
-          {
-            "tipo": "item",
-            "texto": "Desejável ensino superior cursando ou completo em Tecnologia da Informação, Sistemas de Informação, Redes ou áreas correlatas."
-          },
-          {
-            "tipo": "item",
-            "texto": "Experiência em Service Desk, Help Desk ou suporte técnico a usuários."
-          },
-          {
-            "tipo": "item",
-            "texto": "Conhecimento em sistemas operacionais Windows e ferramentas Microsoft 365."
-          },
-          {
-            "tipo": "item",
-            "texto": "Conhecimentos básicos em Active Directory, incluindo criação de usuários, desbloqueio e redefinição de senhas."
-          },
-          {
-            "tipo": "item",
-            "texto": "Experiência com ferramentas de ITSM para registro, classificação e acompanhamento de chamados."
-          },
-          {
-            "tipo": "item",
-            "texto": "Conhecimento em atendimento remoto e ferramentas de acesso remoto."
-          },
-          {
-            "tipo": "item",
-            "texto": "Conhecimento em processos de Gestão de Incidentes, Requisições e Escalonamento."
-          },
-          {
-            "tipo": "item",
-            "texto": "Requisitos desejáveisCurso técnico ou graduação em Tecnologia da Informação, Redes, Segurança da Informação ou áreas correlatas."
-          },
-          {
-            "tipo": "item",
-            "texto": "Certificação ITIL Foundation."
-          },
-          {
-            "tipo": "item",
-            "texto": "Certificações Microsoft Fundamentals (MS-900, AZ-900 ou equivalentes)."
-          },
-          {
-            "tipo": "item",
-            "texto": "Experiência com suporte a dispositivos móveis (Android e iOS)."
-          },
-          {
-            "tipo": "item",
-            "texto": "Conhecimentos básicos em redes TCP/IP, VPN, DNS e conectividade."
-          }
-        ]
-      },
-      {
-        "titulo": "Informações adicionais",
-        "blocos": [
-          {
-            "tipo": "item",
-            "texto": "Quer conhecer todas as nossas vagas?"
-          },
-          {
-            "tipo": "item",
-            "texto": "Acesse a nossa página:Hitss - Trabalhe Conoscohttps://globalhitss.gupy.io/https://www.hitss.com/br/https://www.hitss.com/politicas/Importante: Todas as nossas vagas são elegíveis para profissionais com deficiência, equidade de gênero e raça/ etnia."
-          }
-        ]
-      }
-    ]
-  },
-  "12896936": {
-    "fonte": "texto",
-    "secoes": [
-      {
-        "titulo": "Responsabilidades",
-        "blocos": [
-          {
-            "tipo": "item",
-            "texto": "Suporte técnico via telefone e ferramentas de gestão de atendimento"
-          },
-          {
-            "tipo": "item",
-            "texto": "Analisar/classificar as demandas e dúvidas dos usuários e se necessário direcionando para equipe de suporte nível 2 ou desenvolvimento"
-          },
-          {
-            "tipo": "item",
-            "texto": "Fazer acesso remoto para realizar ajustes e configurações de equipamentos e software dos usuários"
-          },
-          {
-            "tipo": "item",
-            "texto": "Criar/Atualizar manuais de utilização dos softwares"
-          },
-          {
-            "tipo": "item",
-            "texto": "Encaminhamento de usuários quando apropriado, para as devidas áreas de suporte."
-          }
-        ]
-      },
-      {
-        "titulo": "Requisitos",
-        "blocos": [
-          {
-            "tipo": "item",
-            "texto": "Ensino Superior completo/andamento no setor de tecnologia"
-          },
-          {
-            "tipo": "item",
-            "texto": "Espanhol fluente"
-          },
-          {
-            "tipo": "item",
-            "texto": "Boas práticas de T."
-          },
-          {
-            "tipo": "item",
-            "texto": "Experiência em Service Desk."
-          }
-        ]
-      },
-      {
-        "titulo": "Informações adicionais",
-        "blocos": [
-          {
-            "tipo": "item",
-            "texto": "O que oferecemos?"
-          },
-          {
-            "tipo": "item",
-            "texto": "Modelo híbrido 4x1 (4 dias no escritório e 1 dia de home)"
-          },
-          {
-            "tipo": "item",
-            "texto": "Horário flexível"
-          },
-          {
-            "tipo": "item",
-            "texto": "Vale transporte"
-          },
-          {
-            "tipo": "item",
-            "texto": "Vale refeição"
-          },
-          {
-            "tipo": "item",
-            "texto": "Vale alimentação"
-          },
-          {
-            "tipo": "item",
-            "texto": "Plano médico"
-          },
-          {
-            "tipo": "item",
-            "texto": "Plano odontológico"
-          },
-          {
-            "tipo": "item",
-            "texto": "Participação nos lucros"
-          },
-          {
-            "tipo": "item",
-            "texto": "Day off de aniversário"
-          },
-          {
-            "tipo": "item",
-            "texto": "Parceria com Wellhub"
-          },
-          {
-            "tipo": "item",
-            "texto": "Desconto em empresas parceiras"
-          },
-          {
-            "tipo": "item",
-            "texto": "Zenklub - plataforma de apoio emocional aos nossos colaboradores"
-          },
-          {
-            "tipo": "item",
-            "texto": "Seguro de vida."
-          }
-        ]
-      }
-    ]
-  },
   "13011267": {
     "fonte": "html",
     "secoes": [
@@ -2178,390 +1954,6 @@
       }
     ]
   },
-  "13031369": {
-    "fonte": "html",
-    "secoes": [
-      {
-        "titulo": "Responsabilidades",
-        "blocos": [
-          {
-            "tipo": "item",
-            "texto": "Repassar aos usuários orientações para resolução de dúvidas e/ou problemas;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Escalonar dúvidas dos usuários na utilização do sistema, quando o chamado demandar avaliação mais aprofundada sob a ótica das regras de negócio, configurações e comportamentos da aplicação;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Investigação e análises iniciais (primeiro nível) de ocorrência de incidentes em produção na utilização de funcionalidades da aplicação;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Assegurar registro detalhado dos chamados, incluindo a correta descrição da demanda, classificação do nível de criticidade, sistemas e tipo de atendimento;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Acompanhar o status dos chamados em aberto, interagindo com equipes internas e usuários mantendo as partes interessadas atualizadas quanto ao andamento das demandas;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Manter-se atualizado quanto a alterações no sistema e na regra de negócio, visando o adequado repasse e suporte aos usuários;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Realizar homologação do sistema, abrir GMUD;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Participar, de acordo com a disponibilidade pessoal e da empresa, das capacitações, treinamentos, repasses, e reuniões propostas;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Mentalidade digital, curiosidade por novas tecnologias e interesse em entender como a Inteligência Artificial pode transformar processos, experiências e resultados."
-          }
-        ]
-      },
-      {
-        "titulo": "Requisitos",
-        "blocos": [
-          {
-            "tipo": "item",
-            "texto": "Curso superior completo, em Análise de Sistemas, Processamento de Dados, Ciência da Computação, Direito ou cursos equivalentes;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Habilidade de comunicação verbal e por escrito;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Habilidades técnicas de atendimento ao cliente e negociação;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Experiência com atendimento a órgãos públicos;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Conhecimento em SQL, ITIL, SCRUM;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Conhecimento intermediário do pacote Office 365;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Conhecimento ou interesse em tecnologias de Inteligência Artificial: ferramentas, aplicações e conceitos (Claude, Copilot, etc)."
-          }
-        ]
-      },
-      {
-        "titulo": "Informações adicionais",
-        "blocos": [
-          {
-            "tipo": "subtitulo",
-            "texto": "Modelo de trabalho:"
-          },
-          {
-            "tipo": "texto",
-            "texto": "100% Presencial (Zona Oeste)"
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "Benefícios:"
-          },
-          {
-            "tipo": "item",
-            "texto": "Vale-alimentação/Vale-refeição;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Plano de saúde e odontológico;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Vale Transporte;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Participação nos Lucros e Resultados;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Voucher para Kit Setup;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Seguro de vida;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Day Off aniversário;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Programa de promoção à saúde e bem-estar;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Parcerias e descontos."
-          },
-          {
-            "tipo": "texto",
-            "texto": "Um dos nossos pilares é a valorização das pessoas e temos orgulho de dizer que somos uma empresa que apoia a diversidade e inclusão. Sendo assim, consideramos todos os candidatos para as nossas vagas, sem distinção de raça, cor, religião, gênero e identidade de gênero, nacionalidade, deficiência, orientação sexual, ascendência, idade, etc."
-          }
-        ]
-      }
-    ]
-  },
-  "13033183": {
-    "fonte": "html",
-    "secoes": [
-      {
-        "titulo": "Responsabilidades",
-        "blocos": [
-          {
-            "tipo": "subtitulo",
-            "texto": "O que é importante você ter?"
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "O que estará sobre seus cuidados:"
-          },
-          {
-            "tipo": "texto",
-            "texto": "Desenvolver"
-          },
-          {
-            "tipo": "texto",
-            "texto": "auditorias vinculadas a processos de Tecnologia e Segurança da Informação e de"
-          },
-          {
-            "tipo": "texto",
-            "texto": "Negócio de Seguros;"
-          },
-          {
-            "tipo": "texto",
-            "texto": "Conduzir"
-          },
-          {
-            "tipo": "texto",
-            "texto": "entrevistas, mapear fluxo do processo e riscos atrelados;"
-          },
-          {
-            "tipo": "texto",
-            "texto": "Executar"
-          },
-          {
-            "tipo": "texto",
-            "texto": "testes de auditoria por meio de análise de dados, sistemas e documentações;"
-          },
-          {
-            "tipo": "texto",
-            "texto": "Formalizar"
-          },
-          {
-            "tipo": "texto",
-            "texto": "os levantamentos e análises realizadas, em conformidade com a metodologia e"
-          },
-          {
-            "tipo": "texto",
-            "texto": "normas internas;"
-          },
-          {
-            "tipo": "texto",
-            "texto": "Apoiar"
-          },
-          {
-            "tipo": "texto",
-            "texto": "na elaboração de relatórios de auditoria, incluindo classificação dos riscos e"
-          },
-          {
-            "tipo": "texto",
-            "texto": "recomendações;"
-          },
-          {
-            "tipo": "texto",
-            "texto": "Realizar"
-          },
-          {
-            "tipo": "texto",
-            "texto": "o acompanhamento dos apontamentos de auditoria, avaliando a efetividade dos"
-          },
-          {
-            "tipo": "texto",
-            "texto": "planos de ação e respectivas evidências."
-          }
-        ]
-      },
-      {
-        "titulo": "Requisitos",
-        "blocos": [
-          {
-            "tipo": "subtitulo",
-            "texto": "Requisitos e qualificações:"
-          },
-          {
-            "tipo": "texto",
-            "texto": "Ensino superior completo em Tecnologia da"
-          },
-          {
-            "tipo": "texto",
-            "texto": "Informação ou áreas correlatas;"
-          },
-          {
-            "tipo": "texto",
-            "texto": "Conhecimento em auditoria externa de controles"
-          },
-          {
-            "tipo": "texto",
-            "texto": "gerais de TI (ITGC), revisão de riscos e controles de Tecnologia e Segurança da"
-          },
-          {
-            "tipo": "texto",
-            "texto": "Informação e/ou tenha trabalho de auditoria interna de controles de Tecnologia"
-          },
-          {
-            "tipo": "texto",
-            "texto": "e Segurança da Informação;"
-          },
-          {
-            "tipo": "texto",
-            "texto": "Conhecimento em áreas de Tecnologia, Segurança da"
-          },
-          {
-            "tipo": "texto",
-            "texto": "Informação ou similares;"
-          },
-          {
-            "tipo": "texto",
-            "texto": "Capacidade analítica, manipulação e"
-          },
-          {
-            "tipo": "texto",
-            "texto": "interpretação de dados (conhecimento em ferramenta de manipulação de dados –"
-          },
-          {
-            "tipo": "texto",
-            "texto": "SQL, Python, entre outros – será um diferencial);"
-          },
-          {
-            "tipo": "texto",
-            "texto": "Conhecimentos em Governança de TI,"
-          },
-          {
-            "tipo": "texto",
-            "texto": "Cibersegurança, Ambiente em Nuvem, Infraestrutura e Arquitetura de TI, Gestão"
-          },
-          {
-            "tipo": "texto",
-            "texto": "de Mudanças e DevSecOps, Continuidade de Negócio, Gestão de Acessos e Identidade, entre outros;"
-          },
-          {
-            "tipo": "texto",
-            "texto": "Conhecimentos em COBIT, ITIL, ISO 27001, COSO,"
-          },
-          {
-            "tipo": "texto",
-            "texto": "Normas e práticas adotadas pelo IIA;"
-          },
-          {
-            "tipo": "texto",
-            "texto": "Conhecimento em sistemas como SAP, Github e"
-          },
-          {
-            "tipo": "texto",
-            "texto": "ServiceNow, será diferencial;"
-          }
-        ]
-      },
-      {
-        "titulo": "Informações adicionais",
-        "blocos": [
-          {
-            "tipo": "subtitulo",
-            "texto": "Informações adicionais"
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "Como Cuidamos de você:"
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "Benefícios:"
-          },
-          {
-            "tipo": "item",
-            "texto": "Seguro Saúde;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Seguro Odontológico;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Seguro Decesso;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Vale Transporte"
-          },
-          {
-            "tipo": "item",
-            "texto": "Vale Refeição;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Vale Alimentação;"
-          },
-          {
-            "tipo": "item",
-            "texto": "13ª Cesta de Alimentação;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Seguro de Vida em Grupo;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Plano de Previdência Privada;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Auxílio Creche e/ou Babá;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Participação nos Lucros e Resultados (PLR);"
-          },
-          {
-            "tipo": "item",
-            "texto": "Gympass;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Day off para comemorar seu aniversário;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Programa Desenvolve com mais 500 cursos;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Programa de Saúde Integrada: mental, social, financeira e física."
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "Onde ficamos?"
-          },
-          {
-            "tipo": "texto",
-            "texto": "Nossa sede fica localizada na zona sul de São Paulo, próximo a estação de trem Morumbi (linha 9 – Esmeralda), na região do bairro Chácara Santo Antônio."
-          }
-        ]
-      }
-    ]
-  },
   "12858474": {
     "fonte": "texto",
     "secoes": [
@@ -2780,294 +2172,6 @@
           {
             "tipo": "item",
             "texto": "🐶 Convênio para pets."
-          }
-        ]
-      }
-    ]
-  },
-  "13035335": {
-    "fonte": "html",
-    "secoes": [
-      {
-        "titulo": "Responsabilidades",
-        "blocos": [
-          {
-            "tipo": "subtitulo",
-            "texto": "Propósito da função"
-          },
-          {
-            "tipo": "texto",
-            "texto": "Projetar, implementar e manter/governar integrações ponta a ponta entre MES/SGP e o ecossistema corporativo/shopfloor (SAP/ERP, qualidade, logística, legados, plataformas externas), garantindo confiabilidade, rastreabilidade e estabilidade operacional."
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "Principais responsabilidades"
-          },
-          {
-            "tipo": "item",
-            "texto": "Construir interfaces (API, eventos, batch/arquivos, DB) com validações e tratamento de erros."
-          },
-          {
-            "tipo": "item",
-            "texto": "Definir padrões: versionamento, previsibilidade e repetibilidade, retry/compensação, contratos e SLAs."
-          },
-          {
-            "tipo": "item",
-            "texto": "Conduzir desenho técnico de processos cross-domain (produção–qualidade–logística–documentação)."
-          },
-          {
-            "tipo": "item",
-            "texto": "Planejar/executar testes (contrato, E2E, performance) e coordenar homologações."
-          },
-          {
-            "tipo": "item",
-            "texto": "Operar e evoluir integrações críticas (monitoramento, alertas, RCA, problem management)."
-          },
-          {
-            "tipo": "item",
-            "texto": "Coordenar projetos com fornecedores/squads parceiros para entregas com qualidade e previsibilidade."
-          }
-        ]
-      },
-      {
-        "titulo": "Requisitos",
-        "blocos": [
-          {
-            "tipo": "subtitulo",
-            "texto": "Quais são os critérios mandatórios para esta função?"
-          },
-          {
-            "tipo": "item",
-            "texto": "Superior completo;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Inglês avançado para conversação;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Experiência com integração de sistemas e operação de interfaces críticas;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Vivência com arquitetura de integração (APIs/eventos/batch, resiliência)."
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "Quais são os critérios diferenciais para esta função?"
-          },
-          {
-            "tipo": "item",
-            "texto": "Habilidades com DB/SQL (KAFKA + modelagem + troubleshooting);"
-          },
-          {
-            "tipo": "item",
-            "texto": "Vivência em contexto industrial/MES;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Habilidades com Agile e entrega incremental."
-          }
-        ]
-      },
-      {
-        "titulo": "Informações adicionais",
-        "blocos": [
-          {
-            "tipo": "subtitulo",
-            "texto": "Benefícios:"
-          },
-          {
-            "tipo": "item",
-            "texto": "Assistência Médica;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Convênios para Descontos em Instituições de Ensino;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Clube ADCMB;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Desconto na Compra de Automóveis."
-          },
-          {
-            "tipo": "item",
-            "texto": "Fretado;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Participação de Lucros e Resultados;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Previdência Privada;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Restaurante no Local;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Seguro de Vida;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Ticket Alimentação;"
-          },
-          {
-            "tipo": "item",
-            "texto": "WellHub."
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "Local de Trabalho: São Bernardo do Campo-SP."
-          }
-        ]
-      }
-    ]
-  },
-  "13034935": {
-    "fonte": "html",
-    "secoes": [
-      {
-        "titulo": "Responsabilidades",
-        "blocos": [
-          {
-            "tipo": "subtitulo",
-            "texto": "Propósito da função:"
-          },
-          {
-            "tipo": "texto",
-            "texto": "Definir e operacionalizar a camada de conectividade IT/OT do CoC, garantindo troca de dados segura, padronizada e escalável entre OT (PLC/SCADA/equipamentos) e IT (MES/SGP, serviços IoT, analytics, paperless e gêmeo digital)."
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "Principais responsabilidades"
-          },
-          {
-            "tipo": "item",
-            "texto": "Definir padrões de conectividade (edge/gateway, buffering, store-and-forward, tolerância a indisponibilidade)."
-          },
-          {
-            "tipo": "item",
-            "texto": "Integrar sinais/eventos de PLC/SCADA/equipamentos via OPC-UA, MQTT, REST, streaming (conforme padrão CoC)."
-          },
-          {
-            "tipo": "item",
-            "texto": "Garantir qualidade de dados (nomenclatura, timestamp, consistência, lineage)."
-          },
-          {
-            "tipo": "item",
-            "texto": "Aplicar security-by-design na integração IT/OT (segmentação, certificados/credenciais, menor privilégio, auditoria)."
-          },
-          {
-            "tipo": "item",
-            "texto": "Implantar observabilidade (KPIs, alarmes, latência, perda de dados) e reduzir incidentes/MTTR."
-          },
-          {
-            "tipo": "item",
-            "texto": "Coordenar entregas técnicas com Automação/Manutenção e fornecedores OT."
-          }
-        ]
-      },
-      {
-        "titulo": "Requisitos",
-        "blocos": [
-          {
-            "tipo": "subtitulo",
-            "texto": "Quais são os critérios mandatórios para esta função?"
-          },
-          {
-            "tipo": "item",
-            "texto": "Superior completo;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Inglês avançado para conversação;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Experiência com integração em ambiente industrial (PLC/OT e ecossistemas de chão de fábrica);"
-          },
-          {
-            "tipo": "item",
-            "texto": "Vivência com conceitos MES/SCADA e restrições de produção (availability, change windows, safety)."
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "Quais são os critérios diferenciais para esta função?"
-          },
-          {
-            "tipo": "item",
-            "texto": "Habilidade com protocolos/padrões industriais (OPC-UA, MQTT, APIs) e noções de edge;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Conhecimento em fundamentos de dados (time-series, modelagem, SQL) e troubleshooting (latência/qualidade);"
-          },
-          {
-            "tipo": "item",
-            "texto": "Noções de automação de deploy/config e versionamento (mindset DevOps)."
-          }
-        ]
-      },
-      {
-        "titulo": "Informações adicionais",
-        "blocos": [
-          {
-            "tipo": "subtitulo",
-            "texto": "Benefícios:"
-          },
-          {
-            "tipo": "item",
-            "texto": "Assistência Médica;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Convênios para Descontos em Instituições de Ensino;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Clube ADCMB;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Desconto na Compra de Automóveis."
-          },
-          {
-            "tipo": "item",
-            "texto": "Fretado;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Participação de Lucros e Resultados;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Previdência Privada;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Restaurante no Local;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Seguro de Vida;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Ticket Alimentação;"
-          },
-          {
-            "tipo": "item",
-            "texto": "WellHub."
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "Local de Trabalho: São Bernardo do Campo-SP."
           }
         ]
       }
@@ -7944,6 +7048,386 @@
           {
             "tipo": "item",
             "texto": "Para exercer meus direitos ou, quando aplicável, revogar o consentimento, poderei entrar em contato pelo e-mail dpo@mtp.com.br."
+          }
+        ]
+      }
+    ]
+  },
+  "13068668": {
+    "fonte": "texto",
+    "secoes": [
+      {
+        "titulo": "Responsabilidades",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Atendimento remoto de chamados (Nível 1): receber, registrar, priorizar e resolver requisições, incidentes e dúvidas via ferramenta de chamados, Teams, realizar acesso remoto, mantendo o colaborador informado até o encerramento."
+          },
+          {
+            "tipo": "item",
+            "texto": "Gestão de identidade e acessos: criar e alterar usuários no Microsoft Entra ID (Azure AD), resetar senhas, reativar MFA (Microsoft Authenticator), incluir pessoas em grupos, listas de distribuição, caixas compartilhadas e pastas de rede."
+          },
+          {
+            "tipo": "item",
+            "texto": "Suporte ao Microsoft 365: Outlook, Teams, SharePoint, OneDrive, Planner e Power BI."
+          },
+          {
+            "tipo": "item",
+            "texto": "Suporte a notebooks: diagnóstico de lentidão e travamentos, limpeza e otimização, atualização de drivers e Windows, áudio, vídeo, monitores e periféricos."
+          },
+          {
+            "tipo": "item",
+            "texto": "Instalação e atualização de softwares: pacote Office, Claude, Java, Power BI e outros softwares seguindo a política de segurança."
+          },
+          {
+            "tipo": "item",
+            "texto": "Privilégios de administrador: analisar e conceder (ou recusar, conforme política) senhas temporárias de administrador local."
+          },
+          {
+            "tipo": "item",
+            "texto": "Conectividade e segurança: suporte a VPN/Netskope, Wi-Fi."
+          },
+          {
+            "tipo": "item",
+            "texto": "Telefonia corporativa: solicitação de ramais e números para aplicações (WhatsApp/VoIP)."
+          }
+        ]
+      },
+      {
+        "titulo": "Requisitos",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Formação técnica ou superior (cursando ou concluído) em TI, Redes, Sistemas de Informação ou áreas afins."
+          },
+          {
+            "tipo": "item",
+            "texto": "Experiência em suporte técnico ou service desk, preferencialmente com atendimento remoto."
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimento em Windows 11: instalação de softwares, drivers, diagnóstico de lentidão e configurações básicas."
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimento em Microsoft 365 (Outlook, Teams, OneDrive, SharePoint)."
+          },
+          {
+            "tipo": "item",
+            "texto": "Noções de Microsoft Entra ID: criação de usuários, reset de senha e gestão de grupos."
+          },
+          {
+            "tipo": "item",
+            "texto": "Noções de redes: VPN, DNS, Wi-Fi e conectividade."
+          },
+          {
+            "tipo": "item",
+            "texto": "Experiência com ferramentas de acesso remoto e de abertura de chamados."
+          },
+          {
+            "tipo": "item",
+            "texto": "Boa comunicação verbal e escrita, para registrar soluções de forma clara."
+          },
+          {
+            "tipo": "item",
+            "texto": "DiferenciaisCertificações Microsoft."
+          },
+          {
+            "tipo": "item",
+            "texto": "Vivência com Netskope ou outras soluções de segurança."
+          },
+          {
+            "tipo": "item",
+            "texto": "Noções de suporte em Linux e macOS."
+          },
+          {
+            "tipo": "item",
+            "texto": "Noções de PowerShell ou scripts para automação de tarefas."
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimento das práticas ITIL (gestão de incidentes e requisições) ou certificação ITIL Foundation."
+          },
+          {
+            "tipo": "item",
+            "texto": "Experiência com atendimento de chamados em ferramentas de ITSM."
+          },
+          {
+            "tipo": "item",
+            "texto": "Perfil que BuscamosPessoas com vontade de trabalhar e aprender: curiosidade para entender a causa dos problemas e buscar novos conhecimentos para solução."
+          },
+          {
+            "tipo": "item",
+            "texto": "Espírito de equipe: compartilha o que aprende, pede ajuda quando precisa e colabora com demais colegas do time."
+          },
+          {
+            "tipo": "item",
+            "texto": "Foco no colaborador: escuta ativa, paciência e empatia para atender e orientar pessoas de áreas não técnicas."
+          },
+          {
+            "tipo": "item",
+            "texto": "Organização e autonomia: gerencia a própria fila de chamados no trabalho remoto e cumpre prazos."
+          },
+          {
+            "tipo": "item",
+            "texto": "Responsabilidade com segurança: segue políticas de acesso e sabe dizer \"não\" com clareza quando um pedido foge da diretriz e evolve gestor sempre que necessário."
+          }
+        ]
+      },
+      {
+        "titulo": "Informações adicionais",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Cultura AI FirstAqui, as pessoas são incentivadas a usar IA e automações para trabalhar melhor."
+          },
+          {
+            "tipo": "item",
+            "texto": "Esperamos curiosidade para aprender a usar essas ferramentas para resumir informações, redigir comunicações, padronizar controles e reduzir tarefas repetitivas."
+          },
+          {
+            "tipo": "item",
+            "texto": "Não é necessário saber programar."
+          },
+          {
+            "tipo": "item",
+            "texto": "Todo uso de IA deve respeitar as políticas internas de segurança da informação, privacidade e proteção de dados da empresa."
+          },
+          {
+            "tipo": "item",
+            "texto": "Modelo de trabalho: Remoto."
+          }
+        ]
+      },
+      {
+        "titulo": "Benefícios",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Vale-alimentação/Vale-refeição"
+          },
+          {
+            "tipo": "item",
+            "texto": "Plano de saúde e odontológico"
+          },
+          {
+            "tipo": "item",
+            "texto": "Auxílio Home Office"
+          },
+          {
+            "tipo": "item",
+            "texto": "Participação nos Lucros e Resultados"
+          },
+          {
+            "tipo": "item",
+            "texto": "Voucher para Kit Setup"
+          },
+          {
+            "tipo": "item",
+            "texto": "Seguro de vida"
+          },
+          {
+            "tipo": "item",
+            "texto": "Day Off aniversário"
+          },
+          {
+            "tipo": "item",
+            "texto": "GoGood | Conexa"
+          },
+          {
+            "tipo": "item",
+            "texto": "Programa de promoção à saúde e bem-estar"
+          },
+          {
+            "tipo": "item",
+            "texto": "Parcerias e descontos."
+          },
+          {
+            "tipo": "item",
+            "texto": "Um dos nossos pilares é a valorização das pessoas e temos orgulho de dizer que somos uma empresa que apoia a diversidade e inclusão."
+          },
+          {
+            "tipo": "item",
+            "texto": "Sendo assim, consideramos todos os candidatos para as nossas vagas, sem distinção de raça, cor, religião, gênero e identidade de gênero, nacionalidade, deficiência, orientação sexual, ascendência, idade, etc."
+          }
+        ]
+      }
+    ]
+  },
+  "12994806": {
+    "fonte": "texto",
+    "secoes": [
+      {
+        "titulo": "Responsabilidades",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Responsabilidades e atribuições Atendimento por telefone/teams/email aos usuários do cliente"
+          },
+          {
+            "tipo": "item",
+            "texto": "Segue script de atendimento"
+          },
+          {
+            "tipo": "item",
+            "texto": "Abertura de chamados na ferramenta de ITSM do cliente"
+          },
+          {
+            "tipo": "item",
+            "texto": "Suporte técnico de TI remotamente dentro do TMA e TME estabelecido pelo cliente"
+          },
+          {
+            "tipo": "item",
+            "texto": "Instalação de software homologados"
+          },
+          {
+            "tipo": "item",
+            "texto": "Direcionamento de chamado quando não conseguir atender"
+          },
+          {
+            "tipo": "item",
+            "texto": "Orientação ao usuário quando necessário"
+          },
+          {
+            "tipo": "item",
+            "texto": "Fechamento dos chamados na ferramenta do cliente com qualidade na escrita e na informação fornecida pelo usuário."
+          }
+        ]
+      },
+      {
+        "titulo": "Requisitos",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Requisitos necessáriosConhecimento em microinformática básica"
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimento em windows 11"
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimento em pacote office 365"
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimento em suporte pra outlook"
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimento em suporte onedrive"
+          },
+          {
+            "tipo": "item",
+            "texto": "Instalação de software de prateleira ( exemplos: acrobat, power point, vpn, etc)instalação de impressora de rede"
+          },
+          {
+            "tipo": "item",
+            "texto": "Requisitos desejáveissuporte em AD"
+          },
+          {
+            "tipo": "item",
+            "texto": "suporte em salesforcInformações adicionaisQuer conhecer todas as nossas vagas?"
+          },
+          {
+            "tipo": "item",
+            "texto": "Acesse a nossa página:Hitss - Trabalhe Conoscohttps://globalhitss.gupy.io/https://www.hitss.com/br/https://www.hitss.com/politicas/Importante: Todas as nossas vagas são elegíveis para profissionais com deficiência, equidade de gênero e raça/ etnia."
+          }
+        ]
+      }
+    ]
+  },
+  "13069415": {
+    "fonte": "texto",
+    "secoes": [
+      {
+        "titulo": "Responsabilidades",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Prestar suporte a Academias, Estúdios e Personal Trainers por canais de reclamaçoes como Reclame Aqui, Consumidor.gov, Procon dentre outros"
+          },
+          {
+            "tipo": "item",
+            "texto": "Atuar na resolução de dúvidas, solicitações e problemas, garantindo uma experiência de atendimento de excelência"
+          },
+          {
+            "tipo": "item",
+            "texto": "Analisar demandas e realizar escalonamento para áreas responsáveis, acompanhando os casos até a resolução"
+          },
+          {
+            "tipo": "item",
+            "texto": "Utilizar CRM e sistemas internos para consulta de informações, registro e acompanhamento dos atendimentos"
+          },
+          {
+            "tipo": "item",
+            "texto": "Manter-se atualizado sobre produtos, serviços, processos e melhorias para fornecer informações precisas aos parceiros"
+          },
+          {
+            "tipo": "item",
+            "texto": "Cumprir procedimentos operacionais e políticas de conformidade"
+          },
+          {
+            "tipo": "item",
+            "texto": "Gerenciar múltiplas demandas com agilidade, organização, pensamento crítico e foco na resolução de problemas"
+          },
+          {
+            "tipo": "item",
+            "texto": "Atuar com foco na satisfação dos parceiros, qualidade do atendimento e melhoria contínua."
+          }
+        ]
+      },
+      {
+        "titulo": "Requisitos",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Ensino médio completo"
+          },
+          {
+            "tipo": "item",
+            "texto": "Experiência prévia em Customer Experience (CX) e canais de reclamação como o RA, Consumidor."
+          },
+          {
+            "tipo": "item",
+            "texto": "Gov"
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimento em CRMs como Zendesk, Darwin ou Salesforce e ferramentas de Analytics, como Looker, Tableau ou Metabase"
+          },
+          {
+            "tipo": "item",
+            "texto": "Excelente gramática, comunicação escrita e conhecimentos de informática"
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimento em Google Workspace será considerado um diferencial."
+          }
+        ]
+      },
+      {
+        "titulo": "Salário",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "R$ 2.300,00 Plano de saúde (após o período de experiência)"
+          },
+          {
+            "tipo": "item",
+            "texto": "Vale transporte Vale Alimentação"
+          },
+          {
+            "tipo": "item",
+            "texto": "Seguro de vida"
+          },
+          {
+            "tipo": "item",
+            "texto": "Auxilio Creche"
+          },
+          {
+            "tipo": "item",
+            "texto": "Escala:08:12/5x2 - Das 09:00 às 17:12"
           }
         ]
       }
