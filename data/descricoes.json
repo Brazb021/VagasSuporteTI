@@ -1,56 +1,4 @@
 {
-  "13011267": {
-    "fonte": "html",
-    "secoes": [
-      {
-        "titulo": "Responsabilidades",
-        "blocos": [
-          {
-            "tipo": "item",
-            "texto": "Registrar e acompanhar incidentes, requisições, melhorias e problemas que envolvam sistemas de informação e recursos tecnológicos, realizando o atendimento, conforme as métricas acordadas, escalonando para o próximo nível de suporte ou fornecedor."
-          },
-          {
-            "tipo": "item",
-            "texto": "Propor alterações nos sistemas do Portal trazendo sua experiência no atendimento às unidades para que melhorias no sistema sejam implementadas."
-          },
-          {
-            "tipo": "item",
-            "texto": "Realizar testes e homologação garantindo que alterações no sistema sejam disponibilizadas em produção com segurança, sem impactos negativos no Portal."
-          },
-          {
-            "tipo": "item",
-            "texto": "Realizar as atividades das áreas/setores, seguindo as determinações do Gestor imediato e padronizações da Instituição."
-          }
-        ]
-      },
-      {
-        "titulo": "Requisitos",
-        "blocos": [
-          {
-            "tipo": "item",
-            "texto": "Formação técnica ou ensino superior cursando na área de Tecnologia da Informação;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Desejável Experiência em suporte telefônico na área de Tecnologia da Informação."
-          }
-        ]
-      },
-      {
-        "titulo": "Informações adicionais",
-        "blocos": [
-          {
-            "tipo": "texto",
-            "texto": "Escala: 5x2, das 12:00 às 21:48, com uma hora de refeição."
-          },
-          {
-            "tipo": "texto",
-            "texto": "Local de trabalho: Cerqueira César - São Paulo/SP"
-          }
-        ]
-      }
-    ]
-  },
   "13014734": {
     "fonte": "texto",
     "secoes": [
@@ -4803,294 +4751,6 @@
       }
     ]
   },
-  "13040825": {
-    "fonte": "html",
-    "secoes": [
-      {
-        "titulo": "Responsabilidades",
-        "blocos": [
-          {
-            "tipo": "item",
-            "texto": "Gerar relatórios e report para clientes externos e internos."
-          },
-          {
-            "tipo": "item",
-            "texto": "Corrigir ou envolver áreas internas para atuação em problemas encontrados nos serviços prestados ao cliente;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Atender às escaladas das áreas de interface com clientes internos e externos, por telefone ou e-mail, de forma a buscar o entendimento do problema e alternativas de soluções definitivas ou paliativas."
-          }
-        ]
-      },
-      {
-        "titulo": "Requisitos",
-        "blocos": [
-          {
-            "tipo": "item",
-            "texto": "Ensino médio técnico completo ou cursando ensino superior na área de Tecnologia da Informação;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Conhecimento básico de TCP/IP e pacote Office;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Noções de redes de computadores e conectividade;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Capacidade de interpretar e seguir procedimentos técnicos;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Organização para registro e acompanhamento de demandas;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Disponibilidade para atuação em regime de substituição."
-          }
-        ]
-      },
-      {
-        "titulo": "Informações adicionais",
-        "blocos": [
-          {
-            "tipo": "subtitulo",
-            "texto": "Benefícios de um Vitalent:"
-          },
-          {
-            "tipo": "item",
-            "texto": "Vale refeição (Pluxee Benefícios);"
-          },
-          {
-            "tipo": "item",
-            "texto": "Assistência Médica e Assistência Odontológica (extensível aos dependentes);"
-          },
-          {
-            "tipo": "item",
-            "texto": "Auxílio creche;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Seguro de vida;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Previdência Privada;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Dayoff ( 1 dia de folga dentro do mês de aniversário);"
-          },
-          {
-            "tipo": "item",
-            "texto": "Participação de Lucros;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Oferta colaborador exclusiva da Vivo (50% desconto fatura em seu nome), com desconto especial em linha fixa, banda larga e TV;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Descontos em universidades, cursos e extensão;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Parcerias com Sesc e Senai;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Programas de Bem-estar."
-          }
-        ]
-      }
-    ]
-  },
-  "13041408": {
-    "fonte": "html",
-    "secoes": [
-      {
-        "titulo": "Responsabilidades",
-        "blocos": [
-          {
-            "tipo": "subtitulo",
-            "texto": "Responsabilidades e atribuições:"
-          },
-          {
-            "tipo": "item",
-            "texto": "Desenvolver e customizar soluções em Sales Cloud e Service Cloud, atuando de forma hands-on em todo o ciclo: análise técnica, construção, testes e deploy;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Construir automações declarativas (Flows, Validation Rules, Approval Processes) e programáticas (Apex, Triggers, Batch, Queueable e Schedulable);"
-          },
-          {
-            "tipo": "item",
-            "texto": "Desenvolver componentes em Lightning Web Components (LWC) para melhorar a experiência dos usuários;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Implementar e sustentar integrações com sistemas externos via APIs REST/SOAP, Platform Events e Named Credentials;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Configurar processos de atendimento no Service Cloud: Cases, filas, regras de atribuição e escalonamento, Omni-Channel, Entitlements/SLA e Knowledge;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Configurar processos comerciais no Sales Cloud: Leads, Accounts, Opportunities, Products/Price Books, Quotes e Forecast;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Garantir a qualidade do código com testes unitários, boas práticas de segurança e respeito aos governor limits;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Participar de refinamentos e cerimônias ágeis, estimando atividades e cumprindo os prazos acordados;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Apoiar os times funcional e de testes na análise de bugs, sustentação e evolução das soluções;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Propor melhorias técnicas de forma proativa e documentar as soluções entregues."
-          }
-        ]
-      },
-      {
-        "titulo": "Requisitos",
-        "blocos": [
-          {
-            "tipo": "subtitulo",
-            "texto": "Requisitos e qualificações:"
-          },
-          {
-            "tipo": "item",
-            "texto": "Experiência prática como desenvolvedor(a) Salesforce;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Domínio de Apex, SOQL/SOSL e Lightning Web Components (LWC);"
-          },
-          {
-            "tipo": "item",
-            "texto": "Experiência em projetos de Sales Cloud e Service Cloud;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Conhecimento sólido em Flows e no modelo de dados e segurança da plataforma (perfis, permission sets, sharing rules);"
-          },
-          {
-            "tipo": "item",
-            "texto": "Experiência com integrações REST/SOAP;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Vivência com versionamento (Git) e ferramentas de deploy (Salesforce CLI/SFDX, Copado, Gearset ou similares);"
-          },
-          {
-            "tipo": "item",
-            "texto": "Experiência com metodologias ágeis (Scrum/Kanban) e ferramentas como Azure DevOps ou Jira;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Pontualidade e comprometimento com prazos e entregas;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Proatividade, autonomia e boa comunicação com o time e com o cliente."
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "Diferenciais:"
-          },
-          {
-            "tipo": "item",
-            "texto": "Certificação Salesforce Platform Developer I (ou II);"
-          },
-          {
-            "tipo": "item",
-            "texto": "Certificações Sales Cloud Consultant e/ou Service Cloud Consultant;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Experiência com Experience Cloud, Marketing Cloud ou Life Sciences Cloud;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Inglês intermediário."
-          }
-        ]
-      },
-      {
-        "titulo": "Informações adicionais",
-        "blocos": [
-          {
-            "tipo": "subtitulo",
-            "texto": "Benefícios:"
-          },
-          {
-            "tipo": "item",
-            "texto": "Vale-alimentação e/ou vale-refeição;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Plano de saúde e plano odontológico;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Plano de saúde para o seu pet;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Auxílio home office (para vagas remotas);"
-          },
-          {
-            "tipo": "item",
-            "texto": "Kit de boas-vindas no onboarding;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Seguro de vida;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Zenklub, com acompanhamento psicológico e nutricional;"
-          },
-          {
-            "tipo": "item",
-            "texto": "TotalPass;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Programa de Certificações e Capacitação Contínua com parceiros (Adobe, Anthropic, AWS, Google, Microsoft, Salesforce);"
-          },
-          {
-            "tipo": "item",
-            "texto": "Parcerias e descontos para o seu desenvolvimento;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Acesso ao conteúdo UOL;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Kit Maternidade;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Licença maternidade e paternidade estendidas;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Programa de indicações."
-          }
-        ]
-      }
-    ]
-  },
   "13046082": {
     "fonte": "html",
     "secoes": [
@@ -7428,6 +7088,751 @@
           {
             "tipo": "item",
             "texto": "Escala:08:12/5x2 - Das 09:00 às 17:12"
+          }
+        ]
+      }
+    ]
+  },
+  "13035879": {
+    "fonte": "html",
+    "secoes": [
+      {
+        "titulo": "Responsabilidades",
+        "blocos": [
+          {
+            "tipo": "subtitulo",
+            "texto": "O que buscamos?"
+          },
+          {
+            "tipo": "item",
+            "texto": "Estamos em busca de um(a)"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Técnico(a) de Suporte Júnior"
+          },
+          {
+            "tipo": "texto",
+            "texto": "para atuar como"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "recurso coringa"
+          },
+          {
+            "tipo": "texto",
+            "texto": ", realizando coberturas operacionais em atividades de"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Service Desk e Field Service"
+          },
+          {
+            "tipo": "texto",
+            "texto": ", em diferentes ambientes corporativos."
+          },
+          {
+            "tipo": "item",
+            "texto": "Se você é flexível, gosta de desafios e quer desenvolver sua carreira em TI com atuação prática, essa oportunidade é para você."
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Como será o seu dia a dia:"
+          },
+          {
+            "tipo": "item",
+            "texto": "Realizar coberturas operacionais em atividades de"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Service Desk e Field Service"
+          },
+          {
+            "tipo": "item",
+            "texto": "Prestar suporte técnico presencial e remoto a usuários (hardware, software e rede)"
+          },
+          {
+            "tipo": "item",
+            "texto": "Instalar, configurar e desinstalar softwares e aplicações corporativas"
+          },
+          {
+            "tipo": "item",
+            "texto": "Diagnosticar, investigar e solucionar incidentes de TI"
+          },
+          {
+            "tipo": "item",
+            "texto": "Registrar, acompanhar e encerrar chamados conforme processos e SLAs"
+          },
+          {
+            "tipo": "item",
+            "texto": "Atuar na gestão de incidentes e requisições de serviço"
+          },
+          {
+            "tipo": "item",
+            "texto": "Validar soluções antes do atendimento ao usuário final"
+          },
+          {
+            "tipo": "item",
+            "texto": "Realizar manutenção básica em equipamentos de TI (troca de HD/SSD, memória e periféricos)"
+          },
+          {
+            "tipo": "item",
+            "texto": "Executar formatação e preparação de equipamentos (instalação de sistemas operacionais e imagem padrão)"
+          },
+          {
+            "tipo": "item",
+            "texto": "Realizar troubleshooting de hardware e software"
+          },
+          {
+            "tipo": "item",
+            "texto": "Apoiar na limpeza lógica e otimização básica dos equipamentos"
+          }
+        ]
+      },
+      {
+        "titulo": "Requisitos",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Conhecimentos em"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Windows 10/11"
+          },
+          {
+            "tipo": "texto",
+            "texto": "(Windows 7 como diferencial)"
+          },
+          {
+            "tipo": "item",
+            "texto": "Noções de"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Active Directory, DNS e DHCP"
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimento básico em"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "file server e print server"
+          },
+          {
+            "tipo": "item",
+            "texto": "Experiência com ferramentas de"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "antivírus corporativo"
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimentos em"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Microsoft 365 (Office 365)"
+          },
+          {
+            "tipo": "item",
+            "texto": "Suporte a usuários (Outlook, desktops, aplicativos, impressoras e periféricos)"
+          },
+          {
+            "tipo": "item",
+            "texto": "Vivência ou conhecimento em ferramentas de"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "ITSM"
+          },
+          {
+            "tipo": "texto",
+            "texto": "com SLAs"
+          },
+          {
+            "tipo": "item",
+            "texto": "Noções de diagnóstico de hardware e manutenção básica de microcomputadores"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Requisitos obrigatórios:"
+          },
+          {
+            "tipo": "item",
+            "texto": "Disponibilidade para atuar em escala rotativa, podendo incluir:"
+          },
+          {
+            "tipo": "item",
+            "texto": "5x2, 6x1, 8x5 ou 12x36"
+          },
+          {
+            "tipo": "item",
+            "texto": "Turnos diurnos ou noturnos"
+          },
+          {
+            "tipo": "item",
+            "texto": "Atuação em finais de semana e feriados"
+          },
+          {
+            "tipo": "item",
+            "texto": "Disponibilidade para atuação híbrida (remota e presencial)"
+          },
+          {
+            "tipo": "item",
+            "texto": "Atuação em diferentes clientes, conforme necessidade de cobertura operacional"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Diferenciais:"
+          },
+          {
+            "tipo": "item",
+            "texto": "Experiência prévia com ferramentas de ITSM"
+          },
+          {
+            "tipo": "item",
+            "texto": "Ensino superior em andamento ou concluído em áreas de TI"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Habilidades comportamentais:"
+          },
+          {
+            "tipo": "item",
+            "texto": "Trabalho em equipe"
+          },
+          {
+            "tipo": "item",
+            "texto": "Boa comunicação verbal e escrita"
+          },
+          {
+            "tipo": "item",
+            "texto": "Proatividade e flexibilidade"
+          },
+          {
+            "tipo": "item",
+            "texto": "Capacidade analítica e organização"
+          },
+          {
+            "tipo": "item",
+            "texto": "Agilidade na resolução de problemas"
+          },
+          {
+            "tipo": "item",
+            "texto": "Capacidade de trabalhar sob pressão"
+          },
+          {
+            "tipo": "item",
+            "texto": "Boa interação com clientes e equipes técnicas"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Jornada de trabalho:"
+          },
+          {
+            "tipo": "item",
+            "texto": "Escala rotativa, definida conforme alocação em clientes em São Paulo - SP"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "OBS.:"
+          },
+          {
+            "tipo": "texto",
+            "texto": "Hey! Caso você não preencha todos os requisitos da vaga, te convidamos a se candidatar mesmo assim, ok? Faremos uma análise cuidadosa do seu perfil considerando todas as suas qualificações 😉"
+          }
+        ]
+      },
+      {
+        "titulo": "Informações adicionais",
+        "blocos": [
+          {
+            "tipo": "subtitulo",
+            "texto": "O que você vai encontrar aqui:"
+          },
+          {
+            "tipo": "item",
+            "texto": "Um ambiente propício para"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "aprendizado"
+          },
+          {
+            "tipo": "texto",
+            "texto": "e"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "crescimento profissional 🎯"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Avaliação de desempenho"
+          },
+          {
+            "tipo": "texto",
+            "texto": "e"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "feedbacks"
+          },
+          {
+            "tipo": "texto",
+            "texto": ", visando o desenvolvimento contínuo das nossas pessoas"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "📊"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Vale alimentação e/ou refeição"
+          },
+          {
+            "tipo": "texto",
+            "texto": "para suas compras de mercado e refeições 🍴"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Assistência médica e odontológica"
+          },
+          {
+            "tipo": "texto",
+            "texto": "para que você e sua família estejam com a saúde em dia"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "💙"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Convênio com farmácias"
+          },
+          {
+            "tipo": "texto",
+            "texto": "para descontos em medicamentos"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "💊"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Auxílio creche"
+          },
+          {
+            "tipo": "texto",
+            "texto": "de acordo com política vigente"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "🍼"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Convênio academia"
+          },
+          {
+            "tipo": "texto",
+            "texto": "para te incentivar a se exercitar"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "🤸‍♀️🤸‍♂️"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Parceria com o SESC"
+          },
+          {
+            "tipo": "texto",
+            "texto": "para programações variadas de cultura e lazer"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "✈"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Parcerias para seus estudos"
+          },
+          {
+            "tipo": "texto",
+            "texto": "de idiomas, tecnologia e plataforma de cursos"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "📚"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Empréstimo consignado"
+          },
+          {
+            "tipo": "texto",
+            "texto": "com taxas atrativas + programa de educação financeira 💰"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Universidade Corporativa e trilhas de conhecimento"
+          },
+          {
+            "tipo": "texto",
+            "texto": "com conteúdos diversos de tecnologia, soft skills, tendências de mercado e muito mais 👨‍💻"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Programa de Indicações"
+          },
+          {
+            "tipo": "texto",
+            "texto": "com possibilidade de prêmios e bonificações 🎁"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Seguro de vida"
+          },
+          {
+            "tipo": "texto",
+            "texto": "coletivo ⛑"
+          }
+        ]
+      }
+    ]
+  },
+  "13071541": {
+    "fonte": "texto",
+    "secoes": [
+      {
+        "titulo": "Responsabilidades",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Responsabilidades e atribuiçõesRealizar atendimento aos parceiros por meio dos canais de chat e e-mail"
+          },
+          {
+            "tipo": "item",
+            "texto": "Analisar e solucionar dúvidas, solicitações e reclamações"
+          },
+          {
+            "tipo": "item",
+            "texto": "Atuar diretamente nas tratativas de manifestações recebidas pelo Reclame Aqui"
+          },
+          {
+            "tipo": "item",
+            "texto": "Acompanhar casos críticos, garantindo retorno dentro dos prazos estabelecidos"
+          },
+          {
+            "tipo": "item",
+            "texto": "Realizar análise de ocorrências e identificar oportunidades de melhoria no atendimento"
+          },
+          {
+            "tipo": "item",
+            "texto": "Registrar informações e acompanhar solicitações nos sistemas internos"
+          },
+          {
+            "tipo": "item",
+            "texto": "Garantir uma comunicação clara, empática e resolutiva"
+          },
+          {
+            "tipo": "item",
+            "texto": "Trabalhar para proporcionar uma experiência positiva aos parceiros."
+          }
+        ]
+      },
+      {
+        "titulo": "Requisitos",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Requisitos obrigatórios:Ensino médio completo"
+          },
+          {
+            "tipo": "item",
+            "texto": "Experiência com atendimento ao cliente por chat e e-mail"
+          },
+          {
+            "tipo": "item",
+            "texto": "Experiência comprovada com atendimento e tratativas no Reclame Aqui"
+          },
+          {
+            "tipo": "item",
+            "texto": "Excelente comunicação escrita e verbal"
+          },
+          {
+            "tipo": "item",
+            "texto": "Boa capacidade de interpretação e argumentação"
+          },
+          {
+            "tipo": "item",
+            "texto": "Facilidade para lidar com reclamações e situações de conflito"
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimento básico em informática e sistemas de atendimento."
+          },
+          {
+            "tipo": "item",
+            "texto": "Diferenciais:Experiência com atendimento B2B ou suporte a parceiros"
+          },
+          {
+            "tipo": "item",
+            "texto": "Vivência com plataformas de gestão de atendimento"
+          },
+          {
+            "tipo": "item",
+            "texto": "Experiência com indicadores de qualidade e satisfação"
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimento em processos de ouvidoria e gestão de reclamações."
+          }
+        ]
+      },
+      {
+        "titulo": "Informações adicionais",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Informações da oportunidadeCargo: Analista de Suporte ao ParceiroRegime: CLTRemuneração: R$ 2.400,00Escala: 5x2Horário: Diversos horáriosModalidade: PresencialLocal: Centro Administrativo Santo Amaro (CASA) – São Paulo/SP, próximo à estação Granja Julieta."
+          }
+        ]
+      },
+      {
+        "titulo": "Benefícios",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Vale-refeição/alimentação: flexível, com opção de utilização como vale-refeição ou vale-alimentação"
+          },
+          {
+            "tipo": "item",
+            "texto": "Plano de saúde após o período de experiência, com coparticipação de 30%."
+          },
+          {
+            "tipo": "item",
+            "texto": "Wellhub, mediante adesão."
+          },
+          {
+            "tipo": "item",
+            "texto": "Auxílio-creche.💡 Quer fazer parte desse time?"
+          },
+          {
+            "tipo": "item",
+            "texto": "Se você gosta de desafios, tem energia para aprender, facilidade para se comunicar e acredita que um bom atendimento pode fazer a diferença, essa oportunidade é para você!"
+          },
+          {
+            "tipo": "item",
+            "texto": "Inscreva-se e venha construir novas experiências profissionais com a gente!"
+          }
+        ]
+      }
+    ]
+  },
+  "13072850": {
+    "fonte": "texto",
+    "secoes": [
+      {
+        "titulo": "Responsabilidades",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Criar e Otimizar as Rotas: Planejar diariamente a alocação de técnicos e a sequência de visitas para as Ordens de Serviço (OSs), utilizando sistemas de gestão e planilhas (Google Sheets), buscando a máxima eficiência logística e a redução de custos de deslocamento."
+          },
+          {
+            "tipo": "item",
+            "texto": "Monitoramento e Suporte: Acompanhar em tempo real o status da equipe técnica de campo (Field Service) para garantir o cumprimento das rotas e horários agendados."
+          },
+          {
+            "tipo": "item",
+            "texto": "Ajuste Operacional: Prestar suporte remoto e realizar ajustes imediatos nas rotas em caso de imprevistos ou emergências, auxiliando os técnicos em dúvidas operacionais."
+          },
+          {
+            "tipo": "item",
+            "texto": "Validação de OS: Organizar e validar as informações de encerramento das Ordens de Serviço, garantindo que todos os dados, evidências e registros foram coletados corretamente pelos técnicos."
+          },
+          {
+            "tipo": "item",
+            "texto": "Elaboração de Relatórios: Consolidar os principais dados operacionais (status, tempo de atendimento, conclusões) para gerar relatórios de performance internos e para o cliente contratante, assegurando a precisão dos dados."
+          },
+          {
+            "tipo": "item",
+            "texto": "Comunicação Externa: Estruturar e enviar relatórios periódicos de status e performance ao contratante (cliente), atuando como ponto focal na comunicação e na resposta a questionamentos sobre a execução dos serviços."
+          }
+        ]
+      },
+      {
+        "titulo": "Requisitos",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Ensino Superior Completo ou Cursando em Logística, Administração, Engenharia de Produção ou áreas correlatas."
+          },
+          {
+            "tipo": "item",
+            "texto": "Desejável experiência anterior (estágio ou júnior) em rotinas operacionais, logística, backoffice ou field service."
+          },
+          {
+            "tipo": "item",
+            "texto": "Domínio de planilhas Google Sheets (tabelas, fórmulas, PROCV)."
+          },
+          {
+            "tipo": "item",
+            "texto": "Familiaridade com softwares de Gestão de Ordens de Serviço (OSs)."
+          },
+          {
+            "tipo": "item",
+            "texto": "Organização e Planejamento: Capacidade de gerenciar múltiplas tarefas e definir prioridades sob pressão."
+          },
+          {
+            "tipo": "item",
+            "texto": "Comunicação Interpessoal: Habilidade clara e objetiva para lidar com técnicos e clientes."
+          },
+          {
+            "tipo": "item",
+            "texto": "Resolução de Problemas: Agilidade para lidar com imprevistos e ajustar planos de rota rapidamente."
+          },
+          {
+            "tipo": "item",
+            "texto": "Atenção a Detalhes: Essencial para preenchimento de relatórios e validação de dados."
+          }
+        ]
+      },
+      {
+        "titulo": "Informações adicionais",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Informações adicionais Modelo de atuação: RemotoContratação: PJRemuneração fixaSomos o Grupo Tellescom, um conglomerado de empresas que, desde 2008, contribui para a evolução tecnológica e social do Brasil."
+          },
+          {
+            "tipo": "item",
+            "texto": "Com um ecossistema completo, integramos pesquisa e desenvolvimento, fabricação de dispositivos conectados, logística e serviços técnicos especializados."
+          },
+          {
+            "tipo": "item",
+            "texto": "Buscamos um Analista de Suporte Field Service Juniorpara integrar a equipe da Netsupport, uma das empresas do grupo especialista em suporte técnico, infraestrutura de TI e Telecom, que há 10 anos conecta empresas a profissionais qualificados em todo o Brasil oferecendo soluções de TI personalizadas."
+          },
+          {
+            "tipo": "item",
+            "texto": "Valorizamos profissionais que compartilhem nossos pilares de inovação, compromisso social e excelência."
+          },
+          {
+            "tipo": "item",
+            "texto": "Conheça mais sobre essa empresa do grupo: https://netsupport.com.br/"
+          }
+        ]
+      }
+    ]
+  },
+  "13074173": {
+    "fonte": "texto",
+    "secoes": [
+      {
+        "titulo": "Responsabilidades",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Facilitar a comunicação entre os grupos de usuários"
+          },
+          {
+            "tipo": "item",
+            "texto": "Ter a capacidade de priorizar, interpretar e traduzir a linguagem entre as áreas de negócios e TI"
+          },
+          {
+            "tipo": "item",
+            "texto": "Garantir a conclusão dos projetos dentro do escopo, orçamento e prazo previstos"
+          },
+          {
+            "tipo": "item",
+            "texto": "Realizar parametrizações de sistemas/módulos"
+          },
+          {
+            "tipo": "item",
+            "texto": "Apoiar a criação de relatórios assistenciais de farmácia e cadeia de suprimentos, compreendendo os principais KPIs das áreas, e apoiar o setor de Processos e Dados na construção de analytics clínico e operacional"
+          },
+          {
+            "tipo": "item",
+            "texto": "Efetuar testes de funcionalidade e de performance em sistemas"
+          },
+          {
+            "tipo": "item",
+            "texto": "Realizar análise, elaboração e atualização da documentação de processos, dados e sistemas"
+          },
+          {
+            "tipo": "item",
+            "texto": "Efetuar mapeamento, elaboração e modelagem de dados e processos"
+          },
+          {
+            "tipo": "item",
+            "texto": "Executar planejamento de testes, validação, homologação e implantação de sistemas de gestão em saúde"
+          },
+          {
+            "tipo": "item",
+            "texto": "Realizar análise, desenvolvimento e manutenção de sistemas com o uso de metodologias ou ferramentas de apoio"
+          },
+          {
+            "tipo": "item",
+            "texto": "Identificar gaps, analisar riscos, oportunidades de melhorias e propor modelos corporativos e boas práticas de uso dos sistemas"
+          },
+          {
+            "tipo": "item",
+            "texto": "Liderar atividades em projetos de larga escala"
+          },
+          {
+            "tipo": "item",
+            "texto": "Acompanhar projetos de implantação e melhorias sistêmicas, com foco na gestão técnica dos cronogramas, reporte para a gestão e apresentação de resultados aos pares de trabalho e gestores imediatos."
+          }
+        ]
+      },
+      {
+        "titulo": "Requisitos",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Graduação concluída em Tecnologia da Informação, Área da Saúde ou áreas afins"
+          },
+          {
+            "tipo": "item",
+            "texto": "Pós-graduação concluída em Administração ou áreas afins"
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimento em Metodologia Ágil"
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimento em regras de negócios na área da saúde"
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimento em SQL."
+          },
+          {
+            "tipo": "item",
+            "texto": "Disponibilidade para viagens."
+          }
+        ]
+      },
+      {
+        "titulo": "Informações adicionais",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Benefícios Vale TransporteVale AlimentaçãoConvênio Médico"
+          },
+          {
+            "tipo": "item",
+            "texto": "Bradesco"
+          },
+          {
+            "tipo": "item",
+            "texto": "Convênio Odontológico Bradesco Total Pass"
           }
         ]
       }
