@@ -117,39 +117,5 @@
     "state": "São Paulo",
     "country": "",
     "fonte": "Gupy"
-  },
-  {
-    "id": "13055152",
-    "name": "Consultor(a) de TI (Sistemas)",
-    "workplaceType": "hybrid",
-    "jobUrl": "https://vempranexa.gupy.io/job/eyJqb2JJZCI6MTMwNTUxNTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publishedDate": "2026-12-18T18:51:14.446Z",
-    "topic": "TI Geral",
-    "data_formatada_br": "18/12/2026 às 15:51",
-    "careerPageName": "#vempranexa Brasil",
-    "careerPageUrl": "",
-    "careerPageLogo": "https://attachments.gupy.io/production/companies/689/career/923/images/logo.jpg",
-    "isRemoteWork": false,
-    "city": "São Paulo",
-    "state": "São Paulo",
-    "country": "",
-    "fonte": "Gupy"
-  },
-  {
-    "id": "13030484",
-    "name": "CAS | Analista de Redes JR - Foco em Conectividade e Segurança de Redes",
-    "workplaceType": "remote",
-    "jobUrl": "https://sicredi.gupy.io/job/eyJqb2JJZCI6MTMwMzA0ODQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publishedDate": "2026-12-18T14:36:55.186Z",
-    "topic": "Redes Remoto",
-    "data_formatada_br": "18/12/2026 às 11:36",
-    "careerPageName": "Sicredi",
-    "careerPageUrl": "",
-    "careerPageLogo": "https://attachments.gupy.io/production/companies/364/career/317/images/logo.png",
-    "isRemoteWork": false,
-    "city": "",
-    "state": "",
-    "country": "",
-    "fonte": "Gupy"
   }
 ]
