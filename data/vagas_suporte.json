@@ -950,39 +950,5 @@
     "state": "São Paulo",
     "country": "",
     "fonte": "InfoJobs"
-  },
-  {
-    "id": "ca-39736595",
-    "name": "TÉCNICO(A) DE SUPORTE RESIDENTE I BELA VISTA-SP",
-    "workplaceType": "on-site",
-    "jobUrl": "https://www.catho.com.br/vagas/tecnicoa-de-suporte-residente-i-bela-vista-sp/39736595",
-    "publishedDate": "2026-12-19T00:51:17.000Z",
-    "topic": "Suporte Técnico",
-    "data_formatada_br": "18/12/2026 às 21:51",
-    "careerPageName": "CUP BOUTIQUE DE RECURSOS HUMANOS",
-    "careerPageUrl": "",
-    "careerPageLogo": "",
-    "isRemoteWork": false,
-    "city": "São Paulo",
-    "state": "São Paulo",
-    "country": "",
-    "fonte": "Catho"
-  },
-  {
-    "id": "ca-39557547",
-    "name": "Analista de Suporte Técnico",
-    "workplaceType": "on-site",
-    "jobUrl": "https://www.catho.com.br/vagas/analista-de-suporte-tecnico/39557547",
-    "publishedDate": "2026-12-19T00:51:17.000Z",
-    "topic": "Suporte Técnico",
-    "data_formatada_br": "18/12/2026 às 21:51",
-    "careerPageName": "Empresa confidencial",
-    "careerPageUrl": "",
-    "careerPageLogo": "",
-    "isRemoteWork": false,
-    "city": "São Paulo",
-    "state": "São Paulo",
-    "country": "",
-    "fonte": "Catho"
   }
 ]
